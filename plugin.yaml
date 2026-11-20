@@ -1,0 +1,39 @@
+name: rsi
+version: 0.1.0
+manifest_version: 2
+description: >-
+  RSI-Anything stop gate. Learns your corrections from past agent transcripts with a
+  JEPA-Anything world model, and before a code-editing turn ends it quotes the closest
+  past corrections and the evidence you would ask for. Runs an A/B by session and
+  reports whether your correction rate drops.
+author: kvnloo
+license: Apache-2.0
+homepage: https://github.com/Gen-Verse/RSI-Anything
+tags: [rsi, jepa, verification, world-model]
+python_runtime: external
+provides_hooks:
+  - pre_llm_call
+  - post_tool_call
+  - pre_verify
+  - on_session_start
+config_schema:
+  sources:
+    type: list
+    label: Data sources
+    description: >-
+      Transcript stores to learn from. Each item is {type, path}. Types are agentsview
+      (sessions.db), hermes_state (a profile's state.db), and jsonl (pre-built turns).
+    default:
+      - {type: agentsview, path: ~/.agentsview-data/sessions.db}
+  treat_fraction:
+    type: float
+    default: 0.5
+    description: Share of sessions that receive the nudge. The rest log what the nudge would have said (control arm).
+  quotes:
+    type: int
+    default: 2
+    description: Past corrections quoted in each nudge.
+  enabled:
+    type: bool
+    default: true
+    description: Turn the stop-gate nudge off without uninstalling (logging continues).
