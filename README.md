@@ -35,4 +35,4 @@ Sources are configured in `plugins.entries.rsi.settings.sources` as a list of `{
 
 ## Developing
 
-Plugin hooks load once per gateway process. `hermes plugins disable/enable` reloads them, but hooks that were already registered stay until `hermes gateway restart`. Test edits in a fresh profile. The `rsi-e2e-ab.sh` pattern in the session that built this one uses `PROF=<throwaway profile>`.
+Plugin hooks load once per gateway process. `hermes plugins disable/enable` reloads them, but hooks that were already registered stay until `hermes gateway restart`. Test edits in a fresh profile. `PROF=<throwaway profile> scripts/e2e-ab.sh ui 1.0 3` runs the real-surface test (edit the paths at the top for your machine).
