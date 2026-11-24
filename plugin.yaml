@@ -11,6 +11,8 @@ license: Apache-2.0
 homepage: https://github.com/Gen-Verse/RSI-Anything
 tags: [rsi, jepa, verification, world-model]
 python_runtime: external
+provides_tools:
+  - rsi_status
 provides_hooks:
   - pre_llm_call
   - post_tool_call

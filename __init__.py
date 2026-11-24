@@ -252,6 +252,10 @@ def register(ctx):
     ctx.register_hook("on_session_start", on_session_start)
     ctx.register_hook("pre_verify", make_pre_verify(ctx))
 
+    from . import rsi_tool
+    ctx.register_tool(name=rsi_tool.TOOL_NAME, toolset="rsi", schema=rsi_tool.SCHEMA,
+                      handler=rsi_tool.handle_rsi_status, emoji="🧭")
+
     def setup_cli(p):
         p.add_argument("command", choices=["setup", "extract", "label", "eval", "train", "status", "report", "serve"])
         p.add_argument("--limit", type=int, default=None, help="label: max new batches")

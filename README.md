@@ -25,6 +25,12 @@ hermes rsi status
 
 Sources are configured in `plugins.entries.rsi.settings.sources` as a list of `{type, path}` entries. The available types are `agentsview`, `hermes_state` and `jsonl`.
 
+## Tool
+
+`rsi_status` (toolset `rsi`) reads the live model card and the A/B decision log, read-only: model version, frozen-harness scores (T1/T2/T3) and per-arm stops, nudges and sessions. Optional `since_hours` limits the decision counts. It starts no training or GPU job.
+
+Tests: `python3 -I -m unittest discover -s tests -v` (stdlib only).
+
 ## Measured (Nov 2026, 10,953 labeled turns; time split, 647 test turns, 219 corrections)
 
 - 32-34% of human follow-ups to coding agents are corrections.
