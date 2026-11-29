@@ -1,0 +1,28 @@
+{
+ "turns": 300,
+ "sids": 129,
+ "joined_sids": 129,
+ "costed": 128,
+ "model_by_turn": {
+  "claude-opus-5-5": 293,
+  "claude-opus-5-5[1m]": 6,
+  "gpt-6.2-sol": 1
+ },
+ "source_by_turn": {
+  "gui": 286,
+  "api_server": 9,
+  "local": 2,
+  "oneshot": 1,
+  "tui": 2
+ },
+ "profile_by_sid": {
+  "tek": 108,
+  "poteto": 19,
+  "pc": 2
+ },
+ "child_sessions": 433,
+ "child_cost": 2529.6573292000007,
+ "has_parent": 0,
+ "n_labels": 300,
+ "pos": 79
+}
