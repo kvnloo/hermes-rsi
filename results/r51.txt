@@ -1,0 +1,8 @@
+r51 (scripts/r51_run.py, prereg scripts/r51_prereg.md committed first)
+dedup n 1482 (kanban+oneshot single-ask, root sessions); train 1037 test 445 pos 77 thr 258574 tokens (in+out+cache_write, train p90)
+base alpha 10 cv mse 1.411; var alpha 1 cv mse 0.700
+AUC base 0.920 var 0.948 delta 0.028 bootstrap CI [0.006 0.057]
+recall@10% base 0.364 var 0.416
+src kanban n 386 pos 76: AUC base 0.917 var 0.943; oneshot n 59 pos 1: too few
+USD priced test 315 (pos 11): AUC base 0.322 var 0.869 (noisy, 11 positives; secondary, not used)
+off frozen split; no correction labels; no savings claim
