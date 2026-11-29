@@ -63,4 +63,51 @@ for a in (10.0, 100.0, 1000.0):
     out["alpha%g" % a] = {"spearman_base": float(sp(pb, allx)), "spearman_full": float(sp(pf, allx)),
                           "d": float(sp(pf, allx) - sp(pb, allx)),
                           "d_ci": [float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))]}
+# --- controls (post hoc, added after advisor review of the primary) ---
+left = np.zeros(n)
+for idx in by.values():
+    for j, i in enumerate(idx):
+        left[i] = len(idx) - j  # turns remaining incl. this
+ll = np.log1p(left)
+a = 100.0
+ctl = {}
+# 1. length target
+tg_save = tg
+tg = ll
+pb, pf = fit(base_f, a), fit(full_f, a)
+dd = np.array([sp(pf, i) - sp(pb, i) for i in boots]) if False else None
+tt = tg[te]
+dd = np.array([sp(pf, i) - sp(pb, i) for i in boots])
+ctl["1_length_target"] = {"base": float(sp(pb, allx)), "full": float(sp(pf, allx)), "d": float(sp(pf, allx) - sp(pb, allx)),
+                          "d_ci": [float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))]}
+# 2. length as feature in both arms, corrections target
+tg = tg_save
+tt = tg[te]
+b2, f2 = np.hstack([base_f, ll[:, None]]), np.hstack([full_f, ll[:, None]])
+pb, pf = fit(b2, a), fit(f2, a)
+dd = np.array([sp(pf, i) - sp(pb, i) for i in boots])
+ctl["2_length_in_both_arms"] = {"base": float(sp(pb, allx)), "full": float(sp(pf, allx)), "d": float(sp(pf, allx) - sp(pb, allx)),
+                                "d_ci": [float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))]}
+# 3. non-final turns, target = mean of later y (strictly future)
+fut = np.full(n, np.nan)
+for idx in by.values():
+    for j, i in enumerate(idx[:-1]):
+        fut[i] = y[idx[j + 1:]].mean()
+ok = ~np.isnan(fut)
+trn = tr & ok
+tee = te & ok
+mu, sd = full_f[trn].mean(0), full_f[trn].std(0) + 1e-6
+mub, sdb = base_f[trn].mean(0), base_f[trn].std(0) + 1e-6
+pf = Ridge(alpha=a).fit((full_f[trn] - mu) / sd, fut[trn]).predict((full_f[tee] - mu) / sd)
+pb = Ridge(alpha=a).fit((base_f[trn] - mub) / sdb, fut[trn]).predict((base_f[tee] - mub) / sdb)
+sid3, t3 = np.array([t.sid for t in T])[tee], fut[tee]
+u3 = np.unique(sid3)
+g3 = {s: np.where(sid3 == s)[0] for s in u3}
+b3 = [np.concatenate([g3[s] for s in rng.choice(u3, len(u3))]) for _ in range(1000)]
+s3 = lambda p, i: spearmanr(p[i], t3[i])[0]
+al = np.arange(len(t3))
+dd = np.array([s3(pf, i) - s3(pb, i) for i in b3])
+ctl["3_nonfinal_future_mean_y"] = {"n": int(tee.sum()), "sessions": len(u3), "base": float(s3(pb, al)), "full": float(s3(pf, al)),
+                                   "d": float(s3(pf, al) - s3(pb, al)), "d_ci": [float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))]}
+out["controls_posthoc"] = ctl
 print(json.dumps(out, indent=1))

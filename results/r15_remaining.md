@@ -1,9 +1,14 @@
 # r15: corrections-remaining-in-session target (frozen split, train-only fit)
 
-Prereg (before run): target log1p(# labelled owner corrections in this+later turns of the session); ridge alpha=100 on base(ask,reply,tools)+hist+position vs hist+position baseline; Spearman on 647 test turns / 230 sessions, session bootstrap 1000; bar d>=0.05 and CI lower>0. Secondary: strict target (exclude this turn's own correction).
+Primary (design fixed in the script docstring before the run, not in a prior commit): target log1p(# labelled owner corrections in this + later turns of the session); ridge alpha=100 on base(ask,reply,tools)+hist+position vs hist+position baseline; Spearman on 647 test turns / 230 sessions, session bootstrap 1000; bar d>=0.05 and CI lower>0. The target uses labels (not label-free).
 
-Result alpha=100: Spearman baseline 0.016 -> full 0.106, d +0.090 (CI +0.018..+0.170). Strict: 0.002 -> 0.117, d +0.114 (CI +0.035..+0.200). alpha 10/1000 agree (d 0.089-0.117).
+Primary result: Spearman baseline 0.016 -> full 0.106, d +0.090 (CI +0.018..+0.170); alpha 10/1000 agree.
 
-Caveats: absolute rho ~0.11 (weak); test zero-remaining 41% vs train 14% (shift; 79 len-1 test sessions); baseline ~0, so gain = content (ask/reply/tools) vs nearly nothing; all hermes; one split; alpha not train-selected (3 values reported, all agree); target uses labelled corrections only.
+Post hoc (added after seeing the primary): strict target (drop this turn's own correction) d +0.114 (CI +0.035..+0.200). Controls added after advisor review (post hoc):
+1. Length target (turns remaining): d +0.112 (CI +0.026..+0.212), as large as the corrections target, so the probe predicts length/session kind.
+2. Length (log turns remaining) as a feature in both arms: d -0.030 (CI -0.065..+0.003); CI includes 0, so no signal beyond length. (Caveat: turns-remaining is hindsight, so rho 0.52 here is leakage; this control only shows the gain vanishes once length is known.)
+3. Non-final turns (n 417, 151 sessions), target mean of later y: d -0.034 (CI -0.157..+0.096), no signal.
 
-Verdict KEEP (weak): a session-level risk signal exists above position+history. Not a deploy decision.
+Other caveats: test zero-remaining 41% vs train 14% (shift; 79 single-turn test sessions); all hermes; one split.
+
+Verdict DROP: the primary gain is session length/kind, not owner-correction risk.
