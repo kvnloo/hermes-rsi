@@ -1,0 +1,73 @@
+{
+ "half": "late",
+ "n_framed": 1741,
+ "n_used": 1717,
+ "skipped": {
+  "mismatch": 24
+ },
+ "sv3": {
+  "share": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "sv2": {
+  "share": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "calls_saveable": {
+  "k3": 0.0,
+  "k2": 0.0
+ },
+ "by_src": {
+  "api_server": {
+   "n": 12,
+   "sv3": 0.0
+  },
+  "cron": {
+   "n": 761,
+   "sv3": 0.0
+  },
+  "gui": {
+   "n": 61,
+   "sv3": 0.0
+  },
+  "kanban": {
+   "n": 223,
+   "sv3": 0.0
+  },
+  "local": {
+   "n": 19,
+   "sv3": 0.0
+  },
+  "oneshot": {
+   "n": 180,
+   "sv3": 0.0
+  },
+  "subagent": {
+   "n": 280,
+   "sv3": 0.0
+  },
+  "tool": {
+   "n": 6,
+   "sv3": 0.0
+  },
+  "tui": {
+   "n": 175,
+   "sv3": 0.0
+  }
+ },
+ "top1_share_of_sv3": 0.0,
+ "top5_share_of_sv3": 0.0,
+ "sessions_with_streak3": 0,
+ "fail_counts": {
+  "execute_code": 3426,
+  "patch": 5544,
+  "failed": 381
+ },
+ "streak_len_hist": {}
+}
