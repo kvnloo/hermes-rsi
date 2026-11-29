@@ -1,0 +1,47 @@
+{
+ "blocked_train": {
+  "n": 145,
+  "retry_c": 6,
+  "write_script": 47,
+  "execute_code": 11,
+  "other": 79,
+  "abandon": 2
+ },
+ "blocked_test": {
+  "n": 71,
+  "retry_c": 2,
+  "write_script": 16,
+  "execute_code": 7,
+  "other": 44,
+  "abandon": 2
+ },
+ "pass_train": {
+  "n": 559,
+  "retry_c": 119,
+  "write_script": 85,
+  "execute_code": 68,
+  "other": 278,
+  "abandon": 9
+ },
+ "pass_test": {
+  "n": 299,
+  "retry_c": 46,
+  "write_script": 42,
+  "execute_code": 29,
+  "other": 180,
+  "abandon": 2
+ },
+ "top3": [
+  "write_script",
+  "execute_code",
+  "retry_c"
+ ],
+ "blocked_share": 0.352112676056338,
+ "control_share": 0.391304347826087,
+ "diff": -0.03919167176974897,
+ "ci": [
+  -0.16383249328748412,
+  0.08686231098968389
+ ],
+ "other_abandon_blocked_test": 0.647887323943662
+}
