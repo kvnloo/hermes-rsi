@@ -1,0 +1,141 @@
+{
+ "test": 47442,
+ "pos_primary": 70,
+ "pos_secondary": 148,
+ "rule|primary": {
+  "rule": {
+   "n": 1219,
+   "hits": 65,
+   "prec": 0.05332239540607055,
+   "recall": 0.9285714285714286
+  },
+  "LR-any": {
+   "n": 1219,
+   "hits": 18,
+   "prec": 0.014766201804757998,
+   "recall": 0.2571428571428571
+  },
+  "LR-primary": {
+   "n": 1219,
+   "hits": 50,
+   "prec": 0.04101722723543889,
+   "recall": 0.7142857142857143
+  },
+  "diff_rule_minus_LRprimary_CI": [
+   0.004100005882901807,
+   0.02215248406073083
+  ]
+ },
+ "rule|secondary": {
+  "rule": {
+   "n": 1219,
+   "hits": 113,
+   "prec": 0.09269893355209188,
+   "recall": 0.7635135135135135
+  },
+  "LR-any": {
+   "n": 1219,
+   "hits": 39,
+   "prec": 0.03199343724364233,
+   "recall": 0.2635135135135135
+  },
+  "LR-primary": {
+   "n": 1219,
+   "hits": 80,
+   "prec": 0.06562756357670221,
+   "recall": 0.5405405405405406
+  },
+  "diff_rule_minus_LRprimary_CI": [
+   0.014590828797731804,
+   0.04070843204052874
+  ]
+ },
+ "rule+source|primary": {
+  "rule": {
+   "n": 16,
+   "hits": 11,
+   "prec": 0.6875,
+   "recall": 0.15714285714285714
+  },
+  "LR-any": {
+   "n": 16,
+   "hits": 0,
+   "prec": 0.0,
+   "recall": 0.0
+  },
+  "LR-primary": {
+   "n": 16,
+   "hits": 4,
+   "prec": 0.25,
+   "recall": 0.05714285714285714
+  },
+  "diff_rule_minus_LRprimary_CI": [
+   0.16520976353928293,
+   0.7460497835497835
+  ]
+ },
+ "rule+source|secondary": {
+  "rule": {
+   "n": 16,
+   "hits": 11,
+   "prec": 0.6875,
+   "recall": 0.07432432432432433
+  },
+  "LR-any": {
+   "n": 16,
+   "hits": 0,
+   "prec": 0.0,
+   "recall": 0.0
+  },
+  "LR-primary": {
+   "n": 16,
+   "hits": 4,
+   "prec": 0.25,
+   "recall": 0.02702702702702703
+  },
+  "diff_rule_minus_LRprimary_CI": [
+   0.16666666666666669,
+   0.75
+  ]
+ },
+ "rule_by_source_hits_fires": {
+  "oneshot": [
+   0,
+   122
+  ],
+  "tui": [
+   0,
+   11
+  ],
+  "subagent": [
+   33,
+   404
+  ],
+  "kanban": [
+   14,
+   606
+  ],
+  "gui": [
+   6,
+   59
+  ],
+  "cron": [
+   11,
+   16
+  ],
+  "api_server": [
+   1,
+   1
+  ]
+ },
+ "rule_by_day_hits_fires": {
+  "11-28": [
+   18,
+   723
+  ],
+  "11-29": [
+   47,
+   496
+  ]
+ }
+}
