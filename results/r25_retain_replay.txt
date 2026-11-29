@@ -1,0 +1,6 @@
+mse seeds 3 base 0.2289 var 0.2342 diff +0.0053 PASS T2top1 diff +0.037
+mse seeds 5 base 0.2292 var 0.2339 diff +0.0047 PASS T2top1 diff +0.019
+mse per-seed T1 diff ['+0.0014', '+0.0111', '+0.0035', '-0.0043', '+0.0118']
+nce seeds 3 base 0.1903 var 0.1938 diff +0.0035 PASS T2top1 diff +0.006
+nce seeds 5 base 0.1899 var 0.1945 diff +0.0046 PASS T2top1 diff +0.016
+nce per-seed T1 diff ['-0.0105', '+0.0088', '+0.0123', '+0.0062', '+0.0062']
