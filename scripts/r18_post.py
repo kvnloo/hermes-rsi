@@ -41,6 +41,8 @@ for CH in (3.0, 3.5, 4.0):
     out[str(CH)] = dict(C0=float(C0), n_base=int(base.sum()), n_mid_only=int(((nm > 0) & (nl == 0)).sum()), n_long=int((nl > 0).sum()),
                         slope_mid=float(b[0]), ci_mid=np.percentile(bs[:, 0], [2.5, 97.5]).tolist(),
                         slope_long=float(b[1]), ci_long=np.percentile(bs[:, 1], [2.5, 97.5]).tolist(),
+                        adj_share=float((b[0]*(mid+C0*nm).sum()+b[1]*(lng+C0*nl).sum())/cw.sum()),
+                        adj_share_ci=np.percentile([(x[0]*(mid+C0*nm).sum()+x[1]*(lng+C0*nl).sum())/cw.sum() for x in bs],[2.5,97.5]).tolist(),
                         ttl300_share=float((mid + lng + C0 * (nm + nl)).sum() / cw.sum()),
                         ttl3600_share=float((lng + C0 * nl).sum() / cw.sum()),
                         base_resid_q=np.percentile(cw[base] - app[base], [10, 25, 50, 75, 90]).tolist())
