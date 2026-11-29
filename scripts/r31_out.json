@@ -1,0 +1,36 @@
+{
+ "train_calls": 165937,
+ "cap": 829,
+ "pos": 471,
+ "pos_fr": 88,
+ "pos_nonfr": 383,
+ "hours_fr": 3.515807825989193,
+ "hours_nonfr": 33.13524739682674,
+ "G1": {
+  "fires": 14,
+  "fr_pos_hit": 0,
+  "recall_fr": 0.0
+ },
+ "G2": {
+  "fires": 14,
+  "hits": 5,
+  "prec": 0.35714285714285715,
+  "hours": 0.4673893827199936,
+  "recall_nonfr": 0.013054830287206266
+ },
+ "G2_uncapped": {
+  "fires": 14,
+  "hits": 5,
+  "prec": 0.35714285714285715
+ },
+ "hit_keys": [
+  [
+   "('terminal', 'other', 'boat-trace-pull', 'gt120', False)|",
+   5
+  ]
+ ],
+ "gate": {
+  "G1": false,
+  "G2": false
+ }
+}
