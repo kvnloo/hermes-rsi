@@ -23,7 +23,7 @@ from .sources import Turn
 
 ENCODER = "all-MiniLM-L6-v2"
 D = 384
-DEV = "mps" if torch.backends.mps.is_available() else "cpu"
+DEV = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
 Objective = Literal["mse", "nce"]
 
 _encoder = None
@@ -86,11 +86,12 @@ def history_features(turns: list[Turn], p_ask: np.ndarray) -> np.ndarray:
 
 
 class WorldModel(nn.Module):
-    def __init__(self, in_dim: int, k: int = 8):
+    def __init__(self, in_dim: int, k: int = 8, hidden: int = 768, head: int = 256, depth: int = 1):
         super().__init__()
         self.in_dim, self.k, self.r = in_dim, k, D // k
-        self.encoder = nn.Sequential(nn.Linear(in_dim, 768), nn.GELU(), nn.Linear(768, D))
-        self.heads = nn.ModuleList(nn.Sequential(nn.Linear(D, 256), nn.GELU(), nn.Linear(256, self.r)) for _ in range(k))
+        mid = [m for _ in range(depth - 1) for m in (nn.Linear(hidden, hidden), nn.GELU())]  # depth=1 is the original net
+        self.encoder = nn.Sequential(nn.Linear(in_dim, hidden), nn.GELU(), *mid, nn.Linear(hidden, D))
+        self.heads = nn.ModuleList(nn.Sequential(nn.Linear(D, head), nn.GELU(), nn.Linear(head, self.r)) for _ in range(k))
         self.opf = OrthogonalFactorProjection(D, k, learnable=True, orthogonality_mode="qr_init",
                                               initial_basis=torch.randn(k, self.r, D))
 
@@ -106,10 +107,11 @@ class WorldModel(nn.Module):
 
 
 def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", epochs: int = 30,
-          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0) -> WorldModel:
+          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0,
+          k: int = 8, hidden: int = 768, head: int = 256, depth: int = 1, lr: float = 1e-3, weight_decay: float = 1e-4) -> WorldModel:
     torch.manual_seed(seed)
-    wm = WorldModel(x.shape[1]).to(DEV)
-    opt = torch.optim.AdamW(wm.parameters(), lr=1e-3, weight_decay=1e-4)
+    wm = WorldModel(x.shape[1], k, hidden, head, depth).to(DEV)
+    opt = torch.optim.AdamW(wm.parameters(), lr=lr, weight_decay=weight_decay)
     X, Y = torch.tensor(x, device=DEV), torch.tensor(target, device=DEV)
     for _ in range(epochs):
         wm.train()
