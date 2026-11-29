@@ -1,0 +1,20 @@
+late 719 no-gap 637 total cw 52439146
+job eta2 0.626 p 0.0000 groups 13 n 628
+tn eta2 0.531 p 0.0000 groups 12 n 632
+h eta2 0.688 p 0.0000 groups 40 n 434
+cold p25/p50/p75 k [19.918      41.99714286 50.27542857]
+job runs_all runs_nogap med_cold runs*med/total_cw
+openpaw-factory                      99   96    68.5k 0.129
+fleet-brain                          67   67    48.1k 0.062
+rsi-hourly                           60   45    47.5k 0.054
+hermes-factory-engage                65   64    41.1k 0.051
+limitless-factory                   125  125    18.5k 0.044
+z0live-research-scientist            61   13    35.8k 0.042
+ask-ledger                           36   36    45.7k 0.031
+oss-factory-gev                      33   33    44.8k 0.028
+physics-agent bench orchestrator (   88   87    16.4k 0.027
+hermes-wg-factory (recurring-failu   26   26    50.9k 0.025
+top3 share 0.245
+all-jobs runs*med cold share 0.514
+physics short n 11 cw med 16163.0 cr med 29947.0 cr==0 0
+distinct tool hashes 18 sysprompt hashes 140

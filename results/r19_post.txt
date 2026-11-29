@@ -1,0 +1,21 @@
+job  runs  med_W_k  med_cold_k  (W = cr-(n-1)cold-appended reads; rough)
+limitless-factory                   125   102.5k    18.5k
+openpaw-factory                      96   219.3k    68.5k
+physics-agent bench orchestrator (   87    23.2k    16.4k
+fleet-brain                          67   -63.7k    48.1k
+hermes-factory-engage                64    28.7k    41.1k
+rsi-hourly                           45   -81.2k    47.5k
+ask-ledger                           36   -49.0k    45.7k
+oss-factory-gev                      33     3.2k    44.8k
+hermes-wg-factory (recurring-failu   26   188.2k    50.9k
+Codex banked resets Nov 30 / Dec 1   15    16.2k     7.3k
+z0live-research-scientist            13   102.7k    35.8k
+oss-factory-noctalia                 12     5.8k    45.2k
+no-gap sessions cold<30k: 211 of 637
+[('limitless-factory', 92), ('physics-agent bench orchestrator (Opus -> Sol)', 83), ('Codex banked resets Nov 30 / Dec 1 — hourly gate', 14), ('z0live-research-scientist', 5), ('fleet-brain', 3), ('oss-factory-openseadragon', 3)]
+share from limitless+physics 0.829
+physics-agen n==2 11 cw 16163.0 cr 29947.0
+physics-agen n>=3 76 cw 16970.5 cr 56784.0
+limitless-fa n>=3 125 cw 27661.0 cr 268527.0
+jobs->hashes {'Codex banked r': 1, 'fleet-brain': 2, 'oss-factory-ge': 2, 'openpaw-factor': 2, 'ask-ledger': 2, 'rsi-hourly': 2, 'hermes-factory': 2, 'physics-agent ': 2, 'oss-factory-no': 2, 'z0live-researc': 2, 'limitless-fact': 2, 'quiet-kingdoms': 2, 'hermes-wg-fact': 1, 'oss-factory-py': 2, '(untitled)': 4, 'oss-factory-op': 2, 'hermes-rsi JEP': 1, 'N90b wake: col': 1, 'oss-lanes-rest': 1}
+hash->jobs [1, 1, 9, 2, 7, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1]

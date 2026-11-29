@@ -1,4 +1,4 @@
-"""Round 19: is cron cold-start cache-write concentrated by job? Prereg: r19_prereg.md (top-5 jobs >=50% of late cron Opus cache_write; within-job CV of cw on first-call-dominated sessions <0.5)."""
+"""EXPLORATORY, no valid prereg (see notes/r19.md). Round 19: is cron cold-start cache-write concentrated by job? Prereg: r19_prereg.md (top-5 jobs >=50% of late cron Opus cache_write; within-job CV of cw on first-call-dominated sessions <0.5)."""
 import sqlite3, numpy as np, collections
 db = sqlite3.connect("file:/Users/kvn/.hermes/profiles/tek/state.db?mode=ro", uri=True)
 S = db.execute("select started_at,cache_write_tokens,api_call_count,title,system_prompt_hash from sessions where source='cron' and model='claude-opus-5-5' and started_at>=1795336911.9 and api_call_count>0").fetchall()
