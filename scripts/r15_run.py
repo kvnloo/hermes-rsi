@@ -85,7 +85,7 @@ cmds = [cmd(r) for r in rows]
 uniq = sorted({c for c in cmds if c})
 print("unique commands", len(uniq), flush=True)
 t0 = time.time()
-with mp.Pool(8) as pool:
+with mp.get_context("fork").Pool(8) as pool:
     flags = pool.map(_det, uniq, chunksize=40)
 print("detector secs", round(time.time() - t0), flush=True)
 fm = dict(zip(uniq, flags))
