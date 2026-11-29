@@ -24,7 +24,7 @@ from .sources import Turn
 ENCODER = "all-MiniLM-L6-v2"
 D = 384
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
-Objective = Literal["mse", "nce"]
+Objective = Literal["mse", "nce", "sigreg"]
 
 _encoder = None
 
@@ -106,11 +106,13 @@ class WorldModel(nn.Module):
 
 
 def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", epochs: int = 30,
-          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0) -> WorldModel:
+          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0,
+          sigreg_weight: float = 1.0, sigreg_num_slices: int = 256, sigreg_knots: int = 17) -> WorldModel:
     torch.manual_seed(seed)
     wm = WorldModel(x.shape[1]).to(DEV)
     opt = torch.optim.AdamW(wm.parameters(), lr=1e-3, weight_decay=1e-4)
     X, Y = torch.tensor(x, device=DEV), torch.tensor(target, device=DEV)
+    sigreg_generator = None
     for _ in range(epochs):
         wm.train()
         perm = torch.randperm(len(X), device=DEV)
@@ -122,6 +124,14 @@ def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", ep
                 z = F.normalize(wm.opf.compose(pred), dim=-1)
                 logits = z @ F.normalize(Y[b], dim=-1).T / temperature
                 loss = loss + nce_weight * F.cross_entropy(logits, torch.arange(len(b), device=DEV))
+            elif objective == "sigreg":
+                if len(b) >= 4:
+                    from .sigreg import make_generator, sigreg_loss
+                    if sigreg_generator is None:
+                        sigreg_generator = make_generator(X.device, seed)
+                    loss = loss + sigreg_weight * sigreg_loss(
+                        wm.opf.compose(pred), generator=sigreg_generator,
+                        num_slices=sigreg_num_slices, knots=sigreg_knots)
             opt.zero_grad()
             loss.backward()
             opt.step()
