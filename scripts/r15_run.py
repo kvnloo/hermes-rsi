@@ -73,15 +73,25 @@ def cmd(r):
 
 
 FAM = ("script execution via", "heredoc", "recursive delete")
-fire = np.zeros(len(rows), bool)
-for i, r in enumerate(rows):
-    c = cmd(r)
-    if c:
-        try:
-            res = det(c)
-        except Exception:
-            res = (False, None, None)
-        fire[i] = bool(res[0] and res[1] and any(f in res[1] for f in FAM))
+def _det(c):
+    try:
+        res = det(c)
+    except Exception:
+        return False
+    return bool(res[0] and res[1] and any(f in res[1] for f in FAM))
+
+
+import multiprocessing as mp
+import time
+cmds = [cmd(r) for r in rows]
+uniq = sorted({c for c in cmds if c})
+print("unique commands", len(uniq), flush=True)
+t0 = time.time()
+with mp.Pool(8) as pool:
+    flags = pool.map(_det, uniq, chunksize=40)
+print("detector secs", round(time.time() - t0), flush=True)
+fm = dict(zip(uniq, flags))
+fire = np.array([bool(c) and fm[c] for c in cmds])
 print("rule fires train/test", fire[tr].sum(), fire[te].sum())
 sc = collections.defaultdict(lambda: [0, 0])
 for r, f, y_, t in zip(rows, fire, yp, tr):
