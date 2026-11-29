@@ -138,3 +138,30 @@ for name, m in arms.items():
                "prec_minus_base_CI": [float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))]}
     print(name, json.dumps(R[name]))
 out.write_text(json.dumps(R, indent=1))
+
+# ---- POST HOC (advisor-requested, not prereg) ----
+fire = arms["detector"]
+pp = np.array([bool(r["st_prior_same_pass"]) for r in te])
+a, b = fire & ~pp, fire & pp
+ds = []
+for _ in range(2000):
+    w = np.bincount(rng.integers(0, G, G), minlength=G)[g]
+    ds.append(((a & yy) * w).sum() / max((a * w).sum(), 1) - ((b & yy) * w).sum() / max((b * w).sum(), 1))
+print("POSTHOC !prior_pass vs prior_pass among fires: n %d/%d to %.4f vs %.4f diff CI %s" % (
+    a.sum(), b.sum(), (a & yy).sum() / a.sum(), (b & yy).sum() / b.sum(), [round(float(np.percentile(ds, 2.5)), 4), round(float(np.percentile(ds, 97.5)), 4)]))
+oc = collections.defaultdict(lambda: [0, 0, 0])
+for r in te:
+    if r["desc"]:
+        k = (r["source"], r["desc"][:45])
+        oc[k][0 if r["cls"] is None else (1 if r["to"] else 2)] += 1
+tot = [0, 0, 0]
+for k, v in oc.items():
+    for i in range(3):
+        tot[i] += v[i]
+print("POSTHOC test detector-fire outcomes [clean, timeout, other-class] total", tot)
+for src in ("kanban", "subagent"):
+    t = [sum(v[i] for k, v in oc.items() if k[0] == src) for i in range(3)]
+    print(" ", src, t)
+for k, v in sorted(oc.items(), key=lambda kv: -kv[1][1])[:10]:
+    print(" ", k, v)
+print("POSTHOC test timeouts total", int(yy.sum()), "without detector fire", int((yy & ~fire).sum()))
