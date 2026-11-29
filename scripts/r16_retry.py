@@ -5,7 +5,10 @@ import numpy as np
 HALF = sys.argv[1]
 AUDIT = len(sys.argv) > 2
 T0 = 1795336911.917302
-OUT = "/Volumes/sandbox/tek/rsi-lab/tracks/tokenomics/results/r16_%s.json" % HALF
+import os
+JT = float(sys.argv[3]) if len(sys.argv) > 3 else 0.8
+os.environ["SUF"] = "" if JT == 0.8 else "_jt%s" % sys.argv[3]  # retry similarity threshold (sensitivity knob; prereg value 0.8)
+OUT = "/Volumes/sandbox/tek/rsi-lab/tracks/tokenomics/results/r16_%s%s.json" % (HALF, os.environ.get("SUF", ""))
 db = sqlite3.connect("file:/Users/kvn/.hermes/profiles/tek/state.db?mode=ro", uri=True)
 sess = db.execute(
     "select s.id, s.source, s.api_call_count, s.started_at, coalesce(length(p.prompt),0) from sessions s "
@@ -76,6 +79,7 @@ def cmds_of(tcj):
 
 
 rows, skipped, streak_log = [], collections.Counter(), []
+NF = collections.Counter()
 for sid, r in S.items():
     ms = msgs.get(sid, [])
     if not ms:
@@ -119,9 +123,11 @@ for sid, r in S.items():
 
         for ci2, tool, cmd, res in seq:
             if tool == "terminal":
+                NF['term'] += 1
                 if failed(cmd, res or ""):
+                    NF['failed'] += 1
                     n = norm(cmd)
-                    if cur and jac(cur[-1][1], n) >= 0.8:
+                    if cur and jac(cur[-1][1], n) >= JT:
                         cur.append((ci2, n, cmd))
                     else:
                         close()
@@ -166,6 +172,7 @@ tt = sum(x["sv3"] for x in rows) or 1
 res["top1_share_of_sv3"] = srt[0]["sv3"] / tt
 res["top5_share_of_sv3"] = sum(x["sv3"] for x in srt[:5]) / tt
 res["sessions_with_streak3"] = sum(1 for x in rows if x["n3"] > 0)
+res["fail_counts"] = dict(NF)
 res["streak_len_hist"] = dict(collections.Counter(min(s["n"], 8) for s in streak_log))
 print(json.dumps(res, indent=1))
 json.dump(res, open(OUT, "w"), indent=1)
