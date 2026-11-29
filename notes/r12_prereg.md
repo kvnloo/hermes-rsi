@@ -1,0 +1,7 @@
+# r12 prereg (written before any test (ts>=2026-11-28 UTC) follow-up call text was printed)
+Hypothesis: after the first blocked `python -c` terminal call (deny or timeout) in a kanban/subagent session, the next <=3 tool calls fall into a few recovery shapes (write-file+run, execute_code, shell-native, -c retry, other, abandon) that a train-mined list (train = before 11-28) covers better than the same shapes cover the calls following a first PASSING pycmd (control).
+Unit: session. Window: first 3 tool calls after the blocked call (across later assistant messages; calls inside the same message count). Shape per session = first non-trivial match in call order of a train-defined ordered rule list; no calls => "abandon".
+Metric (one): share of test blocked sessions whose recovery shape is in the top-3 train shapes by train share (excluding abandon/other) vs control share for the same 3 shapes on test pass sessions; paired by bootstrap over sessions, 4000 draws.
+Power gate: train blocked sessions with >=1 follow-up call >= 60 and test blocked sessions >= 40, else INCONCLUSIVE.
+Rule: KEEP if blocked-arm top3 share >= 0.40 AND minus control >= 0.15 AND CI of the difference excludes 0. If "other"+"abandon" > 0.50 of test blocked sessions: DROP (no working pattern to name).
+Shape list is defined from TRAIN follow-up calls only; test texts printed only after commit of the list. Not scored: whether the next attempt passes (r11 trap).
