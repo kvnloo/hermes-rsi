@@ -1,0 +1,192 @@
+{
+ "n_test": 647,
+ "n_hermes_test": 647,
+ "mode_map": [
+  7,
+  1,
+  5,
+  4,
+  8,
+  9,
+  3,
+  6,
+  0,
+  6
+ ],
+ "ev_map": [
+  "run",
+  "visual",
+  "lookup",
+  "lookup",
+  "visual",
+  "run",
+  "lookup",
+  "lookup",
+  "run",
+  "lookup"
+ ],
+ "seeds": {
+  "0": {
+   "auc_all_test_harness_path": 0.5409785345452993,
+   "auc_hermes": 0.5409785345452993,
+   "mapped": {
+    "would_fire": 112,
+    "catches": 50,
+    "top_catches": 26,
+    "fires_per_catch_A": 2.24,
+    "fires_per_catch_V": 2.1538461538461537,
+    "rel_diff": -0.03846153846153855,
+    "ci": [
+     -0.22399129874315185,
+     0.22741212456413895
+    ],
+    "retained": 0.52,
+    "retained_ci": [
+     0.40476190476190477,
+     0.6428571428571429
+    ],
+    "boot_dropped": 0,
+    "edit_expected_catches": 26.0,
+    "model_minus_edit_ci": [
+     -6.740096618357488,
+     0.3098523748395383,
+     7.100192307692309
+    ],
+    "frac_edit_among_wouldfire": 0.3125
+   },
+   "allrun": {
+    "would_fire": 81,
+    "catches": 36,
+    "top_catches": 21,
+    "fires_per_catch_A": 2.25,
+    "fires_per_catch_V": 1.9047619047619047,
+    "rel_diff": -0.1534391534391535,
+    "ci": [
+     -0.26086956521739135,
+     0.20592451430113343
+    ],
+    "retained": 0.5833333333333334,
+    "retained_ci": [
+     0.4146131202691337,
+     0.6668749999999998
+    ],
+    "boot_dropped": 0,
+    "edit_expected_catches": 19.322033898305087,
+    "model_minus_edit_ci": [
+     -4.947999999999999,
+     0.25765306122448983,
+     5.345581896551724
+    ],
+    "frac_edit_among_wouldfire": 0.2716049382716049
+   }
+  },
+  "1": {
+   "auc_all_test_harness_path": 0.5414159518627577,
+   "auc_hermes": 0.5414159518627577,
+   "mapped": {
+    "would_fire": 130,
+    "catches": 51,
+    "top_catches": 25,
+    "fires_per_catch_A": 2.549019607843137,
+    "fires_per_catch_V": 2.6,
+    "rel_diff": 0.020000000000000018,
+    "ci": [
+     -0.1828858487936187,
+     0.26473057106054093
+    ],
+    "retained": 0.49019607843137253,
+    "retained_ci": [
+     0.39283963585434173,
+     0.6078431372549019
+    ],
+    "boot_dropped": 0,
+    "edit_expected_catches": 25.147727272727273,
+    "model_minus_edit_ci": [
+     -6.535662571303202,
+     0.15957446808510412,
+     7.011104177970699
+    ],
+    "frac_edit_among_wouldfire": 0.3230769230769231
+   },
+   "allrun": {
+    "would_fire": 81,
+    "catches": 36,
+    "top_catches": 18,
+    "fires_per_catch_A": 2.25,
+    "fires_per_catch_V": 2.2222222222222223,
+    "rel_diff": -0.012345679012345623,
+    "ci": [
+     -0.2304947008547009,
+     0.2506929637526649
+    ],
+    "retained": 0.5,
+    "retained_ci": [
+     0.3947169059011164,
+     0.6410714285714286
+    ],
+    "boot_dropped": 0,
+    "edit_expected_catches": 19.322033898305087,
+    "model_minus_edit_ci": [
+     -6.250604838709678,
+     -1.03125,
+     4.258170280274986
+    ],
+    "frac_edit_among_wouldfire": 0.2716049382716049
+   }
+  },
+  "2": {
+   "auc_all_test_harness_path": 0.5483612853667904,
+   "auc_hermes": 0.5483612853667904,
+   "mapped": {
+    "would_fire": 124,
+    "catches": 48,
+    "top_catches": 24,
+    "fires_per_catch_A": 2.5833333333333335,
+    "fires_per_catch_V": 2.5833333333333335,
+    "rel_diff": 0.0,
+    "ci": [
+     -0.2037247474747474,
+     0.2620238095238096
+    ],
+    "retained": 0.5,
+    "retained_ci": [
+     0.3947169059011164,
+     0.6274623803009576
+    ],
+    "boot_dropped": 0,
+    "edit_expected_catches": 25.454545454545453,
+    "model_minus_edit_ci": [
+     -7.408602205958147,
+     -0.7488317757009355,
+     5.801999999999999
+    ],
+    "frac_edit_among_wouldfire": 0.2903225806451613
+   },
+   "allrun": {
+    "would_fire": 81,
+    "catches": 36,
+    "top_catches": 20,
+    "fires_per_catch_A": 2.25,
+    "fires_per_catch_V": 2.0,
+    "rel_diff": -0.11111111111111116,
+    "ci": [
+     -0.2592592592592592,
+     0.15390625000000005
+    ],
+    "retained": 0.5555555555555556,
+    "retained_ci": [
+     0.42857142857142855,
+     0.6666666666666666
+    ],
+    "boot_dropped": 0,
+    "edit_expected_catches": 19.322033898305087,
+    "model_minus_edit_ci": [
+     -4.854956011730206,
+     0.1841133004926121,
+     4.668867924528301
+    ],
+    "frac_edit_among_wouldfire": 0.2716049382716049
+   }
+  }
+ }
+}
