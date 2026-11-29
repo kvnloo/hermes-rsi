@@ -1,0 +1,15 @@
+clean 1715 full(ask-time filters) 2862
+train 1211 test clean 504 test full 674 test sessions 37
+primary full-unseen n 655 r51-primary 488 new 167 gap 0 sessions 37
+post-SNAP strict asks (counts only, no latency used) 0 sessions 0
+W1129 15:05:42.614000 60979 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 22696.93it/s]
+primary_full_unseen {'n': 655, 'base': np.float64(0.0014), 'var': np.float64(0.2412), 'delta': np.float64(0.2398), 'ci': [0.146, 0.35]}
+new_only {'n': 167, 'base': np.float64(0.0823), 'var': np.float64(0.3185), 'delta': np.float64(0.2362), 'ci': [-0.004, 0.441]}
+gap_only {'n': 0}
+nongap {'n': 655, 'base': np.float64(0.0014), 'var': np.float64(0.2412), 'delta': np.float64(0.2398), 'ci': [0.149, 0.346]}
+POST1 r51 reproduction on seen rows n 488 base -0.019 var 0.212 delta 0.231 (r51: -0.019 0.212 0.231)
+POST2 gap flag count: all full asks 51 of 2862 ; test-session full asks 0
+POST3 max ts pre-SNAP 1795976682.161844 SNAP 1795984893 max ts post-SNAP 0
+POST3b new rows 167 last-of-session among unseen test asks 35
