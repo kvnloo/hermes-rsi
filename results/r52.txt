@@ -1,0 +1,16 @@
+W1129 15:03:39.061000 58864 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+dedup n 1482
+train 1037 test 445 pos 77 thr 258574.39999999994
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 27184.33it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+base alpha 10 cv mse 1.408
+var alpha 1 cv mse 0.734
+kanban rows with header not matched by strip: 20
+PRIMARY kanban nodup(cos<0.9) n 382 pos 75
+  AUC base 0.916 var 0.938 delta 0.022 CI [-0.003  0.053]
+kanban all n 386 pos 76
+  AUC base 0.917 var 0.939 delta 0.023 CI [-0.002  0.053]
+pooled n 445 pos 77
+  AUC base 0.919 var 0.944 delta 0.025 CI [0.003 0.053]
+pooled nodup n 410 pos 76
+  AUC base 0.922 var 0.941 delta 0.019 CI [-0.004  0.048]
