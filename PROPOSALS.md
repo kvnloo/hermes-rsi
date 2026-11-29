@@ -51,3 +51,8 @@ What: use the existing extract (velocity r8b: ~999 turns, tek 881) and `label --
 
 ## P7 addendum (round 31): pause label spend
 300 labelled turns are 99.7% Opus; session cost tercile shows no >=0.15 correction association (r31). Further P7 labels cannot answer cheaper-model routing without the P1 randomized pin; stop labelling until P1 exists.
+
+## P8 (round 37): pause or back off the RSI lab loop
+- What: stop the back-to-back rounds, or rerun only after P3/P1/P5 land or new data accrues (failures lane gate: no r24_gate.py rerun before 2026-11-30 00:00Z).
+- Evidence: tokenomics r28, r32, r34, r36, r37, velocity r35, r36 and failures r35, r36 are null rows; every offline lane is closed (r10, r11, r12, r16, r25, r26, r33, r35).
+- Risk: none, the lab only loses idle rounds. Undo: restart the loop.
