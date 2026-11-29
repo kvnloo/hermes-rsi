@@ -1,6 +1,16 @@
 rows 5643
 used 5190 dropped no-token 453
 pooled 5190 tool:rho=0.926 msg:rho=0.918 api:rho=0.888 top10ov=0.763 cacheR_rho=0.961 cost_rho=0.579
+--- addenda
+cache_read share: 0.96
+priced 4647 zero-cost among used 543
+priced-pooled 4647 tool:rho=0.918 msg:rho=0.914 api:rho=0.902 top10ov=0.871 cacheR_rho=0.983 cost_rho=0.918
+priced src=kanban 1820 tool:rho=0.905 msg:rho=0.893 api:rho=0.865 top10ov=0.813 cacheR_rho=0.973 cost_rho=0.917
+priced src=cron 1610 tool:rho=0.923 msg:rho=0.924 api:rho=0.920 top10ov=0.919 cacheR_rho=0.984 cost_rho=0.950
+priced src=oneshot 411 tool:rho=0.781 msg:rho=0.756 api:rho=0.713 top10ov=0.659 cacheR_rho=0.964 cost_rho=0.373
+priced src=gui 211 tool:rho=0.955 msg:rho=0.959 api:rho=0.973 top10ov=0.762 cacheR_rho=0.967 cost_rho=0.969
+boot rho_tool-rho_msg CI [0.0075 0.0094]
+--- strata
 src=kanban 2259 tool:rho=0.920 msg:rho=0.903 api:rho=0.853 top10ov=0.640 cacheR_rho=0.946 cost_rho=0.292
 src=cron 1610 tool:rho=0.923 msg:rho=0.924 api:rho=0.920 top10ov=0.919 cacheR_rho=0.984 cost_rho=0.950
 src=oneshot 506 tool:rho=0.867 msg:rho=0.851 api:rho=0.796 top10ov=0.920 cacheR_rho=0.861 cost_rho=-0.106

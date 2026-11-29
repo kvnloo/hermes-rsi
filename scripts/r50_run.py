@@ -45,6 +45,21 @@ def ev(m, name):
 
 
 ev(ok, 'pooled')
+print("--- addenda")
+print("cache_read share:", round(A[ok, 4].sum() / (A[ok, 3].sum() + A[ok, 4].sum()), 3))
+priced = ok & (A[:, 5] > 0)
+print("priced", priced.sum(), "zero-cost among used", (ok & (A[:, 5] == 0)).sum())
+ev(priced, 'priced-pooled')
+for s, n in collections.Counter(src[priced]).most_common(4):
+    ev(priced & (src == s), 'priced src=' + s)
+rng = np.random.default_rng(0)
+idx = np.where(ok)[0]
+d = []
+for _ in range(300):
+    b = rng.choice(idx, len(idx))
+    d.append(spearmanr(A[b, 0], A[b, 3])[0] - spearmanr(A[b, 1], A[b, 3])[0])
+print("boot rho_tool-rho_msg CI", np.percentile(d, [2.5, 97.5]).round(4))
+print("--- strata")
 for s, n in collections.Counter(src[ok]).most_common(6):
     ev(ok & (src == s), 'src=' + s)
 for s, n in collections.Counter(mod[ok]).most_common(4):
