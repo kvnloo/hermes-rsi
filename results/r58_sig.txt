@@ -1,0 +1,13 @@
+episodes total 90 early 42 held 48
+perday [('11-18', 1), ('11-19', 1), ('11-20', 4), ('11-21', 3), ('11-22', 8), ('11-23', 3), ('11-24', 13), ('11-25', 2), ('11-26', 7), ('11-27', 11), ('11-28', 20), ('11-29', 17)]
+held root sessions 47 early roots 40
+early sigs top [(5, 5, 'gh pr'), (3, 3, 'ls'), (2, 2, 'ssh groot'), (2, 2, 'ssh connecttimeout=8'), (2, 2, 'ls bin'), (1, 1, 'which uv'), (1, 1, 'ssh batchmode=yes'), (1, 1, 'sleep 300;'), (1, 1, 'set pr154694;'), (1, 1, 'set pipefail;'), (1, 1, 'sed 1,40p'), (1, 1, 'scp .')]
+mined set ['gh pr', 'ls', 'ls bin', 'ssh connecttimeout=8', 'ssh groot']
+held terminal calls 48260 flagged 2631 rate 0.0545 flagged non-episode 2628
+recall 3/48 = 0.062 ; lift 1.1 ; matched roots 3
+matched exit codes Counter({'1': 3})
+held trigger sigs top [('ssh batchmode=yes', 3), ('boat exec', 2), ('rm v5-dbg', 1), ('pkill http.server 0 --bind', 1), ('for h', 1), ('-s 100.117.226.39:5555"', 1), ('rm r06', 1), ('pkill blender.app;', 1), ('rm l10k_all_dry', 1), ('git branch', 1)]
+missing cmd in held 0
+wilson 95% for recall: 0.021-0.168
+empty cmd: held calls 0 of 48260 ; early episodes 0
+max row ts 2026-11-29 22:56:49 run at 22:57:16
