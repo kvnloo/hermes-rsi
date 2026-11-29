@@ -1,0 +1,3 @@
+flagged calls 712 blocks 345 block sessions 244
+primary: sessions 280 P(block|earlier block) 0.293 (n=345) vs none-yet 0.665 (n=367) ratio 0.44 CI 0.32..0.60
+sensitivity no-header-text calls only: sessions 275 P(block|earlier block) 0.789 (n=128) vs none-yet 0.792 (n=308) ratio 1.00 CI 0.87..1.12
