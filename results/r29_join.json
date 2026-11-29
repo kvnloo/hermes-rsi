@@ -1,0 +1,1413 @@
+{
+ "summary": {
+  "n": 152,
+  "joined": 150,
+  "join_rate": 0.987,
+  "unjoined": {
+   "no tools in window": 2
+  },
+  "flip": {
+   "k": 0,
+   "n": 150,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.025
+   ]
+  },
+  "table_logged_x_rec": {
+   "L0R0": 49,
+   "L0R1": 0,
+   "L1R0": 0,
+   "L1R1": 101
+  },
+  "logged_missing": {
+   "n": 49,
+   "agree": 49,
+   "ci": [
+    0.927,
+    1.0
+   ]
+  },
+  "flip_by_arm": {
+   "control": {
+    "n": 90,
+    "flips": 0
+   },
+   "treat": {
+    "n": 60,
+    "flips": 0
+   }
+  },
+  "unjoined_by_arm": {
+   "control": 2
+  },
+  "flip_by_direction": {},
+  "G_pass": true,
+  "verdict_hint": "PASS"
+ },
+ "rows": [
+  {
+   "sid": "local-3249aa105c4d7a6567d5f3a199e1f5e28141f117d8722cc591b0424f0e5c9c0a",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 70
+  },
+  {
+   "sid": "local-495abeaa7432a5da8d209a9f3fe14bebec1537e9eaebf30e68ab20ea37dcb188",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 38
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "run",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 4
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 5
+  },
+  {
+   "sid": "local-6d17bdd253195ea631efca7ae5ba040ba739754983eefae5d27acc4a65d25a11",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 22
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": false,
+   "why": "no tools in window"
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "run",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 1
+  },
+  {
+   "sid": "local-363214d34c75bf9af88d53c285b3960c81fce0cca1a609a0a376891cd18de4d0",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 98
+  },
+  {
+   "sid": "local-c95f5a9c5dd4bc92f902a3a7bc85f79c2780ec966b875582899f93c13bd6cf9d",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 111
+  },
+  {
+   "sid": "local-21c9322c8f73907d97ea2db774342d4d346bafb8df27fd65b0ad23801f070b9b",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 119
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "local-48812e171bcf500e0173036e818d3f7b257925db39ba842854e35337dbdb47af",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 38
+  },
+  {
+   "sid": "local-c6d877ca3236c2a6d3c33733a79eeb64213104e258a344e15f944b55b9e1d1f7",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 85
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "local-f3f43ae5f281fff494cd420649981cae11fce1f5f4fb2d8c5e5b546d714c57ce",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 158
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 3
+  },
+  {
+   "sid": "local-e73e23a0e55c6541f7bf827b61f161090f453352a6589e5b8bb99997b0458640",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 134
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 3
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 5
+  },
+  {
+   "sid": "local-ea9eb35a80ea95b97552dfa68ed220f01f94ded1c0b7aa272b3df03c621fbd6f",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 196
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "run",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 1
+  },
+  {
+   "sid": "local-4fd1eeb0329f2978130fbe13a92d4ca31917d8328c93437398be8fa72657b583",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 122
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "local-c40e2c9c52f0119733c82919e09118f016a3aafd50d9c7a6ff1f32ee85f2b3f1",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 161
+  },
+  {
+   "sid": "local-f37a47574ef81ed6a9319d95cd2e27fb1d88b6534fc0013c8e20fdd87725c356",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 93
+  },
+  {
+   "sid": "local-422bd7bcc38560ea1dd5852182f13723f6514793c6e3cff7d57a547f980d0c75",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 45
+  },
+  {
+   "sid": "local-0770ac1554a90881b2464902552e6dc72e7c876c8df13626b74285e9fa3cf367",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 51
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 3
+  },
+  {
+   "sid": "local-9f7ff488717e295efce1cc16cf87dcb9e223c38a955e01d2915c9e551ab258bc",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 155
+  },
+  {
+   "sid": "local-e033f63593ba7c2bf9229386e35c3fe461aa6b01f6a856ecc3ba27b505bda4c9",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 40
+  },
+  {
+   "sid": "local-f75842988c89fc31160d2ce126ee9e778db63d32f2454c1e28ab722d36c1aa0a",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 59
+  },
+  {
+   "sid": "local-46bda4d6170f1bed85594faf49e86185108b6f83f8cf76fa7129fcfb36f221b5",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 126
+  },
+  {
+   "sid": "local-ed35d76c11cb87089ac721633c0e521f67ed3c1e69b0d5f1cba84b95fc5b643b",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 92
+  },
+  {
+   "sid": "local-d270cd482ba3c8a322081793ab41360ea080c293149e143eb07b04f869e1a640",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 146
+  },
+  {
+   "sid": "local-2662cbdfec853e76180af2e43b78d3c1a8e1d913d07a1ba9004653be0d87a663",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 69
+  },
+  {
+   "sid": "local-59081cdd08c6823a4283806f3ea0e619924ace740cd7b8c13fb6ea11d41835a0",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 82
+  },
+  {
+   "sid": "local-cb8f8b8e2a44ce312a3c5d7bc009745b7f5a920903e797189927547be1a47978",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 116
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 15
+  },
+  {
+   "sid": "local-4b4e1723a711c2e156545dad900ef1d073f4137cf9bbf41b045354ec3b42f923",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 123
+  },
+  {
+   "sid": "local-b3c5981877cf304117cef5853434190c67d6ce29a6ec09cc15e569033772ebf4",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 144
+  },
+  {
+   "sid": "local-f0b55fed16fe35cabf5513aed6548f37669932a4033aba5a14ec500ec6739b0c",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 133
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 16
+  },
+  {
+   "sid": "local-6a0f93daa7dbb64f5d21202c9760d773e9d560c79602733ca8bf9e7ab904a20f",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 134
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 13
+  },
+  {
+   "sid": "20261120_005757_9be77e",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 42
+  },
+  {
+   "sid": "64a45aae-fefe-4e4e-b9df-357e63df5725",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 2
+  },
+  {
+   "sid": "20261120_185307_543ad6",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 92
+  },
+  {
+   "sid": "64a45aae-fefe-4e4e-b9df-357e63df5725",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 16
+  },
+  {
+   "sid": "20261120_192844_dc49e5",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 13
+  },
+  {
+   "sid": "20261120_192844_f36329",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 38
+  },
+  {
+   "sid": "20261120_192844_245560",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 38
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 5
+  },
+  {
+   "sid": "local-32f05f1fcb39d3028479f88443e72e5b6ba4a4272c7579a2fd819631e431be17",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 341
+  },
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 19
+  },
+  {
+   "sid": "20261120_204119_739928",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 54
+  },
+  {
+   "sid": "local-b1a27e14e27d6cddb27c02e336aa0d51af783f36f2fc6823fd918b0665e1c205",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 88
+  },
+  {
+   "sid": "local-b1a27e14e27d6cddb27c02e336aa0d51af783f36f2fc6823fd918b0665e1c205",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 89
+  },
+  {
+   "sid": "20261120_204119_739928",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 10
+  },
+  {
+   "sid": "local-b5f04b906d48d083c412df4564dfab8ab00ceab1830aee0c2c41d96995a4b307",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 61
+  },
+  {
+   "sid": "local-b901d4b05e091d86ebf1918bfb27076de941e096302f005728dce103c5d7fcef",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 137
+  },
+  {
+   "sid": "local-972106cd6bc16a79a941aeb3b0a764ebed24a3164a5220674f28f48dd9775dbb",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 93
+  },
+  {
+   "sid": "local-f4a889e019818e25f5ac9e1d877ec8632584979f35fcf2c76e2b368f5f1d2a17",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 49
+  },
+  {
+   "sid": "local-e5c12b634ccc1eec081e76d81c3097adc4ab9a8dd1526843560962f5f7aa1930",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 24
+  },
+  {
+   "sid": "local-8be4ce4d4fb4d085540775aaee9af310f16fe00c9b71dc182ec4a3666e13f934",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 18
+  },
+  {
+   "sid": "local-be4fab59ff7fa3e6584d0e47e84f3dd7d9c015d8cc1ff93ce36d9396fa84b962",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 21
+  },
+  {
+   "sid": "local-760b9a3fcd11a004f18954d2c36f1d897a1306bec707f64d3b798c9e1ab2092c",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 24
+  },
+  {
+   "sid": "local-3613c6c65cae014a2017d100d5a5a20322981431ed4fac9329d496791ffae347",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 25
+  },
+  {
+   "sid": "local-f3ec5f479d823a3a9a2df53805c541214d92308026e245f7a0543a86d1b11675",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 21
+  },
+  {
+   "sid": "local-8bd5723050e6a865fad62e7d5105690a525d4f6d18fc1d9d9126871f7dc3698c",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 213
+  },
+  {
+   "sid": "local-6a909c772cc32723bba0ad646f1af6fcafc8f810b4aa964b4e3083a170e44b02",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 46
+  },
+  {
+   "sid": "local-e58bd35dda48110ff303b1ff15c5568e9b1b55f97e02c275f68855f90e28d49e",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 19
+  },
+  {
+   "sid": "local-41cbaa42a3290a504f9deec21c7616eee840ec3f0f836201509cc0c1d5bfdb26",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 20
+  },
+  {
+   "sid": "local-924d78decd274b024ff7052678813d232ba120c5baf490877da98ff6e2cdb417",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 10
+  },
+  {
+   "sid": "local-6f85190395bf3bbb15e5b70fd85458141fac1ee8fb79d92994de7e9ac2dea945",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 9
+  },
+  {
+   "sid": "local-b56529936c099f314c418c44204a3858d5e70dcaf5ddceda1af30cb127c93d62",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 34
+  },
+  {
+   "sid": "local-31a1f1be5f659cfda495c0f17f9976d0d278677a48c26ed5edbe8709e4ccba0c",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 28
+  },
+  {
+   "sid": "local-cf5f3fe18d5e62cd944a00f3d7f80e120e8262f0a79bfb6eda9d042da98bef06",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 22
+  },
+  {
+   "sid": "local-0a5c9401ee54cf080237fed425261fde2cab83b1bb1caa9e68a80313ea4949d6",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 14
+  },
+  {
+   "sid": "local-effe0dac43f557d115fade30043d8ea929771525c06d5f341f270c9fb5024c90",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 12
+  },
+  {
+   "sid": "local-abd90b22655015fb94bc899c3bc63300173b4fec24ff94950c2042fa87f02782",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 18
+  },
+  {
+   "sid": "local-47d2f9066b6fe1bca630e96144f5486e35d9051c7d79c3f76161cfef6e3ba6c2",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 17
+  },
+  {
+   "sid": "local-3382f7d9a31b15b737b0546ab45f33bc09905ec644d24608df0d113a7c43a49b",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 45
+  },
+  {
+   "sid": "local-f96792013b290403212e1dd679eb8e1873f3ae0098077d8ca9eea38c25952f17",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 13
+  },
+  {
+   "sid": "local-347d06dbe6dcf712a34aaf6d42dadc4784fec2fe30190cc24f03e3d278e37383",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 25
+  },
+  {
+   "sid": "local-d1d78421bed117c55727be92a257ec2a29481c20952bae72ac975c8a563af192",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 15
+  },
+  {
+   "sid": "local-c8df7b3108f782918d2801b43201816190a72d4241568cb2166fe03060052fef",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 475
+  },
+  {
+   "sid": "local-70e73f4b184050018d09d69e9c676a1e6e33d029ad665ee8e0b2cff51f43b7ec",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 14
+  },
+  {
+   "sid": "local-d9ec4f07290b75c68ed746e5a7ef5af0d707d7e22dbf8ff83ec836b8e5fa3b18",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-6ddba9d4f56b34b5fee951ab6039cbdb0ddb26d5927a0d56a7513acf16cb8c19",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 10
+  },
+  {
+   "sid": "local-0c3c619e1e131a7775716389fb36d7bde3279470161b15c26027196fdd030143",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-5d53d272f02fd7e000bea8d152b718e5fac599cf456bb94ff75dfe9b2280f1c2",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-64ef76632cd258d3a4e16a64b0cc4cbaa975e2b1467b84b64ce1a88de450dde3",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 8
+  },
+  {
+   "sid": "local-b9e226f9f9eb72d8ff7aada4df8e52a8a848f9a1f7a9926af7eac4e1f30675de",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-2f8c744446c2b66c7f69ec6a4bf408a450e2f81b9ea72ce6b5140d861493429d",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-c3987479417b509821669b027f516236a5aadcc863fedf3bd09dc09ae4df1092",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-678488e7cd1730d4723872e85370903704fa165e5067b21a4f830d3c651c8bc7",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-9bb29e6b2b805d45ac6e6632f11fb2886e6340d27e1fce3aec5a763b111639e2",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-f02e188aff9d4be46bfb5bf590194175091f72f4257e0baaf6286f4f7bd7e2d5",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-a93b0c9559b1191e8ec7e1479c4e2be36122b002d6359be6193157bdc4e5b808",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-4839e8f56fae2d042954c60e9ed947664ef089f8062c980786d249ef5b3b72a6",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-180125d9f731b6c497a0f8c45c1ad700ed3374bda2aedde1920a6b09f2c61ed6",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 9
+  },
+  {
+   "sid": "local-88c792a63b3cbeb719a3dd76b395b95488cc61123ef16e5f354b7c44bfdaf94a",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-1017d34e3a5ad32bc3f3eceb6695a952edb424a94f49e87d747dcf89cb9afffe",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-07234eaea79abace68c6cceec0db2e92ccf4edcb00985335770e8fecb25bfcaa",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-5cf8351a56942431b4490670c09fd118e1cad176416724ed9508104dbdd8f88e",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-dcf7989dac67e96704644179fdf931be8fef3d64fd5b676f901bc3333331b447",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 9
+  },
+  {
+   "sid": "local-cfd57bb95c9834dc6dc87b4f5a4a5bdbdf7984b43bc4b6f8f38e5edc07a41974",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-f80fed542d6189a529206f98fdca228432c4460ad7e73e89e473c0446cc15573",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-e985f2fbfcc7370c9db05dbe08cba2876e0b4ab9dff0bebb1d1db1b1ad8a7627",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-7ece4f6222beaebb0d33a7c215d989d721080ecf5e1b973fdbbc1b1a9d533c99",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 6
+  },
+  {
+   "sid": "local-d4f2fd56b49510688b411ffcca79c2c244df884f7c0310bd89bc23d38aee4fd1",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-73e18c44c7a9bdf2d67806a5f75de307c3e1dd431a4ac1ab68cbff61e091e863",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-558352e3cfb55c1741c3fd48ddca229cc84ca18aa1f0928525fd9443c8eb95f8",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-20fcffe1e6e6f02b4375e000db83abbc52659760c23823934973123be8ceb336",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-f77706ddad7dfce956ac9d329198f452534ca45e3e7750c586632c7b0dad34e7",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 10
+  },
+  {
+   "sid": "local-b9a4c368335aae3cb47b3dd7349b405795180f279a53126daafa79d53537c3ed",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 11
+  },
+  {
+   "sid": "local-29acba408e90348ed58b6bcf42e74ecb0c2ba5183b00d541a5ef90e0ef7a2c87",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 8
+  },
+  {
+   "sid": "local-1887720f6c49262592bc11add0cd28da01914cd901430b5a79d4293c61ff4541",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 9
+  },
+  {
+   "sid": "local-968d090547d4deebdf134dfb63addb1bac53140a82a2a701fa3a76a7c3e35f12",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 7
+  },
+  {
+   "sid": "local-ee4d2dbd97d9d05683b8b0524ae1d6af60178226ab3146afa76ecc78249dbcb7",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 9
+  },
+  {
+   "sid": "local-6df0ffd020c96f573e5d0f42de2761123f53fbc58c994f3ce1e64777357738bd",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 18
+  },
+  {
+   "sid": "20261121_075620_ab29b2",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 14
+  },
+  {
+   "sid": "local-76134091038152c5d3297633c35dfdcefbeb3d593826fb726450ad86aee2078d",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 91
+  },
+  {
+   "sid": "local-85b8ca4d3a653db3f53d7c9751f8838848dd2b9881b8e5bc05361359c8e10f9c",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 16
+  },
+  {
+   "sid": "local-d017ac705d5c8a0f7147b8f97b85da58aac8ea6f0997e609b45396438dd06ffb",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 32
+  },
+  {
+   "sid": "local-2dcc6a4b0b2ffb2b66126b166018ed82ad6eca7bd34612f5e9ba56b6a218e486",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 132
+  },
+  {
+   "sid": "local-e8128f4d9d75d79dbce9a176b99adae75978254f2ac70ee77d77a471becf2e76",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 26
+  },
+  {
+   "sid": "local-ad6c07ab4c890fb09d51f53eb40f468421b728ffda71cdcd30f16401795b8dcf",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 27
+  },
+  {
+   "sid": "local-019a64134b16413564a94aa5389e78c65e7d396c0665c83dfcd3d64fb6547b1f",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 77
+  },
+  {
+   "sid": "local-b67ed899b3bf55facc6503424af63490c7a0acc2e3b2300be808bb0d56eb4bff",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 23
+  },
+  {
+   "sid": "local-0ab7389de7298ea3abb48d7177a7fe8530356b232d66721ec51d08aebeb4218d",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 143
+  },
+  {
+   "sid": "local-c578f0c84a6db0faa3b9472f5ded1f3422a3b4d93322b66e200d28af2fc7dcc4",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 62
+  },
+  {
+   "sid": "local-960755b03dd66e93bcce32244bf10146860696e24baa61da6794d92ca6305749",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 64
+  },
+  {
+   "sid": "local-8b11c7cb236d14a1788cbb438e36f584de7521396ae39066f88883b07a52c8dc",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 75
+  },
+  {
+   "sid": "local-2b71f9f9aacc39eddbaa9c6ebeabd9ee489163b981b0b1f8123e296eb64527fc",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 4
+  },
+  {
+   "sid": "local-dbfb699d6ccb6591763b71f0eb5c6bd85ba3ffcf8703202b132910d34f0e0f3d",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 78
+  },
+  {
+   "sid": "local-2088f48f643dc9e2a3a8a0fbea1befa5284a66bfec2cd56478ac1f134be187fa",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 105
+  },
+  {
+   "sid": "local-7b982f0aba7570cf10e93624859e4cfe81a78f4ba67bc1271b8752b93111b2dc",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 35
+  },
+  {
+   "sid": "local-db96f26067da99dca28ef30f65d068a6f4449cbd0e258472a8079380e4ce2faa",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 34
+  },
+  {
+   "sid": "local-66e7d8bda4d21297fa5e8a4519c54759edfd15278cffc040628ff34f86affcd5",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 73
+  },
+  {
+   "sid": "local-766aab014540c3221b47b97b631ea3744391648dc914ce603978d9c078186bab",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 147
+  },
+  {
+   "sid": "local-fc37a52dcbb55439f2548fbe3694d37bea7f26e6d807990705d1d00e34a8631f",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 273
+  },
+  {
+   "sid": "local-e8b9e574e308a4893fa5d5f3feeff01cbb30b473a75d202b94882c01c87af96d",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 272
+  },
+  {
+   "sid": "local-fd9f9a7b7cd90347519ded4cdd5449756ed174dded3d501104c9d2011d3e6715",
+   "arm": "control",
+   "joined": false,
+   "why": "no tools in window"
+  },
+  {
+   "sid": "local-162c398646bee5713675aee69ad6659077f338b6eaddbbe7fa8e72955f69e593",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 124
+  },
+  {
+   "sid": "local-7ab92304d3208d9992d7411e8f5eabe9a43dde05bde88f6256f1ba6f2cbc4899",
+   "arm": "control",
+   "joined": true,
+   "kind": "visual",
+   "logged": 0,
+   "rec": 0,
+   "ntools": 31
+  },
+  {
+   "sid": "local-681ec0710197f1a81b19ead4522784854a94ec2b2f38fd44d33555a6cf29fcaf",
+   "arm": "control",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 76
+  },
+  {
+   "sid": "local-48e53dbd46a993b13cba1215f30774fe07c4675ce0a25d406cebd39aa19e66c2",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 99
+  },
+  {
+   "sid": "local-93493a73ef48fffa0511424dec0e44dc434e33615e131ba8eab5a9409bd8456f",
+   "arm": "treat",
+   "joined": true,
+   "kind": "lookup",
+   "logged": 1,
+   "rec": 1,
+   "ntools": 119
+  }
+ ]
+}
