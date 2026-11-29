@@ -13,7 +13,7 @@ from rsi_sidecar import toolfail as T
 work, out = Path(sys.argv[1]), Path(sys.argv[2])
 H = Path.home() / ".hermes/profiles"
 sp = json.loads((work / "toolfail_split.json").read_text())
-K, MINN, MINP = 10, 10, 0.30
+K, MINN, MINP = 10, 10, float(sys.argv[3]) if len(sys.argv) > 3 else 0.30  # argv[3] floor override = post hoc rerun
 
 
 def cmdtext(a):
