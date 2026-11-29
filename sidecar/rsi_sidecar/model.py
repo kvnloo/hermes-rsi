@@ -24,7 +24,7 @@ from .sources import Turn
 ENCODER = "all-MiniLM-L6-v2"
 D = 384
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
-Objective = Literal["mse", "nce"]
+Objective = Literal["mse", "nce", "hardneg", "cosine"]
 
 _encoder = None
 
@@ -106,7 +106,9 @@ class WorldModel(nn.Module):
 
 
 def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", epochs: int = 30,
-          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0) -> WorldModel:
+          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0,
+          hardneg_beta: float = 1.0, hardneg_margin: float = 0.1,
+          hardneg_margin_weight: float = 0.5, cosine_weight: float = 1.0) -> WorldModel:
     torch.manual_seed(seed)
     wm = WorldModel(x.shape[1]).to(DEV)
     opt = torch.optim.AdamW(wm.parameters(), lr=1e-3, weight_decay=1e-4)
@@ -122,6 +124,14 @@ def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", ep
                 z = F.normalize(wm.opf.compose(pred), dim=-1)
                 logits = z @ F.normalize(Y[b], dim=-1).T / temperature
                 loss = loss + nce_weight * F.cross_entropy(logits, torch.arange(len(b), device=DEV))
+            elif objective == "hardneg":
+                from .hardneg import hardneg_terms
+                nce, margin = hardneg_terms(wm.opf.compose(pred), Y[b], temperature=temperature,
+                                           beta=hardneg_beta, margin=hardneg_margin)
+                loss = loss + nce_weight * nce + hardneg_margin_weight * margin
+            elif objective == "cosine":
+                from .hardneg import cosine_loss
+                loss = loss + cosine_weight * cosine_loss(wm.opf.compose(pred), Y[b])
             opt.zero_grad()
             loss.backward()
             opt.step()
