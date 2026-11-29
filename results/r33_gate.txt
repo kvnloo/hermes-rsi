@@ -1,0 +1,1 @@
+{"train": 165937, "test": 47951, "test_tool_timeout": 116, "test_tt_nonFR": 87, "test_first_in_session_tt": 96, "N_nonFR_first": 68, "test_sessions": 1079, "train_sessions": 4276, "overlap": 0}

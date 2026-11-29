@@ -1,0 +1,28 @@
+{
+ "dry": false,
+ "n_test": 47951,
+ "N_pos": 68,
+ "cap": 239,
+ "prior": {
+  "fires": 239,
+  "hits": 4,
+  "prec": 0.016736401673640166,
+  "hours": 0.09231792635387845,
+  "verbatim_in_train": 0,
+  "fr_tt_fires": 0
+ },
+ "lr": {
+  "fires": 239,
+  "hits": 10,
+  "prec": 0.04184100418410042,
+  "hours": 0.288360461725129,
+  "verbatim_in_train": 0,
+  "fr_tt_fires": 17
+ },
+ "diff": 6,
+ "diff_ci": [
+  0.0,
+  12.024999999999977
+ ],
+ "bar_met": false
+}
