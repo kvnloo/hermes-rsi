@@ -19,6 +19,10 @@ exec(src[src.index("MUTATION_TOOLS"):src.index("def arm_of")], ns)
 evidence_present = ns["evidence_present"]
 d = H.load(work, CLI.turns_of(work), L.load(work / "labels.json"))
 tr, te = ~d.test, d.test
+import os
+LEAK = len(sys.argv) > 1 and sys.argv[1] == "leak"  # post hoc positive control: fit on ALL turns incl. test, seed 0 only
+if LEAK:
+    tr = np.ones_like(tr)
 ver = json.loads((work / "current.json").read_text())["version"]
 shipped = json.loads((work / "models" / ver / "modes.json").read_text())
 sh_cent = np.load(work / "models" / ver / "bank.npz")["centers"]
@@ -62,7 +66,7 @@ def edit_expect(wi, y):
 
 
 y = d.y
-for seed in (0, 1, 2):
+for seed in ((0,) if LEAK else (0, 1, 2)):
     wm = M.train(x[tr], d.emb["next"][tr], objective="nce", seed=seed)
     lat = wm.predict(x)
     z = np.hstack([x, lat])
@@ -100,4 +104,4 @@ for seed in (0, 1, 2):
                        "frac_edit_among_wouldfire": float(edit[wi].mean())}
     out["seeds"][seed] = res
     print("seed", seed, json.dumps(res, indent=1, default=float))
-(RES / "r14_trainonly.json").write_text(json.dumps(out, indent=1, default=float))
+(RES / ("r14_leakctl.json" if LEAK else "r14_trainonly.json")).write_text(json.dumps(out, indent=1, default=float))
