@@ -1,0 +1,52 @@
+{
+ "repro_r60_recall10": 0.7717041800643086,
+ "test_calls": 47951,
+ "cut": 0.33588255988842325,
+ "prior_cut": 0.02783587768372045,
+ "test_fire_rate": 0.10001876916018436,
+ "prior_test_fire_rate": 0.1693186794853079,
+ "r60_primary": {
+  "calls": 14898,
+  "sessions": 637,
+  "first_pos": 311,
+  "fire_rate": 0.07175459793260841,
+  "fire_ci": [
+   0.05926183493956338,
+   0.08658604787127011
+  ],
+  "recall_at_cut": 0.684887459807074,
+  "hits": 213,
+  "false_nudge_share_allcalls": 0.7399438727782974,
+  "slow_pos": 46,
+  "slow_recall": 0.5434782608695652,
+  "prior_fire_rate": 0.09410659148879044,
+  "prior_recall_at_own_cut": 0.4662379421221865,
+  "prior_recall_at_lr_rate": 0.40836012861736337,
+  "prior_slow_recall_own_cut": 0.41304347826086957,
+  "prior_slow_recall_lr_rate": 0.32608695652173914
+ },
+ "r23_secondary": {
+  "calls": 12165,
+  "sessions": 221,
+  "first_pos": 224,
+  "fire_rate": 0.055569256062474315,
+  "fire_ci": [
+   0.04504935146437807,
+   0.06656002548466369
+  ],
+  "recall_at_cut": 0.6339285714285714,
+  "hits": 142,
+  "false_nudge_share_allcalls": 0.6982248520710059,
+  "slow_pos": 28,
+  "slow_recall": 0.5357142857142857,
+  "prior_fire_rate": 0.0886970817920263,
+  "prior_recall_at_own_cut": 0.375,
+  "prior_recall_at_lr_rate": 0.33035714285714285,
+  "prior_slow_recall_own_cut": 0.25,
+  "prior_slow_recall_lr_rate": 0.17857142857142858
+ },
+ "fresh": {
+  "calls": 137,
+  "first_pos": 5
+ }
+}
