@@ -1,0 +1,73 @@
+W1129 15:27:33.151000 81946 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+train sessions 148 test 37
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 28941.74it/s]
+fit rows with ts > earliest eval ask: 215 of 526
+fold [1] fit sess 30 fit rows 526 eval sess 30 n 271 alphas 1000000.0 10 base 0.092 var 0.273 delta +0.181
+fit rows with ts > earliest eval ask: 141 of 803
+fold [2] fit sess 60 fit rows 803 eval sess 30 n 364 alphas 1000000.0 10 base -0.177 var 0.184 delta +0.360
+fit rows with ts > earliest eval ask: 221 of 1189
+fold [3] fit sess 90 fit rows 1189 eval sess 29 n 408 alphas 1000000.0 10 base -0.110 var 0.248 delta +0.358
+fit rows with ts > earliest eval ask: 242 of 1625
+fold [4] fit sess 119 fit rows 1625 eval sess 29 n 232 alphas 1000000.0 10 base -0.022 var 0.298 delta +0.319
+{
+ "pooled_n": 1275,
+ "sessions": 118,
+ "base": -0.029228672485398642,
+ "var": 0.22393222299529356,
+ "delta": 0.2531608954806922,
+ "ci": [
+  0.178,
+  0.335
+ ],
+ "drop_largest_session_delta": 0.24857619995113567,
+ "largest_share": 0.05411764705882353,
+ "folds": [
+  {
+   "folds": [
+    1
+   ],
+   "n": 271,
+   "base": 0.09221387156938898,
+   "var": 0.2729566688183124,
+   "delta": 0.1807427972489234,
+   "ab": 1000000.0,
+   "av": 10
+  },
+  {
+   "folds": [
+    2
+   ],
+   "n": 364,
+   "base": -0.17669039661277594,
+   "var": 0.1835079335685393,
+   "delta": 0.36019833018131525,
+   "ab": 1000000.0,
+   "av": 10
+  },
+  {
+   "folds": [
+    3
+   ],
+   "n": 408,
+   "base": -0.11013270155233933,
+   "var": 0.248077573504127,
+   "delta": 0.35821027505646635,
+   "ab": 1000000.0,
+   "av": 10
+  },
+  {
+   "folds": [
+    4
+   ],
+   "n": 232,
+   "base": -0.021751660218939914,
+   "var": 0.2975384834197916,
+   "delta": 0.31929014363873154,
+   "ab": 1000000.0,
+   "av": 10
+  }
+ ]
+}
+post-SNAP strict asks (count only) 0 sessions 0
+poteto sessions (941,) user msgs (1691,)
