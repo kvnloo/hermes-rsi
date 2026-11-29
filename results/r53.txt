@@ -1,0 +1,68 @@
+W1129 15:25:48.356000 79152 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+train sessions 148 test 37
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11211.52it/s]
+fold [1] fit sess 30 fit rows 373 eval sess 30 n 271 alphas 1000000.0 1 base 0.092 var 0.223 delta +0.131
+fold [2] fit sess 60 fit rows 541 eval sess 30 n 368 alphas 1000000.0 1 base -0.187 var 0.248 delta +0.434
+fold [3] fit sess 90 fit rows 773 eval sess 29 n 412 alphas 1000000.0 1 base -0.113 var 0.192 delta +0.305
+fold [4] fit sess 119 fit rows 1069 eval sess 29 n 232 alphas 1000000.0 10 base 0.022 var 0.274 delta +0.252
+{
+ "pooled_n": 1283,
+ "sessions": 118,
+ "base": -0.0290596059364147,
+ "var": 0.2166484301070805,
+ "delta": 0.2457080360434952,
+ "ci": [
+  0.155,
+  0.345
+ ],
+ "drop_largest_session_delta": 0.24792472244714603,
+ "largest_share": 0.05378020265003897,
+ "folds": [
+  {
+   "folds": [
+    1
+   ],
+   "n": 271,
+   "base": 0.09221387156938898,
+   "var": 0.22327578151114724,
+   "delta": 0.13106190994175826,
+   "ab": 1000000.0,
+   "av": 1
+  },
+  {
+   "folds": [
+    2
+   ],
+   "n": 368,
+   "base": -0.1866354996275729,
+   "var": 0.2477999485187905,
+   "delta": 0.43443544814636337,
+   "ab": 1000000.0,
+   "av": 1
+  },
+  {
+   "folds": [
+    3
+   ],
+   "n": 412,
+   "base": -0.11284915822215577,
+   "var": 0.19219533543443007,
+   "delta": 0.3050444936565858,
+   "ab": 1000000.0,
+   "av": 1
+  },
+  {
+   "folds": [
+    4
+   ],
+   "n": 232,
+   "base": 0.021751660218939914,
+   "var": 0.2737613134238855,
+   "delta": 0.25200965320494556,
+   "ab": 1000000.0,
+   "av": 10
+  }
+ ]
+}
+post-SNAP strict asks (count only) 0 sessions 0
