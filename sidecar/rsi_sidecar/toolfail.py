@@ -80,7 +80,7 @@ def extract(db: str, profile: str) -> list[dict]:
         sid, ts, name, args = calls[tcid]
         source, started = src.get(sid, ("?", 0))
         cls = classify(content)  # full content: classify here, keep only the class
-        rows.append({"profile": profile, "sid": sid, "ts": ts, "started": started or 0, "source": source,
+        rows.append({"tcid": tcid, "profile": profile, "sid": sid, "ts": ts, "started": started or 0, "source": source,
                      "tool": name, "args": args, "cls": cls, "unk": None if cls else unknown_sig(content)})
     return rows
 

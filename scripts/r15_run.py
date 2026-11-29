@@ -33,10 +33,8 @@ for p in ("tek", "poteto", "pc"):
     rs = T.extract(db, p)
     c = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     fa = full_args(c)
-    ids = [t for (t,) in c.execute("select tool_call_id from messages where role='tool' and tool_call_id is not null and active=1") if t in fa]
-    assert len(ids) == len(rs), (p, len(ids), len(rs))  # same filter/order as T.extract (DB live: may drift)
-    for r, i in zip(rs, ids):
-        r["full"] = fa[i]
+    for r in rs:
+        r["full"] = fa.get(r["tcid"], r["args"])
     rows += rs
 sp = json.loads((work / "toolfail_split.json").read_text())
 rows = [r for r in rows if r["ts"] <= sp["until"]]
