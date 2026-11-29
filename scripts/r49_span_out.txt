@@ -1,0 +1,12 @@
+prereg(not cron/kanban) raw poteto n 41 {'>2h': 13, '30m-2h': 6, '5-30m': 16, '<1m': 2, '1-5m': 4} max share 0.39 median s 984
+prereg(not cron/kanban) raw tek n 398 {'>2h': 138, '5-30m': 88, '1-5m': 18, '30m-2h': 150, '<1m': 4} max share 0.377 median s 3822
+prereg(not cron/kanban) raw pooled n 439 {'>2h': 151, '30m-2h': 156, '5-30m': 104, '<1m': 6, '1-5m': 22} max share 0.355 median s 3740
+posthoc strict(gui/tui/desktop/local) raw poteto n 19 {'>2h': 11, '30m-2h': 5, '5-30m': 3} max share 0.579 median s 14951
+posthoc strict(gui/tui/desktop/local) raw tek n 195 {'>2h': 119, '5-30m': 24, '30m-2h': 43, '1-5m': 7, '<1m': 2} max share 0.61 median s 12191
+posthoc strict(gui/tui/desktop/local) raw pooled n 214 {'>2h': 130, '30m-2h': 48, '5-30m': 27, '1-5m': 7, '<1m': 2} max share 0.607 median s 12863
+prereg(not cron/kanban) clean poteto n 27 {'>2h': 12, '30m-2h': 5, '<1m': 2, '1-5m': 4, '5-30m': 4} max share 0.444 median s 5568
+prereg(not cron/kanban) clean tek n 364 {'>2h': 135, '5-30m': 70, '1-5m': 18, '30m-2h': 138, '<1m': 3} max share 0.379 median s 4298
+prereg(not cron/kanban) clean pooled n 391 {'>2h': 147, '30m-2h': 143, '<1m': 5, '1-5m': 22, '5-30m': 74} max share 0.376 median s 4327
+posthoc strict(gui/tui/desktop/local) clean poteto n 18 {'>2h': 11, '30m-2h': 4, '5-30m': 3} max share 0.611 median s 17799
+posthoc strict(gui/tui/desktop/local) clean tek n 190 {'>2h': 119, '5-30m': 21, '30m-2h': 41, '1-5m': 7, '<1m': 2} max share 0.626 median s 13147
+posthoc strict(gui/tui/desktop/local) clean pooled n 208 {'>2h': 130, '30m-2h': 45, '5-30m': 24, '1-5m': 7, '<1m': 2} max share 0.625 median s 13874
