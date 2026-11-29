@@ -24,9 +24,10 @@ for sid, src, model, st in sess:
     fam = "opus" if model and "opus" in model.lower() else "other"
     calls = {}
     seen = set()
+    seen_args = set()
     rows = con.execute(
         "select role,content,tool_calls,tool_call_id,tool_name,_compressed_summary from messages "
-        "where session_id=? and active=1 order by id", (sid,)).fetchall()
+        "where session_id=? and (active=1 or compacted=1) order by id", (sid,)).fetchall()
     assist_idx = [i for i, r in enumerate(rows) if r[0] == "assistant"]
     for i, (role, content, tcs, tcid, tname, summ) in enumerate(rows):
         if role == "assistant" and tcs:
@@ -57,6 +58,13 @@ for sid, src, model, st in sess:
                 top[(name, args[:100], key[2][:8])] += ch
                 if split == "after":
                     samples.append((src, name, args[:120], ch, sid))
+            ak = (name, args)
+            if ak in seen_args:
+                a["sameargs_chars"] += ch
+                a["sameargs_n"] += 1
+                if not poll:
+                    a["sameargs_nonpoll_chars"] += ch
+            seen_args.add(ak)
             seen.add(key)
 res = {}
 for (split, src, fam), a in agg.items():
