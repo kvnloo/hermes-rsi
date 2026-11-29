@@ -1,0 +1,129 @@
+{
+ "all": {
+  "all": {
+   "sessions": 641,
+   "covered": 130,
+   "cov": 0.203,
+   "finals": 884,
+   "rows": 152
+  }
+ },
+ "by_source": {
+  "api_server": {
+   "sessions": 8,
+   "covered": 1,
+   "cov": 0.125,
+   "finals": 39,
+   "rows": 2
+  },
+  "cron": {
+   "sessions": 3,
+   "covered": 3,
+   "cov": 1.0,
+   "finals": 3,
+   "rows": 3
+  },
+  "desktop": {
+   "sessions": 2,
+   "covered": 0,
+   "cov": 0.0,
+   "finals": 2,
+   "rows": 0
+  },
+  "gui": {
+   "sessions": 11,
+   "covered": 5,
+   "cov": 0.455,
+   "finals": 178,
+   "rows": 25
+  },
+  "kanban": {
+   "sessions": 543,
+   "covered": 91,
+   "cov": 0.168,
+   "finals": 570,
+   "rows": 92
+  },
+  "oneshot": {
+   "sessions": 48,
+   "covered": 27,
+   "cov": 0.562,
+   "finals": 65,
+   "rows": 27
+  },
+  "subagent": {
+   "sessions": 26,
+   "covered": 3,
+   "cov": 0.115,
+   "finals": 27,
+   "rows": 3
+  }
+ },
+ "by_day": {
+  "2026-11-20": {
+   "sessions": 47,
+   "covered": 31,
+   "cov": 0.66,
+   "finals": 220,
+   "rows": 50
+  },
+  "2026-11-21": {
+   "sessions": 407,
+   "covered": 72,
+   "cov": 0.177,
+   "finals": 461,
+   "rows": 75
+  },
+  "2026-11-22": {
+   "sessions": 148,
+   "covered": 8,
+   "cov": 0.054,
+   "finals": 150,
+   "rows": 8
+  },
+  "2026-11-23": {
+   "sessions": 6,
+   "covered": 5,
+   "cov": 0.833,
+   "finals": 8,
+   "rows": 5
+  },
+  "2026-11-24": {
+   "sessions": 18,
+   "covered": 7,
+   "cov": 0.389,
+   "finals": 22,
+   "rows": 7
+  },
+  "2026-11-25": {
+   "sessions": 2,
+   "covered": 2,
+   "cov": 1.0,
+   "finals": 5,
+   "rows": 2
+  },
+  "2026-11-26": {
+   "sessions": 5,
+   "covered": 2,
+   "cov": 0.4,
+   "finals": 7,
+   "rows": 2
+  },
+  "2026-11-28": {
+   "sessions": 6,
+   "covered": 1,
+   "cov": 0.167,
+   "finals": 8,
+   "rows": 1
+  },
+  "2026-11-29": {
+   "sessions": 2,
+   "covered": 2,
+   "cov": 1.0,
+   "finals": 3,
+   "rows": 2
+  }
+ },
+ "decision_sessions_not_in_denominator": 0,
+ "decision_sessions": 130
+}
