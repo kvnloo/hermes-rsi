@@ -1,0 +1,7 @@
+gui EARLY n 82 P=264786 tok  1/c=-0.0346 tok/char agg err 0.118 median |rel| 0.393
+gui LATE n 55 agg err 0.065 median|rel| 0.437 gate False prefix share of cache_read 1.115 cr_tok 2.12e+03M
+   prefix cr $474, bucket cr $425
+subagent EARLY n 286 P=93083 tok  1/c=0.3331 tok/char agg err 0.124 median |rel| 0.375
+subagent LATE n 252 agg err -0.040 median|rel| 0.199 gate True prefix share of cache_read 0.467 cr_tok 4.61e+03M
+   prefix cr $431, bucket cr $922
+late total Opus est cost $4757
