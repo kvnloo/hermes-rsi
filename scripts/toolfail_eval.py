@@ -18,16 +18,25 @@ H = Path.home() / ".hermes/profiles"
 rows = []
 for p in ("tek", "poteto", "pc"):
     rows += T.extract(str(H / p / "state.db"), p)
-rows.sort(key=lambda r: (r["ts"]))
-print("rows", len(rows), "failures", sum(r["cls"] is not None for r in rows))
-
 split = work / "toolfail_split.json"
-if split.exists():
-    cutoff = json.loads(split.read_text())["cutoff"]
-else:
+sp = json.loads(split.read_text()) if split.exists() else {}
+if "until" not in sp:  # the DBs are live: freeze the end of the window once
+    sp["until"] = max(r["ts"] for r in rows)
+rows = [r for r in rows if r["ts"] <= sp["until"]]
+rows.sort(key=lambda r: (r["ts"]))
+if "cutoff" not in sp:
     starts = sorted({(r["profile"], r["sid"]): r["started"] for r in rows}.values())
-    cutoff = starts[int(len(starts) * 0.8)]
-    split.write_text(json.dumps({"cutoff": cutoff}))
+    sp["cutoff"] = starts[int(len(starts) * 0.8)]
+split.write_text(json.dumps(sp))
+cutoff = sp["cutoff"]
+print("split", sp)
+print("rows", len(rows), "failures", sum(r["cls"] is not None for r in rows))
+for pr in ("tek", "poteto", "pc"):
+    print("  ", pr, "rows", sum(r["profile"] == pr for r in rows), "classified failures", sum(r["profile"] == pr and r["cls"] is not None for r in rows))
+unk = collections.Counter(r["unk"] for r in rows if r["unk"])
+print("UNCLASSIFIED error-like signatures (top 25):")
+for s, n in unk.most_common(25):
+    print("  ", n, s)
 test = np.array([r["started"] >= cutoff for r in rows])
 y = np.array([r["cls"] is not None for r in rows])
 
@@ -61,17 +70,28 @@ Xall = vec.transform(txt)
 clf = LogisticRegression(C=3.0, max_iter=3000, class_weight="balanced").fit(X, y[tr])
 p_var = clf.predict_proba(Xall)[:, 1]
 
+UNSUP = {c for c in {r["cls"] for r in rows if r["cls"]} if sum(1 for r, t in zip(rows, tr) if t and r["cls"] == c) < 20}
+print("classes with <20 train rows (unsupported):", sorted(UNSUP))
+cls_arr = np.array([r["cls"] or "" for r in rows])[te]
+sup = ~np.isin(cls_arr, list(UNSUP))  # test rows that are not an unsupported-class failure
+slow = np.isin(cls_arr, ["approval_timeout", "tool_timeout"])
+
+
 def metrics(p, name):
     pt = p[te]
-    k = max(1, int(len(pt) * 0.10))
-    top = np.argsort(-pt)[:k]
+    order = np.argsort(-pt)
+    res = {"auc": float(roc_auc_score(yt, pt))}
+    for frac in (0.02, 0.05, 0.10):
+        k = max(1, int(len(pt) * frac))
+        top = order[:k]
+        m = np.zeros(len(pt), bool); m[top] = True
+        res[f"@{int(frac*100)}%"] = {"recall": float(yt[top].sum() / yt.sum()),
+                                     "recall_supported_classes": float((m & yt & sup).sum() / (yt & sup).sum()),
+                                     "recall_slow(approval+tool_timeout)": float((m & slow).sum() / slow.sum()),
+                                     "false_nudge_share": float((~yt[top]).sum() / k), "false_pos_rate": float((m & ~yt).sum() / (~yt).sum())}
+    res["recall@10% CI"] = boot_ci(lambda i: recall_at(yt[i], pt[i]), len(yt))
+    top = order[:max(1, int(len(pt) * 0.10))]
     thr_mask = np.zeros(len(pt), bool); thr_mask[top] = True
-    rec = yt[top].sum() / max(1, yt.sum())
-    fnr = (~yt[top]).sum() / k  # share of nudges that are false
-    fpr = (thr_mask & ~yt).sum() / max(1, (~yt).sum())
-    ci = boot_ci(lambda i: recall_at(yt[i], pt[i]), len(yt))
-    res = {"auc": float(roc_auc_score(yt, pt)), "recall@10%": float(rec), "ci": ci,
-           "false_nudge_share": float(fnr), "false_pos_rate": float(fpr)}
     # per class recall at same threshold
     cl = collections.defaultdict(lambda: [0, 0, 0])
     idx = np.where(te)[0]
@@ -82,7 +102,10 @@ def metrics(p, name):
     for c in {r["cls"] for r in rows if r["cls"]}:
         cl[c][2] = int(sum(1 for r, t in zip(rows, tr) if t and r["cls"] == c))
     res["per_class"] = {c: {"hit": v[0], "test_n": v[1], "train_n": v[2]} for c, v in cl.items()}
-    print(name, {k: v for k, v in res.items() if k != "per_class"})
+    print(name)
+    for k, v in res.items():
+        if k != "per_class":
+            print("   ", k, v)
     return res
 
 R = {"n_rows": len(rows), "cutoff": cutoff, "train": int(tr.sum()), "test": int(te.sum()), "test_pos": int(yt.sum()),

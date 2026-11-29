@@ -21,6 +21,8 @@ CLASSES = [  # (name, regex on error text), first match wins
     ("execute_code_block", r"BLOCKED: execute_code runs arbitrary"),
     ("kevin_header", r"KEVIN.{0,30}header first"),
     ("recursive_delete_block", r"recursive delete"),
+    ("script_flag_block", r"script execution via -\w+ flag|Command flagged as dangerous"),  # python -c / node -e etc.
+    ("timer_guard", r"timer-guard"),
     ("sysgraph_guard", r"sysgraph[ -]guard"),
     ("leave_no_trace", r"leave-no-trace"),
     ("unresolved", r"^\[unresolved\]"),
@@ -48,12 +50,8 @@ def classify(content: str | None) -> str | None:
         err = str(d.get("error") or "")
         if not err and d.get("exit_code") == 124:
             err = "exit124"
-    elif content.lstrip().startswith(("BLOCKED", "[unresolved]", "[live-", "[disk]")):
+    elif content.lstrip().startswith(("BLOCKED", "[unresolved]", "[live-", "[disk]", "Error executing tool")):
         err = content.lstrip()
-    elif content.startswith('{"error": "'):  # result was cut at 600 chars, so the JSON no longer parses
-        err = content[len('{"error": "'):]
-    elif re.search(r'"exit_code": 124\b', content):
-        err = "exit124"
     if not err:
         return None
     for name, rx in CLASS_RE:
@@ -75,15 +73,28 @@ def extract(db: str, profile: str) -> list[dict]:
             continue
     src = {sid: (source, started) for sid, source, started in c.execute("select id, source, started_at from sessions")}
     rows = []
-    for tcid, content in c.execute("select tool_call_id, substr(content,1,600) from messages "
+    for tcid, content in c.execute("select tool_call_id, content from messages "
                                    "where role='tool' and tool_call_id is not null and active=1"):
         if tcid not in calls:
             continue
         sid, ts, name, args = calls[tcid]
         source, started = src.get(sid, ("?", 0))
+        cls = classify(content)  # full content: classify here, keep only the class
         rows.append({"profile": profile, "sid": sid, "ts": ts, "started": started or 0, "source": source,
-                     "tool": name, "args": args, "cls": classify(content)})
+                     "tool": name, "args": args, "cls": cls, "unk": None if cls else unknown_sig(content)})
     return rows
+
+
+def unknown_sig(content: str | None) -> str | None:
+    """Normalised head of an error-looking result that no class claimed (audit only)."""
+    if not content:
+        return None
+    try:
+        d = json.loads(content)
+    except Exception:
+        d = None
+    err = str(d.get("error") or "") if isinstance(d, dict) else (content if content.lstrip().startswith(("BLOCKED", "Error", "Refusing", "[")) else "")
+    return re.sub(r"\d+|/\S+", "#", err)[:70] if err else None
 
 
 def text(r: dict) -> str:
