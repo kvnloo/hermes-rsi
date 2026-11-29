@@ -24,7 +24,7 @@ from .sources import Turn
 ENCODER = "all-MiniLM-L6-v2"
 D = 384
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
-Objective = Literal["mse", "nce"]
+Objective = Literal["mse", "nce", "vicreg"]
 
 _encoder = None
 
@@ -106,7 +106,9 @@ class WorldModel(nn.Module):
 
 
 def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", epochs: int = 30,
-          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0) -> WorldModel:
+          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0,
+          vicreg_var_weight: float = 1.0, vicreg_cov_weight: float = 1.0,
+          vicreg_gamma: float | None = None) -> WorldModel:
     torch.manual_seed(seed)
     wm = WorldModel(x.shape[1]).to(DEV)
     opt = torch.optim.AdamW(wm.parameters(), lr=1e-3, weight_decay=1e-4)
@@ -122,6 +124,12 @@ def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", ep
                 z = F.normalize(wm.opf.compose(pred), dim=-1)
                 logits = z @ F.normalize(Y[b], dim=-1).T / temperature
                 loss = loss + nce_weight * F.cross_entropy(logits, torch.arange(len(b), device=DEV))
+            elif objective == "vicreg":
+                if len(b) >= 2:
+                    from .vicreg import vicreg_regularizer
+                    loss = loss + vicreg_regularizer(
+                        wm.opf.compose(pred), Y[b], var_weight=vicreg_var_weight,
+                        cov_weight=vicreg_cov_weight, gamma=vicreg_gamma)
             opt.zero_grad()
             loss.backward()
             opt.step()
