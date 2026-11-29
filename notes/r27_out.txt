@@ -1,0 +1,22 @@
+/Volumes/sandbox/tek/rsi-lab/wt/failures/scripts/r27_run.py:67: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  rs = [r for r in rows if r[0] == w and not (ex and datetime.datetime.utcfromtimestamp(r[1]).strftime("%m-%d %H") in BURST)]
+/Volumes/sandbox/tek/rsi-lab/wt/failures/scripts/r27_run.py:76: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  day[datetime.datetime.utcfromtimestamp(r[1]).strftime("%m-%d")][r[2]] += 1
+flagged calls {'NEW': 90, 'OLD': 753, 'TRAIN': 744} no result {'OLD': 6, 'TRAIN': 12}
+TRAIN 732 {'script_flag_block': 58, 'recursive_delete_block': 13, 'pass': 550, 'approval_timeout': 56, 'unclaimed_err': 7, 'tool_timeout': 4, 'live_guard': 6, 'sysgraph_guard': 14, 'leave_no_trace': 9, 'bg_wrapper': 2, 'unresolved': 2, 'heredoc_block': 8, 'deny_text': 2, 'disk_floor': 1}
+OLD 747 {'pass': 504, 'approval_timeout': 67, 'sysgraph_guard': 23, 'heredoc_block': 17, 'kevin_header': 85, 'tool_timeout': 3, 'timer_guard': 6, 'unresolved': 5, 'unclaimed_err': 13, 'live_guard': 7, 'deny_text': 7, 'leave_no_trace': 5, 'bg_wrapper': 5}
+NEW 90 {'kevin_header': 54, 'pass': 19, 'heredoc_block': 4, 'timer_guard': 4, 'approval_timeout': 3, 'live_guard': 2, 'unclaimed_err': 1, 'tool_timeout': 1, 'leave_no_trace': 1, 'deny_text': 1}
+NEW unclaimed heads [('[test-runner] Ad hoc Hermes test execution is blocked. Next: From an a', 1)]
+deny heads [('{"output": "exit=0\\n{\\"t\\": 13.369, \\"event\\": \\"joined\\", \\"who\\": \\"guest-ana\\", \\"join_', 1), ('{"output": "[\'authority\', \'carries_target_content\', \'confidence\', \'coverage\', \'environment', 1), ('{"output": "#!/bin/bash\\n# Hourly: re-wake the \\"Keep groot healthy + factory reporting\\" ', 1), ('{"output": "Warning: Permanently added \'localhost\' (ED25519) to the list of known hosts.\\r', 1)]
+all OLD 67 747 NEW 3 90 fisher p 0.07061712750209717
+excl burst OLD 18 226 NEW 3 90 fisher p 0.2090890638855299
+11-20 {'script_flag_block': 14, 'pass': 5, 'unclaimed_err': 1, 'recursive_delete_block': 1}
+11-21 {'script_flag_block': 43, 'recursive_delete_block': 10, 'pass': 140, 'approval_timeout': 17, 'unclaimed_err': 2, 'bg_wrapper': 1, 'sysgraph_guard': 2, 'heredoc_block': 7, 'deny_text': 1, 'tool_timeout': 1}
+11-22 {'approval_timeout': 7, 'pass': 41, 'leave_no_trace': 4, 'sysgraph_guard': 3, 'unclaimed_err': 1}
+11-23 {'pass': 40, 'approval_timeout': 2, 'leave_no_trace': 1}
+11-24 {'pass': 106, 'tool_timeout': 3, 'live_guard': 1, 'sysgraph_guard': 2, 'approval_timeout': 10, 'unresolved': 1}
+11-25 {'pass': 104, 'approval_timeout': 5, 'disk_floor': 1, 'live_guard': 2, 'unclaimed_err': 2, 'sysgraph_guard': 1}
+11-26 {'unclaimed_err': 1, 'pass': 52, 'approval_timeout': 4, 'deny_text': 1, 'leave_no_trace': 4, 'sysgraph_guard': 3, 'unresolved': 1, 'live_guard': 1}
+11-27 {'pass': 3, 'approval_timeout': 1}
+11-28 {'pass': 482, 'approval_timeout': 59, 'sysgraph_guard': 20, 'unclaimed_err': 8, 'timer_guard': 3, 'live_guard': 8, 'unresolved': 3, 'deny_text': 4, 'leave_no_trace': 3, 'tool_timeout': 2, 'bg_wrapper': 4}
+11-29 {'kevin_header': 139, 'pass': 100, 'heredoc_block': 21, 'timer_guard': 7, 'sysgraph_guard': 6, 'tool_timeout': 2, 'approval_timeout': 21, 'unresolved': 2, 'leave_no_trace': 3, 'deny_text': 4, 'live_guard': 3, 'unclaimed_err': 6, 'bg_wrapper': 2}
