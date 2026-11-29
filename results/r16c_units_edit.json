@@ -13,5 +13,7 @@
   ]
  },
  "sessions": 493,
- "edit_sessions": 132
+ "edit_sessions": 132,
+ "evidence_missing_with_next": 238,
+ "evidence_missing_with_next_edit": 52
 }

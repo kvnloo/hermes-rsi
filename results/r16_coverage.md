@@ -18,7 +18,8 @@ no check of sidecar-down windows, `pred is None` returns silently without a row)
 
 ## Consequence for P5 (r9/r13 power): the tek A/B only randomises edit turns
 r9/r13 units (clean, not steer, tek/pc; r6_turns.jsonl): 1311 units, 241 with patch/write_file = 0.184 (tek 240/1285 = 0.187).
-So the hook can only act on ~18% of the units the 79-92 day / ~2200-unit stop rule counted. If the A/B is judged on
-edit turns only, units/day drops from ~21-25 to ~4-5 and days-to-power scales roughly x5.4 (not re-run). Not tested: whether
-the redirect outcome for edit turns has a different base rate than for all turns (that would change the MDE too).
-Poteto edit-session rate since Nov 23 is ~5/day.
+On the exact set r9 rated (evidence-missing with a next human ask): 52 of 238 are edit units = 0.218; sessions with an edit 132/493 = 0.27.
+So the hook can act on only ~22% of the units the 79-92 day / ~2200-unit stop rule counted. No new days figure: the power analysis
+was not re-run on edit units (evidence_present is relative to the last edit, and the redirect base rate on edit turns may differ).
+r5 had an edit-only filter (r5_checks.py:20); r6_common.load_units dropped it and r9/r13 inherited that; not checked whether deliberate.
+Poteto edit sessions since Nov 23: 21 over 7 days, about 3/day. Exact CI upper bound 0.941.

@@ -8,5 +8,10 @@ E = [t for t in U if any(x in ("patch", "write_file") for x in t["tools"])]
 out = dict(units=len(U), edit_units=len(E), share=round(len(E) / len(U), 3),
            by_prof={p: [sum(1 for t in U if t["prof"] == p), sum(1 for t in E if t["prof"] == p)] for p in ("tek", "pc")},
            sessions=len({(t["prof"], t["sid"]) for t in U}), edit_sessions=len({(t["prof"], t["sid"]) for t in E}))
+from r6_common import ev
+M = [t for t in U if t["next_real"] and not ev(t["tools"], "lookup")]
+ME = [t for t in M if any(x in ("patch", "write_file") for x in t["tools"])]
+out["evidence_missing_with_next"] = len(M)
+out["evidence_missing_with_next_edit"] = len(ME)
 json.dump(out, open("results/r16c_units_edit.json", "w"), indent=1)
 print(json.dumps(out))
