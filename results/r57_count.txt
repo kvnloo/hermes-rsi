@@ -1,0 +1,40 @@
+tek events 519 sessions 200
+   vision_analyze 196 44
+   read_file 184 50
+   terminal 110 90
+   kanban_block 8 2
+   execute_code 6 5
+   write_file 6 4
+   kanban_complete 4 1
+   session_search 3 3
+   kanban_link 1 1
+   kanban_show 1 1
+   SIG read_file 181 49 'File not found: <P>'
+   SIG vision_analyze 22 22 "media file not found: 'R-flxrnc-done-sheet.jpg'"
+   SIG vision_analyze 22 22 "media file not found: 'R-leelin-sheet.jpg'"
+   SIG vision_analyze 22 22 "media file not found: 'R-don-bN-sheet.jpg'"
+   SIG vision_analyze 21 21 "media file not found: 'R-don-aN-sheet.jpg'"
+   SIG vision_analyze 16 6 "media file not found: 'A-pN-strip.jpg'"
+   SIG vision_analyze 16 4 "media file not found: 'B-pN-strip.jpg'"
+   SIG vision_analyze 15 15 "media file not found: 'A-full.jpg'"
+poteto events 8 sessions 7
+   terminal 8 7
+   SIG terminal 1 1 '{"output": "<P>'
+   SIG terminal 1 1 '{"output": "<P> (most recent call la'
+   SIG terminal 1 1 'Blocked: this command kills every process whose image<P> matches the Python interpreter,'
+   SIG terminal 1 1 '{"output": "\\"catch_up_speech\\": \\"\\",   \\"all_pass\\": true '
+   SIG terminal 1 1 '{"output": "<P> Python N.N.N\\n<P>'
+   SIG terminal 1 1 'BLOCKED: Command flagged as dangerous (script execution via -e<P> flag) but single-query m'
+   SIG terminal 1 1 '{"output": "{\\"t\\":N.N,\\"ev\\":\\"audio.on\\",\\"dir\\":\\"input'
+   SIG terminal 1 1 '{"output": "# atlas-engine\\n\\nExplorable radial atlases for '
+pc events 11 sessions 9
+   terminal 8 8
+   sysgraph_plan 3 1
+   SIG sysgraph_plan 3 1 'plan does not cover the required dependents'
+   SIG terminal 1 1 '{"output": "ls: <P> No such file or d'
+   SIG terminal 1 1 '{"output": "-rw-------  N kvn  staff  N Nov N N:N <P>'
+   SIG terminal 1 1 'BLOCKED: Command flagged as dangerous (script execution via -e<P> flag) but this session r'
+   SIG terminal 1 1 '{"output": "ls: <P> Interrupted '
+   SIG terminal 1 1 '{"output": "total N\\ndrwxr-xr-x    N kvn  staff    N Nov N'
+   SIG terminal 1 1 '{"output": "<P>'
+   SIG terminal 1 1 '{"output": "fatal: remote error: upload-pack: not our ref eN'
