@@ -39,5 +39,25 @@ for _ in range(1000):
     if st is None or st[3] == 0 or st[4] == 0: continue
     d.append((st[2] / st[3]) / (st[2] / st[4]) - 1); ret.append(st[3] / st[1])
 print("V vs B fires/catch rel diff mean", np.mean(d), "CI", np.percentile(d, [2.5, 97.5]), "catches retained", np.mean(ret), np.percentile(ret, [2.5, 97.5]))
-from sklearn.metrics import roc_auc_score
-print("AUC p vs y on would-fire", roc_auc_score(y[w == 1], p[w == 1]) if len(set(y[w==1]))>1 else None)
+
+from sklearn.metrics import roc_auc_score as A
+print("POSTHOC AUC all", A(y,p), "no-fire", A(y[w==0],p[w==0]), "would-fire", A(y[w==1],p[w==1]))
+sid=np.array([r["sid"] for r in test]); wi=np.where(w==1)[0]
+print("distinct sid among would-fire", len(set(sid[wi])), "of", len(wi))
+# trivial comparators among would-fire: top half by feature
+def feat(r):
+    t=tl(r); return {"edit": int(any(x in ("patch","write_file") for x in t)), "ntools": len(t), "replen": len(r["reply"]), "asklen": len(r["ask"])}
+F=[feat(test[i]) for i in wi]
+for k in ("edit","ntools","replen","asklen"):
+    for sign in (1,-1):
+        v=np.array([f[k] for f in F])*sign; top=np.argsort(-v,kind="stable")[:len(wi)//2]
+        print("trivial",k,sign,"catches in top half",y[wi][top].sum(),"of",y[wi].sum())
+top=wi[np.argsort(-p[wi])[:len(wi)//2]]; print("model top half catches", y[top].sum())
+# sid-clustered bootstrap
+ids=sorted(set(sid)); by={u:np.where(sid==u)[0] for u in ids}; d=[];ret=[]
+for _ in range(1000):
+    idx=np.concatenate([by[u] for u in rng.choice(ids,len(ids))]); st=stats(idx)
+    if st is None or st[3]==0 or st[4]==0: continue
+    d.append(st[4] and (st[2]/st[3])/(st[2]/st[4])-1); ret.append(st[3]/st[1])
+print("sid-cluster CI rel diff", np.percentile(d,[2.5,50,97.5]), "retained", np.percentile(ret,[2.5,50,97.5]), "n clusters", len(ids))
+print("point: V/A catches", 28/44, "V vs random", 28/(44/2)-1 if False else (1.8214/2.3409)-1)
