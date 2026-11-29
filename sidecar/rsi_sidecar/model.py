@@ -24,7 +24,7 @@ from .sources import Turn
 ENCODER = "all-MiniLM-L6-v2"
 D = 384
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
-Objective = Literal["mse", "nce"]
+Objective = Literal["mse", "nce", "rollout"]
 
 _encoder = None
 
@@ -106,7 +106,9 @@ class WorldModel(nn.Module):
 
 
 def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", epochs: int = 30,
-          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0) -> WorldModel:
+          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0,
+          rollout_k: int = 3, rollout_mask_prob: float = 0.3,
+          rollout_slot_dim: int = 3 * D + 1) -> WorldModel:
     torch.manual_seed(seed)
     wm = WorldModel(x.shape[1]).to(DEV)
     opt = torch.optim.AdamW(wm.parameters(), lr=1e-3, weight_decay=1e-4)
@@ -122,6 +124,11 @@ def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", ep
                 z = F.normalize(wm.opf.compose(pred), dim=-1)
                 logits = z @ F.normalize(Y[b], dim=-1).T / temperature
                 loss = loss + nce_weight * F.cross_entropy(logits, torch.arange(len(b), device=DEV))
+            elif objective == "rollout":
+                from .rollout import masked_rollout_loss
+                loss = loss + masked_rollout_loss(wm, X[b], Y[b], k=rollout_k,
+                                                  mask_prob=rollout_mask_prob,
+                                                  slot_dim=rollout_slot_dim)
             opt.zero_grad()
             loss.backward()
             opt.step()
