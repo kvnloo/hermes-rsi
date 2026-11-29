@@ -1,0 +1,7 @@
+train 1211 sessions 148
+poteto test n 408 sessions 52 gap 1
+W1129 17:39:18.476000 85756 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 39374.16it/s]
+primary {'n': 408, 'base': np.float64(0.159), 'var': np.float64(0.2202), 'delta': np.float64(0.0612), 'ci': [-0.022, 0.2]}
+nongap {'n': 407, 'base': np.float64(0.1658), 'var': np.float64(0.2273), 'delta': np.float64(0.0615), 'ci': [-0.026, 0.201]}
