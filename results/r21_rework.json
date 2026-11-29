@@ -1,0 +1,42 @@
+{
+ "would_fire": 81,
+ "catches": 36,
+ "fires_per_catch": 2.25,
+ "bar": 15.57,
+ "primary_wouldfire_catches": {
+  "n": 36,
+  "coverage": 0.5,
+  "n_follow": 18,
+  "mean": 7.222222222222222,
+  "median": 3.0,
+  "ci": [
+   3.1051315789473684,
+   12.530650154798755
+  ],
+  "sids": 15
+ },
+ "all_test_positives": {
+  "n": 219,
+  "coverage": 0.5981735159817352,
+  "n_follow": 131,
+  "mean": 9.01526717557252,
+  "median": 6.0,
+  "ci": [
+   7.384750454235748,
+   10.769961435278336
+  ],
+  "sids": 86
+ },
+ "control_uncorrected_test_with_following": {
+  "n": 428,
+  "coverage": 0.6518691588785047,
+  "n_follow": 279,
+  "mean": 12.4336917562724,
+  "median": 7.0,
+  "ci": [
+   10.750524082539842,
+   14.171279640511578
+  ],
+  "sids": 125
+ }
+}
