@@ -1,0 +1,13 @@
+rows 5643
+used 5190 dropped no-token 453
+pooled 5190 tool:rho=0.926 msg:rho=0.918 api:rho=0.888 top10ov=0.763 cacheR_rho=0.961 cost_rho=0.579
+src=kanban 2259 tool:rho=0.920 msg:rho=0.903 api:rho=0.853 top10ov=0.640 cacheR_rho=0.946 cost_rho=0.292
+src=cron 1610 tool:rho=0.923 msg:rho=0.924 api:rho=0.920 top10ov=0.919 cacheR_rho=0.984 cost_rho=0.950
+src=oneshot 506 tool:rho=0.867 msg:rho=0.851 api:rho=0.796 top10ov=0.920 cacheR_rho=0.861 cost_rho=-0.106
+src=gui 212 tool:rho=0.954 msg:rho=0.958 api:rho=0.972 top10ov=0.762 cacheR_rho=0.967 cost_rho=0.969
+src=tool 206 tool:rho=nan msg:rho=nan api:rho=nan top10ov=0.100 cacheR_rho=nan cost_rho=nan
+src=tui 189 tool:rho=0.734 msg:rho=0.746 api:rho=0.746 top10ov=0.444 cacheR_rho=0.967 cost_rho=0.821
+model=claude-opus-5-5 4086 tool:rho=0.927 msg:rho=0.927 api:rho=0.923 top10ov=0.875 cacheR_rho=0.987 cost_rho=0.956
+model=gpt-6.2-sol 551 tool:rho=0.900 msg:rho=0.943 api:rho=0.983 top10ov=0.691 cacheR_rho=0.904 cost_rho=0.352
+model=claude-sonnet-5-5 338 tool:rho=0.658 msg:rho=0.579 api:rho=0.319 top10ov=0.273 cacheR_rho=0.793 cost_rho=0.745
+model=claude-haiku-5-5 138 tool:rho=0.624 msg:rho=0.617 api:rho=0.558 top10ov=0.692 cacheR_rho=0.921 cost_rho=0.783
