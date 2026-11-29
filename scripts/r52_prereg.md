@@ -1,0 +1,7 @@
+# r52 prereg (committed before any metric)
+H: r51's ask-embedding gain on single-ask kanban/oneshot sessions survives stripping the kanban task header (everything up to and including the line "## Body"; the title after "# Kanban task t_xxx:" is kept, the task id removed).
+Header fields seen in 5 raw asks: Assignee, Status (always "running"), Workspace path (contains task id), Max runtime, Terminal timeout. All are creation-time fields, none post-hoc (no attempt/retry count seen); Max runtime/Terminal timeout are creator-set caps, a legit but length-correlated ask-time signal. Finding recorded either way.
+Change: text only. Same sessions, same dedup (md5 of RAW first 300 chars), same 70/30 time split, same train-only p90 threshold on tokens, same ridge/alpha CV, same MiniLM, model one-hot. Baseline log ask length is recomputed on STRIPPED text. Embedding input = stripped[:512].
+Primary: kanban-only test rows, after removing test rows whose max cosine to any train stripped-embedding >= 0.9. Metric: AUC delta var-base, bootstrap 2000 CI. Print kanban n and positives first. Secondary: pooled test (r51 comparison), kanban all rows without near-dup removal.
+Decision: bar n>=150 and positives>=15 in primary, else INCONCLUSIVE. If CI low <=0 or delta <0.02 -> DROP and the lane closes. Else KEEP as ranking signal only (at most an addendum to P1 proposing an A/B arm); no savings/routing claim (goal 3 unmeasured, model mix drifts).
+Off frozen split (r48). No labels, no sidecar eval.
