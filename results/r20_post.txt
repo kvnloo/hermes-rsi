@@ -1,0 +1,7 @@
+subagent calls 1-1 n=6 prompt/call median 24672 p25 24019 p75 24672; cw/call median 16558
+subagent calls 2-8 n=12 prompt/call median 42136 p25 37295 p75 49626; cw/call median 5306
+late >40-call subagent n=252 with compacted/summary msgs 13 (0.05); median msg-derived assistant calls / api_call_count 1.00
+prefix share of cache_read if P=30k: 0.150
+prefix share of cache_read if P=42k: 0.211
+prefix share of cache_read if P=50k: 0.251
+prefix share of cache_read if P=93k: 0.466
