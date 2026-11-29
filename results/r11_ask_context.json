@@ -1,0 +1,34 @@
+{
+ "n_train": 10306,
+ "n_test": 647,
+ "test_pos": 219,
+ "sessions": 230,
+ "att_base": 0.593,
+ "att_ask": 0.607,
+ "att_askreply": 0.57,
+ "auc_base": 0.886,
+ "auc_ask": 0.884,
+ "auc_askreply": 0.878,
+ "diff_ci_ask": [
+  -0.028,
+  0.056
+ ],
+ "diff_ci_askreply": [
+  -0.073,
+  0.028
+ ],
+ "ask_contains_next_prefix_share": 0.031,
+ "ask_equals_next_share": 0.025,
+ "sens_spec_base": [
+  0.731,
+  0.862
+ ],
+ "sens_spec_ask": [
+  0.731,
+  0.876
+ ],
+ "sens_spec_askreply": [
+  0.694,
+  0.876
+ ]
+}
