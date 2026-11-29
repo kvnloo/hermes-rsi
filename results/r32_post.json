@@ -1,0 +1,18 @@
+{
+ "lr": {
+  "hits": 63,
+  "sessions": 54,
+  "max_per_session": 4,
+  "first_in_session": 42,
+  "args_identical_to_positive_in_other_session": 0,
+  "args_identical_other_session_other_fold": 0,
+  "fr_first_in_session": 42
+ },
+ "prior": {
+  "hits": 6,
+  "sessions": 6,
+  "max_per_session": 1,
+  "first_in_session": 6
+ },
+ "total_first_in_session_nonfr_pos": 278
+}
