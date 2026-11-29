@@ -1,0 +1,38 @@
+{
+ "test_calls": 47951,
+ "fire_rate": 0.0,
+ "positives": 116,
+ "pos_hours": 4.6938294839859,
+ "rule": {
+  "fires": 0,
+  "hits": 0,
+  "prec": 0.0,
+  "hours": 0.0,
+  "recall": 0.0
+ },
+ "lr": {
+  "fires": 0,
+  "hits": 0,
+  "prec": 0.0,
+  "hours": 0.0,
+  "recall": 0.0
+ },
+ "rules": [
+  [
+   [
+    "terminal",
+    "other",
+    "/Users/kvn/workspace/repos/age",
+    "gt120",
+    "False"
+   ],
+   22,
+   7
+  ]
+ ],
+ "diff_ci": [
+  0.0,
+  0.0
+ ],
+ "hit_keys": []
+}
