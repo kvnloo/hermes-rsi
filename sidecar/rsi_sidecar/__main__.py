@@ -30,6 +30,7 @@ def main(argv=None):
     ap.add_argument("--work", type=Path, required=True)
     ap.add_argument("--sources", default=json.dumps(DEFAULT_SOURCES))
     ap.add_argument("--limit", type=int, default=None, help="label: max new batches")
+    ap.add_argument("--toolfail", action="store_true", help="eval: run only the tool-failure gate tier (frozen row snapshot)")
     a = ap.parse_args(argv)
     work = a.work.expanduser()
     work.mkdir(parents=True, exist_ok=True)
@@ -40,6 +41,9 @@ def main(argv=None):
         print(json.dumps({"turns": len(turns), "sessions": len({t.sid for t in turns})}))
     elif a.command == "label":
         print(json.dumps(L.label(turns_of(work), work / "labels.json", limit=a.limit)))
+    elif a.command == "eval" and a.toolfail:
+        from . import toolfail_tier
+        print(json.dumps(toolfail_tier.run(work), indent=1))
     elif a.command in ("eval", "train"):
         from . import artifacts, harness
         d = harness.load(work, turns_of(work), L.load(work / "labels.json"))

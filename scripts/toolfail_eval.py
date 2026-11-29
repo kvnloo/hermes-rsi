@@ -16,8 +16,12 @@ from rsi_sidecar.harness import boot_ci, recall_at
 work, out = Path(sys.argv[1]), Path(sys.argv[2])
 H = Path.home() / ".hermes/profiles"
 rows = []
-for p in ("tek", "poteto", "pc"):
-    rows += T.extract(str(H / p / "state.db"), p)
+if len(sys.argv) > 3:  # r21: optional frozen snapshot instead of the live DBs
+    import gzip
+    rows = [json.loads(l) for l in gzip.open(sys.argv[3], "rt")]
+else:
+    for p in ("tek", "poteto", "pc"):
+        rows += T.extract(str(H / p / "state.db"), p)
 split = work / "toolfail_split.json"
 sp = json.loads(split.read_text()) if split.exists() else {}
 if "until" not in sp:  # the DBs are live: freeze the end of the window once
