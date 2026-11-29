@@ -1,6 +1,8 @@
 import json, glob, re, collections
 root = '/Users/kvn/.hermes/profiles/tek/workspace/rsi-hourly/runs'
-pat = re.compile(r'used_pct|pct_per_h|pace_ratio|quota', re.I)
+import sys
+bad = 0
+pat = re.compile(sys.argv[1] if len(sys.argv) > 1 else r'used_pct|pct_per_h|pace_ratio|quota', re.I)
 cnt = collections.defaultdict(set)
 ex = {}
 
@@ -24,7 +26,7 @@ for f in fs:
     try:
         walk(json.load(open(f)), '', run)
     except Exception:
-        pass
-print(len(fs), 'files')
+        bad += 1
+print(len(fs), 'files', bad, 'parse failures')
 for k, v in sorted(cnt.items(), key=lambda x: -len(x[1]))[:15]:
     print(len(v), k, ex[k])
