@@ -1,0 +1,43 @@
+{
+ "neg_ts_rows_dropped": 36,
+ "inj": {
+  "S|False": 440,
+  "SD|False": 73,
+  "SDQ|False": 34,
+  "S|True": 485,
+  "SD|True": 187,
+  "SDQ|True": 99
+ },
+ "cells": {
+  "inj=False prev_empty=False D_fr=empty": {
+   "SD": 14,
+   "SDQ": 6,
+   "ping": 0
+  },
+  "inj=False prev_empty=False D_fr=stop": {
+   "SD": 41,
+   "SDQ": 24,
+   "ping": 1
+  },
+  "inj=False prev_empty=True D_fr=empty": {
+   "SD": 6,
+   "SDQ": 1,
+   "ping": 1
+  },
+  "inj=False prev_empty=True D_fr=stop": {
+   "SD": 12,
+   "SDQ": 3,
+   "ping": 0
+  },
+  "inj=True prev_empty=False D_fr=empty": {
+   "SD": 15,
+   "SDQ": 5,
+   "ping": 5
+  },
+  "inj=True prev_empty=False D_fr=stop": {
+   "SD": 172,
+   "SDQ": 94,
+   "ping": 16
+  }
+ }
+}
