@@ -1,0 +1,104 @@
+{
+ "M1": {
+  "sessions": {
+   "8074a2": {
+    "unique_sessions": 1,
+    "rows": 25,
+    "cats": {
+     "clean": 13,
+     "duplicate": 11,
+     "injection": 1
+    }
+   },
+   "58753f": {
+    "unique_sessions": 1,
+    "rows": 1,
+    "cats": {
+     "clean": 1,
+     "duplicate": 0,
+     "injection": 0
+    }
+   }
+  },
+  "ids": {
+   "76791": {
+    "class": "clean",
+    "session": "20260813_103143_8074a2",
+    "text": "but it's happening again despite teh subagent verification loop?"
+   },
+   "76797": {
+    "class": "clean",
+    "session": "20260813_103143_8074a2",
+    "text": "no but just adding a smoke test doesn't fix the problem bc this same type of failure will happen again"
+   },
+   "129288": {
+    "class": "clean",
+    "session": "20260821_160205_58753f",
+    "text": "whenever hermes ui updates, since it's using the sandbox it isn't owning the folder so it can't run due to permission issues. it happens for every update, can w"
+   }
+  }
+ },
+ "M2": {
+  "sessions": {
+   "a2c75f": {
+    "unique_sessions": 1,
+    "rows": 16,
+    "cats": {
+     "clean": 8,
+     "duplicate": 8,
+     "injection": 0
+    }
+   },
+   "98480b": {
+    "unique_sessions": 1,
+    "rows": 11,
+    "cats": {
+     "clean": 6,
+     "duplicate": 4,
+     "injection": 1
+    }
+   },
+   "de8e64": {
+    "unique_sessions": 1,
+    "rows": 11,
+    "cats": {
+     "clean": 6,
+     "duplicate": 5,
+     "injection": 0
+    }
+   }
+  },
+  "ids": {
+   "21409": {
+    "class": "clean",
+    "session": "20260802_005125_a2c75f",
+    "text": "ur going to run cod's prompt.md without modifying it to build out pokemon instead of cod??"
+   },
+   "70118": {
+    "class": "clean",
+    "session": "20260803_160110_98480b",
+    "text": "dont ruin the prompt while updating it to work for the spatial canvas we're tryna build"
+   },
+   "73664": {
+    "class": "clean",
+    "session": "20260803_220523_de8e64",
+    "text": "how are you so bad at setting up gauntlet loops or understanding the MOST OBVIOUS FUCKING CONTEXT I DONT FUCKING GET IT YOU FUCKING RETARDED NPC IDIOT"
+   },
+   "73689": {
+    "class": "clean",
+    "session": "20260803_220523_de8e64",
+    "text": "like i dont understand why transitioning the game story to kanto broke your ability to use the rest of the code we developed"
+   },
+   "73698": {
+    "class": "clean",
+    "session": "20260803_220523_de8e64",
+    "text": "can you stop being fucking retarded and actually integrate the best features weve come up with together and setup the workflow properly"
+   }
+  }
+ },
+ "k": 8,
+ "wilson": [
+  0.6755843804891231,
+  1.0
+ ]
+}
