@@ -34,15 +34,19 @@ def sigs(r):
     try:
         d = json.loads(a)
         cmd = d.get("command") or d.get("code") or d.get("path") or " ".join(str(v) for v in d.values())
-    except Exception:
-        cmd = a
-    cmd = re.sub(r"'[^']*'|\"[^\"]*\"", "S", str(cmd))
-    cmd = re.sub(r"/[\w./~-]+", "P", cmd)
+    except Exception:  # v2: args truncated at 500 chars -> regex the field out of the raw JSON
+        m = re.search(r'"(?:command|code|path)"\s*:\s*"((?:[^"\\]|\\.)*)', a)
+        cmd = m.group(1).replace("\\n", "\n").replace('\\"', '"') if m else a
+    cmd = str(cmd)
+    cmd = re.sub(r"^\s*(cd\s+\S+\s*(;|&&)\s*)+", "", cmd)  # v2: strip leading cd
+    cmd = re.sub(r"'[^']*'|\"[^\"]*\"", "S", cmd)
+    cmd = re.sub(r"/(?:[\w.~-]+/)*([\w.~-]+/[\w.~-]+|[\w.~-]+)", lambda m: "P/" + m.group(1), cmd)  # keep last 2 parts
     cmd = re.sub(r"\d+", "N", cmd)
     toks = cmd.split()
     t = r["tool"]
     out_ = [f"{t}|{r['source']}", f"{t}|{r['source']}|{' '.join(toks[:1])}",
-            f"{t}|{r['source']}|{' '.join(toks[:2])}", f"{t}|{r['source']}|{' '.join(toks[:3])}"]
+            f"{t}|{r['source']}|{' '.join(toks[:2])}", f"{t}|{r['source']}|{' '.join(toks[:3])}",
+            f"{t}|{r['source']}|{' '.join(toks[:5])}"]
     if "<<" in cmd:
         out_.append(f"{t}|heredoc")
     return out_
@@ -95,7 +99,7 @@ def metrics(mask, fired, name):
 
 # tune on val: maximise recall subject to fire rate <= 5%
 best = None
-for minsup, minprec in itertools.product((5, 10, 20, 40), (0.2, 0.35, 0.5, 0.7)):
+for minsup, minprec in itertools.product((5, 10, 20, 40), (0.05, 0.1, 0.2, 0.35, 0.5)):
     rules = mine(fit, minsup, minprec)
     f = score(rules, val) > 0
     m = metrics(val, f, "val")
@@ -127,6 +131,9 @@ ci_l = boot_ci(lambda i: float((flr[i] & yt[i]).sum() / max(1, yt[i].sum())), le
 ci_rs = boot_ci(lambda i: float((ft[i] & slowm[i]).sum() / max(1, slowm[i].sum())), len(yt))
 ci_ls = boot_ci(lambda i: float((flr[i] & slowm[i]).sum() / max(1, slowm[i].sum())), len(yt))
 print(rm, ci_r, ci_rs); print(lm, ci_l, ci_ls)
+dci = boot_ci(lambda i: float((ft[i] & yt[i]).sum() / max(1, yt[i].sum()) - (flr[i] & yt[i]).sum() / max(1, yt[i].sum())), len(yt))
+dsl = boot_ci(lambda i: float((ft[i] & slowm[i]).sum() / max(1, slowm[i].sum()) - (flr[i] & slowm[i]).sum() / max(1, slowm[i].sum())), len(yt))
+print("paired diff recall rules-LR", dci, "slow", dsl)
 # per class
 pc = collections.defaultdict(lambda: [0, 0, 0])
 for j, i in enumerate(idx):
@@ -142,5 +149,5 @@ for s, (pr, h, c) in top:
 # duration: does tool message timestamp give call->result latency?
 out.write_text(json.dumps({"params": {"minsup": minsup, "minprec": minprec}, "N": N, "rules": rm, "lr": lm,
                            "ci_recall_rules": ci_r, "ci_recall_lr": ci_l, "ci_slow_rules": ci_rs, "ci_slow_lr": ci_ls,
-                           "per_class": dict(pc), "n_rules": len(rules),
+                           "per_class": dict(pc), "diff_ci": dci, "diff_slow_ci": dsl, "n_rules": len(rules),
                            "top_rules": [[s, pr, h, c] for s, (pr, h, c) in top]}, indent=1))
