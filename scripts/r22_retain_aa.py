@@ -21,3 +21,20 @@ out["pooled10_aa_rate"] = sum(pool[n] < pool[c] - TOL for c, n in pp) / len(pp)
 out["pooled10_sd"] = st.stdev(pool)
 json.dump(out, open(R + "r22_retain_aa.json", "w"), indent=1)
 print(json.dumps(out, indent=1))
+
+# POST HOC (after advisor review; not in prereg): the shipped gate compares the 3-seed (0,1,2) MEAN
+# (harness.run per-seed mean; card T1[0]), with fixed seeds, so same-data retrain is deterministic.
+tm = [sum(c) / 3 for c in itertools.combinations(a, 3)]
+tp = [(c, n) for c, n in itertools.product(range(len(tm)), repeat=2) if c != n]
+LIVE = 0.22886409362157187  # work/velocity/models/20261120-014223 card jepa-mse T1 mean
+loso = {}
+for k in range(5):
+    s = [x for i, x in enumerate(a) if i != k]
+    loso[str(k)] = sum(s[n] < s[c] - TOL for c, n in itertools.permutations(range(4), 2)) / 12
+post = {"triple_means": tm, "triple_mean_sd": st.stdev(tm),
+        "triple_aa_reject_overlapping_triples": sum(tm[n] < tm[c] - TOL for c, n in tp) / len(tp),
+        "loso_aa_rate_by_dropped_seed": loso,
+        "live_card_t1_mean": LIVE, "live_floor": LIVE - TOL,
+        "single_seeds_below_live_floor": sum(x < LIVE - TOL for x in a)}
+json.dump(post, open(R + "r22_post.json", "w"), indent=1)
+print(json.dumps(post, indent=1))
