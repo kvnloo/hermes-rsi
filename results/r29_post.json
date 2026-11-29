@@ -1,0 +1,69 @@
+{
+ "unjoined": [
+  {
+   "sid": "20261119_100756_188f8e",
+   "arm": "control",
+   "platform": "tui",
+   "n_changed": 2,
+   "ts": 1795190791.148395,
+   "logged": 1,
+   "kind": "lookup",
+   "sess_exists": true,
+   "msg_count": 3299,
+   "asst": 1467,
+   "with_tc": 1200,
+   "active": 473,
+   "compacted": 2329,
+   "tmin": 1795104476.2637398,
+   "tmax": 1795230688.787275,
+   "user_msgs_before": 151,
+   "all_session_tools": 1301
+  },
+  {
+   "sid": "local-fd9f9a7b7cd90347519ded4cdd5449756ed174dded3d501104c9d2011d3e6715",
+   "arm": "control",
+   "platform": "kanban",
+   "n_changed": 19,
+   "ts": 1795580755.9766452,
+   "logged": 1,
+   "kind": "lookup",
+   "sess_exists": true,
+   "msg_count": 135,
+   "asst": 59,
+   "with_tc": 57,
+   "active": 135,
+   "compacted": 0,
+   "tmin": 1795579412.2542012,
+   "tmax": 1795580755.443586,
+   "user_msgs_before": 2,
+   "all_session_tools": 74
+  }
+ ],
+ "by_platform": {
+  "cron": 3,
+  "tui": 21,
+  "cli": 27,
+  "api_server": 1,
+  "gui": 4,
+  "subagent": 3,
+  "kanban": 91
+ },
+ "multi_turn": 31,
+ "neg_control": {
+  "n": 31,
+  "flips": 0,
+  "to_missing": 0,
+  "to_present": 0
+ },
+ "multi_by_platform": {
+  "tui": 21,
+  "api_server": 1,
+  "gui": 4,
+  "kanban": 5
+ },
+ "kinds": {
+  "lookup": 148,
+  "run": 3,
+  "visual": 1
+ }
+}
