@@ -43,6 +43,35 @@ for p, s, cts, g in ev:
 print("by day (utc) tier counts")
 for d in sorted(wk):
     print(" ", d, dict(wk[d]))
+hd = collections.defaultdict(float)
+for p, s, cts, g in ev:
+    hd[datetime.datetime.utcfromtimestamp(cts).strftime("%m-%d")] += g / 3600
+print("hours by day", {d: round(v, 1) for d, v in sorted(hd.items())})
+era = collections.defaultdict(lambda: [0, 0.0])
+for p, s, cts, g in ev:
+    if datetime.datetime.utcfromtimestamp(cts).strftime("%m-%d") >= "11-26":
+        era[s][0] += 1
+        era[s][1] += g / 3600
+print("11-26+ by source [events, hours]", {k: [v[0], round(v[1], 1)] for k, v in era.items()})
+zc = collections.Counter()
+zs = []
+for p in ("tek", "poteto", "pc"):
+    c = sqlite3.connect(f"file:{H / p / 'state.db'}?mode=ro", uri=True)
+    calls = {}
+    for mid, sid, ts, tcs in c.execute("select id, session_id, timestamp, tool_calls from messages where role='assistant' and tool_calls is not null and active=1"):
+        try:
+            for tc in json.loads(tcs):
+                calls[tc.get("id") or tc.get("call_id")] = (ts, tc["function"]["name"])
+        except Exception:
+            pass
+    for tcid, ts, content in c.execute("select tool_call_id, timestamp, content from messages where role='tool' and tool_call_id is not null and active=1 and content like '%timed out without user response%'"):
+        if tcid in calls and T.classify(content) != "approval_timeout" and ts - calls[tcid][0] < 60:
+            zc[calls[tcid][1]] += 1
+            if len(zs) < 5:
+                zs.append((calls[tcid][1], content[:200].replace("\n", " ")))
+print("phrase-containing, NOT classified approval_timeout, gap<60s by tool", dict(zc))
+for z in zs:
+    print("  ", z)
 ps = collections.defaultdict(collections.Counter)
 for p, s, cts, g in ev:
     ps[(p, s)][tier(g)] += 1
