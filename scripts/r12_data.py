@@ -27,7 +27,7 @@ for p in ("tek", "poteto", "pc"):
             try:
                 for tc in json.loads(tcs):
                     f = tc.get("function", {})
-                    calls.append(dict(mid=m, ts=t, name=f.get("name"), args=(f.get("arguments") or "")[:350]))
+                    calls.append(dict(mid=m, ts=t, name=f.get("name"), args=(f.get("arguments") or "")[:int(sys.argv[3]) if len(sys.argv) > 3 else 350]))
             except Exception:
                 pass
         out.append(dict(p=p, sid=sid, kind=kind, arm=arm, src=src, ts=ts, mid=mid, nxt=calls[:8]))
