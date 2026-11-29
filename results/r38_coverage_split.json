@@ -1,0 +1,18 @@
+{
+ "early": [
+  114,
+  102
+ ],
+ "late": [
+  30,
+  27
+ ],
+ "cov_early": 0.8947368421052632,
+ "cov_late": 0.9,
+ "diff": 0.0052631578947368585,
+ "newcombe_ci": [
+  -0.15703418992996315,
+  0.1008811768903257
+ ],
+ "note": "post hoc from existing r16b json; not frozen split; cluster=session already"
+}
