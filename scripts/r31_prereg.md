@@ -1,0 +1,6 @@
+# r31 prereg (written 2026-11-29T14:43Z date -u, before r31_run.py exists; train rows only, NO test rows touched)
+Hypothesis: a miner v2 (normalised first word: basename, strip `timeout N`/cd/sudo/env; plus first path arg to 3 components; backoff to coarse key when fine n<15) mined session-grouped OOF on TRAIN (5 folds, crc32(profile/sid)%5) finds non-find_root tool_timeout shapes.
+Metric (train OOF, pre-call fields only: tool, command text, declared timeout, background): fire if held-out key smoothed-train precision >=0.25 (n>=15), capped at 0.5% of calls (ranked by precision). find_root (FR regex of r30) calls excluded from fires.
+Stage A gate (train only): (G1) positive control, FR calls NOT excluded and cap lifted: miner fires on >=30% of FR tool_timeouts OOF; (G2) non-FR OOF hits >=25 and precision >=0.25 at the cap.
+If G1 or G2 fails: STOP, test rows untouched, result = DROP (G2 fail with G1 pass) or INCONCLUSIVE (G1 fail: miner insensitive). Stage B (frozen rules on test window vs r21 LR top-N same N, first-in-session unit, session-bootstrap CI) is a SEPARATE later prereg, not run this round.
+Hours ceiling: report train tool_timeout hours non-FR vs FR (train total 471 positives / 36.65 h incl. FR). Known before: test 47951 calls, 116 positives, 4.69 h (r30); no test outcomes by key seen. Frozen toolfail split, not harness.json; T1-T3 untouched.
