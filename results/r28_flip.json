@@ -1,0 +1,21 @@
+{
+ "n": 441,
+ "run": {
+  "missing": 108,
+  "flips": 0,
+  "flip_share": 0.0,
+  "run_missing_but_kind_present": 0
+ },
+ "visual": {
+  "missing": 397,
+  "flips": 289,
+  "flip_share": 0.655,
+  "run_missing_but_kind_present": 0
+ },
+ "lookup": {
+  "missing": 108,
+  "flips": 2,
+  "flip_share": 0.005,
+  "run_missing_but_kind_present": 1
+ }
+}
