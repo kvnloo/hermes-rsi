@@ -44,10 +44,11 @@ def _python() -> Path:
 # ---- per-session observation -------------------------------------------------
 
 class _Session:
-    __slots__ = ("ask", "history", "tools")
+    __slots__ = ("ask", "history", "tools", "nudge_at", "nudge_kind")
 
     def __init__(self):
         self.ask, self.history, self.tools = "", [], []
+        self.nudge_at, self.nudge_kind = None, ""  # len(tools) when the nudge fired; evidence kind it asked for
 
 
 _sessions: dict[str, _Session] = {}
@@ -73,6 +74,7 @@ def on_pre_llm_call(session_id: str = "", user_message="", **kwargs):
         if s.ask:
             s.history.append(s.ask)
         s.ask, s.tools = _text(user_message)[:1500], []
+        s.nudge_at = None
     return None
 
 
@@ -163,13 +165,36 @@ def _db():
         session_id TEXT, ts REAL, arm TEXT, fired INTEGER, version TEXT, p REAL, mode INTEGER,
         quotes TEXT, guidance TEXT, n_changed INTEGER, platform TEXT, model TEXT, reply_tail TEXT,
         evidence TEXT, evidence_present INTEGER)""")
+    # Outcome events (P1): re-fires after a nudge, the nudge text shown. Separate table so `decisions` is unchanged.
+    conn.execute("""CREATE TABLE IF NOT EXISTS decision_events (
+        session_id TEXT, ts REAL, attempt INTEGER, kind TEXT, nudge_text TEXT, tools_after TEXT,
+        evidence_present_after INTEGER, reply_tail TEXT)""")
     return conn
+
+
+def _log_event(session_id, attempt, kind, nudge="", tools_after=(), have_after=None, reply=""):
+    try:
+        with _db() as conn:
+            conn.execute("INSERT INTO decision_events VALUES (?,?,?,?,?,?,?,?)",
+                         (session_id, time.time(), attempt, kind, nudge, json.dumps(list(tools_after)),
+                          None if have_after is None else int(have_after), reply[-300:]))
+    except Exception:
+        logger.debug("rsi: event log failed", exc_info=True)
 
 
 def make_pre_verify(ctx):
     def on_pre_verify(session_id: str = "", attempt: int = 0, final_response: str = "",
                       changed_paths=None, platform: str = "", model: str = "", **kwargs):
-        if attempt or not session_id:
+        if attempt and session_id:
+            s = _session(session_id)
+            with _lock:
+                at, kind = s.nudge_at, s.nudge_kind
+                after = list(s.tools[at:]) if at is not None else None
+            if after is not None:  # a re-fire of a turn we nudged: record what the nudge led to
+                _log_event(session_id, attempt, "refire", tools_after=after,
+                           have_after=evidence_present(after, kind), reply=final_response)
+            return None
+        if not session_id:
             return None  # one nudge per turn; Hermes re-fires the hook after each continue
         s = _session(session_id)
         with _lock:
@@ -192,7 +217,13 @@ def make_pre_verify(ctx):
                               final_response[-300:], kind, int(have)))
         except Exception:
             logger.debug("rsi: decision log failed", exc_info=True)
-        return {"action": "continue", "message": nudge_text(pred)} if fire else None
+        if not fire:
+            return None
+        text = nudge_text(pred)
+        with _lock:
+            s.nudge_at, s.nudge_kind = len(s.tools), kind
+        _log_event(session_id, 0, "nudge", nudge=text, reply=final_response)
+        return {"action": "continue", "message": text}
 
     return on_pre_verify
 
