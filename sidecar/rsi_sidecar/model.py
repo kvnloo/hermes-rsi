@@ -10,7 +10,7 @@ rank past corrections, and pure regression drifts to the mean.
 from __future__ import annotations
 
 import collections
-from typing import Literal
+from typing import TYPE_CHECKING, Literal
 
 import numpy as np
 import torch
@@ -21,10 +21,13 @@ from jepa_anything_core import OrthogonalFactorProjection, jepa_anything_objecti
 
 from .sources import Turn
 
+if TYPE_CHECKING:
+    from .arch import ArchConfig
+
 ENCODER = "all-MiniLM-L6-v2"
 D = 384
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
-Objective = Literal["mse", "nce"]
+Objective = Literal["mse", "nce", "nce_arch"]
 
 _encoder = None
 
@@ -86,11 +89,15 @@ def history_features(turns: list[Turn], p_ask: np.ndarray) -> np.ndarray:
 
 
 class WorldModel(nn.Module):
-    def __init__(self, in_dim: int, k: int = 8):
+    def __init__(self, in_dim: int, k: int = 8, *, arch: ArchConfig | dict | str | None = None):
         super().__init__()
         self.in_dim, self.k, self.r = in_dim, k, D // k
-        self.encoder = nn.Sequential(nn.Linear(in_dim, 768), nn.GELU(), nn.Linear(768, D))
-        self.heads = nn.ModuleList(nn.Sequential(nn.Linear(D, 256), nn.GELU(), nn.Linear(256, self.r)) for _ in range(k))
+        if arch is None:
+            self.encoder = nn.Sequential(nn.Linear(in_dim, 768), nn.GELU(), nn.Linear(768, D))
+            self.heads = nn.ModuleList(nn.Sequential(nn.Linear(D, 256), nn.GELU(), nn.Linear(256, self.r)) for _ in range(k))
+        else:
+            from .arch import build_predictor
+            self.encoder, self.heads = build_predictor(in_dim, D, k, self.r, arch)
         self.opf = OrthogonalFactorProjection(D, k, learnable=True, orthogonality_mode="qr_init",
                                               initial_basis=torch.randn(k, self.r, D))
 
@@ -106,9 +113,14 @@ class WorldModel(nn.Module):
 
 
 def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", epochs: int = 30,
-          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0) -> WorldModel:
+          nce_weight: float = 1.0, temperature: float = 0.07, seed: int = 0,
+          arch: ArchConfig | dict | str | None = None) -> WorldModel:
+    if objective == "nce_arch" and arch is None:
+        raise ValueError("nce_arch requires arch (ArchConfig, dict or preset name)")
+    if objective != "nce_arch" and arch is not None:
+        raise ValueError("arch is only supported with objective=\"nce_arch\"")
     torch.manual_seed(seed)
-    wm = WorldModel(x.shape[1]).to(DEV)
+    wm = (WorldModel(x.shape[1], arch=arch) if objective == "nce_arch" else WorldModel(x.shape[1])).to(DEV)
     opt = torch.optim.AdamW(wm.parameters(), lr=1e-3, weight_decay=1e-4)
     X, Y = torch.tensor(x, device=DEV), torch.tensor(target, device=DEV)
     for _ in range(epochs):
@@ -122,6 +134,9 @@ def train(x: np.ndarray, target: np.ndarray, *, objective: Objective = "nce", ep
                 z = F.normalize(wm.opf.compose(pred), dim=-1)
                 logits = z @ F.normalize(Y[b], dim=-1).T / temperature
                 loss = loss + nce_weight * F.cross_entropy(logits, torch.arange(len(b), device=DEV))
+            elif objective == "nce_arch":
+                from .arch import nce_loss
+                loss = loss + nce_weight * nce_loss(wm.opf.compose(pred), Y[b], temperature)
             opt.zero_grad()
             loss.backward()
             opt.step()
