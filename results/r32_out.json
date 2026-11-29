@@ -1,0 +1,34 @@
+{
+ "train": 165937,
+ "cap": 829,
+ "pos_nonfr": 383,
+ "prior": {
+  "fires": 829,
+  "hits_nonfr": 6,
+  "hits_fr": 3,
+  "prec": 0.010856453558504222,
+  "hours_nonfr": 0.1397810913456811,
+  "recall_nonfr": 0.015665796344647518
+ },
+ "lr": {
+  "fires": 829,
+  "hits_nonfr": 63,
+  "hits_fr": 49,
+  "prec": 0.13510253317249699,
+  "hours_nonfr": 5.500657902558645,
+  "recall_nonfr": 0.16449086161879894
+ },
+ "diff": 57,
+ "diff_ci": [
+  39.0,
+  76.0
+ ],
+ "per_fold_lr_hits": [
+  11,
+  4,
+  22,
+  11,
+  15
+ ],
+ "bar_met": true
+}
