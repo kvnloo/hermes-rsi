@@ -1,0 +1,3 @@
+# r28 result (prereg + scripts committed before the run)
+441 tek edit units (full extraction, 89 censored; r23 analysis subset was 246). Proxy(run) vs shipped logic with kind=lookup: 2/441 flips (0.005); kind=run: 0. Missing 108 both (net 0; r23's 54 moves by at most 1). Visual: 289/441 flips (0.655); bar breaks if tek visual share > ~0.23. Live poteto mix 1/152 visual; modes.json has 2/10 visual modes (cap 0.20 by count).
+Scope: tests only the kind argument on identical tool lists (near-structural, terminal is in both sets). NOT tested: that hook req["tools"] (s.tools, since turn start) matches the state.db reconstruction. Post hoc mix-weighted flip ~0.01. Not on the frozen split.
