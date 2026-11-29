@@ -44,11 +44,17 @@ by = {}
 for r in rows:
     by.setdefault((r["prof"], r["tid"]), []).append(r)
 units = []
+funnel = dict(total=len(rows), recurring_gt10=0, no_clean_end=0, last_24h=0)
 for k, g in by.items():
     if len(g) > 10:
+        funnel["recurring_gt10"] += len(g)
         continue
     for r in g:
-        if not r["clean"] or r["end"] > r["tmax"] - 86400:
+        if not r["clean"]:
+            funnel["no_clean_end"] += 1
+            continue
+        if r["end"] > r["tmax"] - 86400:
+            funnel["last_24h"] += 1
             continue
         re_ = int(any(o["start"] > r["end"] for o in g if o is not r))
         nt = len(r["tools"])
@@ -80,7 +86,7 @@ def stratified(us, kd):
     return num / den if den else None
 
 
-out = dict(sessions_with_task=len(rows), tasks=len(by), units=len(units),
+out = dict(funnel=funnel, unit_tasks=len({u["key"] for u in units}), sessions_with_task=len(rows), tasks=len(by), units=len(units),
            reopen_events=sum(u["re"] for u in units), reopen_rate=round(sum(u["re"] for u in units) / max(1, len(units)), 3))
 tids = sorted({u["key"] for u in units})
 bykey = {}
