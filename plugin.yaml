@@ -7,7 +7,7 @@ description: >-
   past corrections and the evidence you would ask for. Runs an A/B by session and
   reports whether your correction rate drops.
 author: kvnloo
-license: Apache-2.0
+license: GPL-3.0-or-later
 homepage: https://github.com/Gen-Verse/RSI-Anything
 tags: [rsi, jepa, verification, world-model]
 python_runtime: external
