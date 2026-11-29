@@ -1,0 +1,5 @@
+t0 2026-11-29T01:16:45.845497+00:00
+calls tool in window 15208 flagged 712 blocks 511 unflagged blocks 166
+unflagged blocks by (tool,source) {('terminal', 'subagent'): 8, ('execute_code', 'subagent'): 70, ('terminal', 'oneshot'): 4, ('execute_code', 'kanban'): 1, ('terminal', 'gui'): 11, ('execute_code', 'gui'): 14, ('execute_code', 'oneshot'): 39, ('execute_code', 'cron'): 15, ('terminal', 'local'): 1, ('terminal', 'kanban'): 1, ('terminal', 'cron'): 2}
+flagged-or-blocked calls, state over all kh: sessions 330 after 0.414 (n=502) vs none-yet 0.806 (n=376) ratio 0.51 CI 0.41..0.63
+sessions with first flagged-or-blocked call a block: 279 of 330
