@@ -16,12 +16,12 @@ for prof in ("tek", "poteto", "pc"):
                 "select id,role,content,tool_calls,finish_reason,timestamp from messages where session_id=? order by id", (sid,)):
             if role == "user" and prev is not None and prev[0] == "assistant":
                 _, plen, ptc, pfr, pts = prev
-                if not ptc and pfr != "tool_calls" and plen > 0:
+                if not ptc and pfr != "tool_calls":  # literal prereg (r22 v1 had `and plen > 0`, a deviation)
                     kind = "A" if plen <= 300 else "B"
                     c = (content or "").strip()
                     gap = ts - pts
                     ping = int(len(c) <= 8 and "?" in c and gap >= 120)
-                    ev.append((prof, sid, kind, ping, gap, ts, mid))
+                    ev.append((prof, sid, kind, ping, gap, ts, mid, plen))
             if role in ("user", "assistant"):
                 prev = (role, len(content or ""), bool(tc), fr, ts) if role == "assistant" else None
             elif role == "tool":
@@ -50,6 +50,8 @@ for name, rows in (("all", ev), ("train", [r for r in ev if r[5] < SPLIT]), ("te
                      sessions=len(keys))
 ctrl = [r for r in ev if r[1] and r[6] == 302631]
 out["G1_control"] = [list(c) for c in ctrl]
+out["A_ping_nonempty_deviation"] = sum(1 for r in ev if r[2] == "A" and r[3] and r[7] > 0)
+out["A_ping_empty"] = sum(1 for r in ev if r[2] == "A" and r[3] and r[7] == 0)
 out["by_profile_pingA"] = {p: sum(1 for r in ev if r[0] == p and r[2] == "A" and r[3]) for p in ("tek", "poteto", "pc")}
 json.dump(out, open("/Volumes/sandbox/tek/rsi-lab/tracks/failures/results/r22_out.json", "w"), indent=1, default=str)
 print(json.dumps(out, indent=1, default=str))
