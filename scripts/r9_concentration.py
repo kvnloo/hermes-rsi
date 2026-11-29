@@ -7,7 +7,7 @@ rows = c.execute(
     "select id,source,model,started_at,coalesce(estimated_cost_usd,0),"
     "coalesce(input_tokens,0)+coalesce(cache_read_tokens,0)+coalesce(cache_write_tokens,0)+coalesce(output_tokens,0)"
     " from sessions where started_at>=?", (t0,)).fetchall()
-info = {r[0]: r for r in c.execute("select id,source,title,parent_session_id,origin_json from sessions")}
+info = {r[0]: r for r in c.execute("select id,source,title,parent_session_id,model_config from sessions")}
 
 
 def parent(i):
