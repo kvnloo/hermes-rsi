@@ -1,0 +1,16 @@
+{
+ "n_rows": 999,
+ "turns_by_profile": {
+  "poteto": 109,
+  "tek": 881,
+  "pc": 9
+ },
+ "sessions_by_profile": {
+  "poteto": 22,
+  "tek": 153,
+  "pc": 4
+ },
+ "agents": {
+  "hermes": 999
+ }
+}
