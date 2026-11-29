@@ -32,7 +32,8 @@ tr, te = ~test, test & keep
 print("rows", len(rows), "train", tr.sum(), "pos", y[tr].sum(), "test", te.sum(), "pos", y[te].sum())
 txt = [T.text(r) for r in rows]
 tri = np.where(tr)[0]
-sids = np.array([hash((rows[i]["profile"], rows[i]["sid"])) for i in range(len(rows))])
+import zlib
+sids = np.array([zlib.crc32(f'{rows[i]["profile"]}/{rows[i]["sid"]}'.encode()) for i in range(len(rows))])
 
 
 def thr_from_oof(oof_p, oof_y, target=0.5, minfire=20):
