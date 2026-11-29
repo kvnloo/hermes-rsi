@@ -1,0 +1,9 @@
+episodes(count=3) N 56 found 56 failed_in_msg>=3: 36 dist [(1, 12), (2, 8), (3, 36)]
+  next-assistant gap n 56 no next assistant 0 median 3.7 sum_h 0.073 max 16.6
+halts(read_file) N 12 found 12 failed_in_msg>=3: 11 dist [(2, 1), (6, 2), (8, 4), (9, 3), (10, 2)]
+  next-assistant gap n 12 no next assistant 0 median 0.0 sum_h 0.0 max 0.1
+loop dir6 top [('/Volumes/Ephemeral/scratch/tek/groot-audit', 53), ('/Volumes/Ephemeral/scratch/tek/space-policy', 2), ('/Volumes/Ephemeral/scratch/tek/3d-policy', 1)]
+loop basename top [('REPORT.md', 3), ('poteto__20261119_100756_188f8e.jsonl', 2), ('pc__local-c39c388c31e6004753c22a55d320bcaf76d0b678ec60835ed7ec47aa13249f74.jsonl', 2), ('w2_072.txt', 2), ('w2_044.txt', 2), ('w2_076.txt', 2)] distinct 49
+nonloop N 582 dir6 top [(None, 276), ('/Volumes/Ephemeral/scratch/tek/groot-audit', 209), ('/Users/kvn/workspace/sandbox/tek', 46), ('/Users/kvn/.z0int/state/gh-feedback', 9)] dir6 top share 0.474
+nonloop basename top [('SPEC2.md', 28), ('SPEC.md', 26), ('BACKOFF.json', 9), ('bot-routing.yaml', 7)]
+loop sessions 49 per-session first-failure share of top dir6 0.946
