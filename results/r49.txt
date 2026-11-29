@@ -1,0 +1,6 @@
+train hermes 4884 test 647
+pos 63
+base alpha 10
+var alpha 10
+all n 647 pos 63 AUC base 0.560 var 0.617 delta CI [-0.     0.116] recall10 base 0.079 var 0.159
+dedup n 614 pos 60 AUC base 0.549 var 0.606 delta CI [-0.002  0.112] recall10 base 0.083 var 0.133
