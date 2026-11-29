@@ -1,0 +1,205 @@
+{
+ "attenuation": 0.593,
+ "icc_used": 0.066,
+ "repro": {
+  "all_units": 1311,
+  "edit_units": 241,
+  "r16_missing_with_next": [
+   238,
+   52
+  ]
+ },
+ "r9_all": {
+  "label": "r9 main repro (all units)",
+  "kind": "lookup",
+  "units": 166,
+  "usable_days": 9,
+  "rate_per_day": 18.44,
+  "sessions": 69,
+  "sessions_per_day": 7.67,
+  "full7_windows": [
+   21.71
+  ],
+  "red_events": 41,
+  "p1": 0.247,
+  "p1_ci": [
+   0.183,
+   0.32
+  ],
+  "icc_measured": 0.048,
+  "size_weighted_cluster": 4.47,
+  "design_effect": 1.23,
+  "p1_point": {
+   "p1": 0.247,
+   "n_per_arm": 928,
+   "days": 101,
+   "days_windows": [
+    86
+   ],
+   "days_r13_scaled": 114
+  },
+  "p1_lo": {
+   "p1": 0.183,
+   "n_per_arm": 709,
+   "days": 77,
+   "days_windows": [
+    65
+   ],
+   "days_r13_scaled": 87
+  },
+  "p1_hi": {
+   "p1": 0.32,
+   "n_per_arm": 1125,
+   "days": 122,
+   "days_windows": [
+    104
+   ],
+   "days_r13_scaled": 138
+  }
+ },
+ "edit_lookup": {
+  "label": "edit-only, kind lookup (primary)",
+  "kind": "lookup",
+  "units": 42,
+  "usable_days": 8,
+  "rate_per_day": 5.25,
+  "sessions": 26,
+  "sessions_per_day": 3.25,
+  "full7_windows": [
+   5.71
+  ],
+  "red_events": 7,
+  "p1": 0.167,
+  "p1_ci": [
+   0.07,
+   0.314
+  ],
+  "icc_measured": 0.124,
+  "size_weighted_cluster": 2.14,
+  "design_effect": 1.08,
+  "p1_point": {
+   "p1": 0.167,
+   "n_per_arm": 563,
+   "days": 215,
+   "days_windows": [
+    197
+   ],
+   "days_r13_scaled": 242
+  },
+  "p1_lo": {
+   "p1": 0.07,
+   "n_per_arm": 181,
+   "days": 69,
+   "days_windows": [
+    63
+   ],
+   "days_r13_scaled": 78
+  },
+  "p1_hi": {
+   "p1": 0.314,
+   "n_per_arm": 972,
+   "days": 370,
+   "days_windows": [
+    340
+   ],
+   "days_r13_scaled": 418
+  }
+ },
+ "edit_run": {
+  "label": "edit-only, kind run (sens)",
+  "kind": "run",
+  "units": 42,
+  "usable_days": 8,
+  "rate_per_day": 5.25,
+  "sessions": 26,
+  "sessions_per_day": 3.25,
+  "full7_windows": [
+   5.71
+  ],
+  "red_events": 7,
+  "p1": 0.167,
+  "p1_ci": [
+   0.07,
+   0.314
+  ],
+  "icc_measured": 0.124,
+  "size_weighted_cluster": 2.1,
+  "design_effect": 1.07,
+  "p1_point": {
+   "p1": 0.167,
+   "n_per_arm": 562,
+   "days": 214,
+   "days_windows": [
+    197
+   ],
+   "days_r13_scaled": 241
+  },
+  "p1_lo": {
+   "p1": 0.07,
+   "n_per_arm": 180,
+   "days": 69,
+   "days_windows": [
+    63
+   ],
+   "days_r13_scaled": 77
+  },
+  "p1_hi": {
+   "p1": 0.314,
+   "n_per_arm": 969,
+   "days": 369,
+   "days_windows": [
+    339
+   ],
+   "days_r13_scaled": 417
+  }
+ },
+ "edit_lookup_rel": {
+  "label": "edit-only, relative 38% MDE (sens)",
+  "kind": "lookup",
+  "units": 42,
+  "usable_days": 8,
+  "rate_per_day": 5.25,
+  "sessions": 26,
+  "sessions_per_day": 3.25,
+  "full7_windows": [
+   5.71
+  ],
+  "red_events": 7,
+  "p1": 0.167,
+  "p1_ci": [
+   0.07,
+   0.314
+  ],
+  "icc_measured": 0.124,
+  "size_weighted_cluster": 2.14,
+  "design_effect": 1.08,
+  "p1_point": {
+   "p1": 0.167,
+   "n_per_arm": 1504,
+   "days": 573,
+   "days_windows": [
+    526
+   ],
+   "days_r13_scaled": 646
+  },
+  "p1_lo": {
+   "p1": 0.07,
+   "n_per_arm": 3964,
+   "days": 1510,
+   "days_windows": [
+    1387
+   ],
+   "days_r13_scaled": 1704
+  },
+  "p1_hi": {
+   "p1": 0.314,
+   "n_per_arm": 675,
+   "days": 257,
+   "days_windows": [
+    236
+   ],
+   "days_r13_scaled": 290
+  }
+ },
+ "edit_all_days": null
+}
