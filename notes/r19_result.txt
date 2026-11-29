@@ -1,0 +1,34 @@
+== kanban: flagged 1479 timeouts 123 others 1356
+M1 timeouts matching ESCALATE 0.390 CI (0.301, 0.478) | M0 non-timeouts 0.102 | lift 3.83 CI (2.815, 5.107) | M2 zone-no-escalate 0.293
+timeouts by ESCALATE bucket: {'secrets': 23, 'delete_outside': 11, 'posting': 1, 'other_profile_cfg': 8, 'service_restart': 7, 'curl_sh': 1, 'push_main_force': 2, 'sudo': 2}
+others by bucket: {'other_profile_cfg': 38, 'push_main_force': 4, 'delete_outside': 35, 'posting': 5, 'secrets': 46, 'service_restart': 21, 'sudo': 6}
+sample unmatched timeouts:
+  - cd /Users/kvn/workspace/wt/tv-switch-1128/apps/z0live-tv/native && cp bin/Release/tizen90/org.zer0.z0lanes-0.3.7.tpk dist/org.zer0.z0lanes-0.3.7.unsigned.tpk &&
+  - ssh groot "systemctl --user disable --now phone-adb-keeper.timer"
+  - for d in ~/.claude ~/.claude-sub2 ~/.claude-ultra; do f=$d/settings.json; if [ -e "$f" ]; then echo "exists, skipped: $f"; else printf '{\n  "cleanupPeriodDays"
+  - timeout 60 ssh -o ConnectTimeout=10 groot 'systemctl --user stop recurring-graph-loop.timer; date "+%H:%M:%S%z"; systemctl --user is-active recurring-graph-loop
+  - cd /Volumes/Ephemeral/kanban/t_65d3d741 && tar cf - harness | timeout 300 ssh groot 'set -e; D=~/scratch/t_65d3d741; rm -rf $D; mkdir -p $D; cd $D; tar xf -; W=
+  - timeout 60 ssh groot 'bash -c "ls -d /workspace/repos/*/products/content-creation /workspace/*/products/content-creation 2>/dev/null; locate -l 5 content-creati
+  - cd /Users/kvn/workspace/sandbox/tek/scratch/needs-voice-test && python3 - <<'EOF' p='away_readout.py'; s=open(p).read() s=s.replace('''            finally:     
+  - /Users/kvn/.hermes/kanban/workspaces/t_ea9ff618/adapter-env/bin/python -I -B -c 'import os, pathlib, subprocess, sys, tempfile source = """import os, pathlib, s
+  - cd ~/workspace/sandbox/repos/z0live && git branch -a --contains 870d4cb | head; git branch -a --contains e692bbf | head -3; T=~/.local/share/z0live/demo/take7/t
+  - cd ~ && /opt/homebrew/bin/python3 -I -c " import sqlite3,time con=sqlite3.connect('/Users/kvn/.local/state/agentsview/sessions.db',timeout=3); con.execute('PRAG
+  - cd /Users/kvn/.hermes/kanban/workspaces/t_073bcfdb/wt/voice-adapter && sed -i '' "s/        # for Hermes to have nothing left to say (floor_sim: Tek's answer cu
+  - ssh -o ConnectTimeout=8 groot bash -s <<'EOF' systemctl --user list-unit-files --no-pager | grep -iE "z0int|tokenom" ls ~/.config/systemd/user/z0int-loop-tick.s
+== subagent: flagged 4605 timeouts 104 others 4501
+M1 timeouts matching ESCALATE 0.385 CI (0.286, 0.481) | M0 non-timeouts 0.080 | lift 4.84 CI (3.538, 6.323) | M2 zone-no-escalate 0.385
+timeouts by ESCALATE bucket: {'other_profile_cfg': 2, 'secrets': 19, 'delete_outside': 16, 'posting': 1, 'push_main_force': 2, 'spend': 1, 'service_restart': 1}
+others by bucket: {'delete_outside': 172, 'posting': 17, 'sudo': 4, 'secrets': 136, 'service_restart': 4, 'curl_sh': 2, 'other_profile_cfg': 23, 'push_main_force': 14, 'spend': 11}
+sample unmatched timeouts:
+  - cd ~/.hermes/profiles/tek/cache/scratch/ossf/standards && /usr/bin/python3 -c " import json it=json.load(open('data/items.json')) for i in it:     if any(('/pul
+  - ls ~/.hermes/profiles/*/cron/jobs.json ~/.hermes/cron/jobs.json 2>&1; python3 -I -c " import json,sys d=json.load(open('/Users/kvn/.hermes/profiles/poteto/cron/
+  - cd ~/workspace/wt/home-sandbox-p2 && time /usr/bin/python3 -I sandbox/tasks/sbtask.py sweep ~/workspace/sandbox/_orphans --ref-prefix backup/orphans-20261122 --
+  - cd /Users/kvn/workspace/sandbox/tek/lure-studio && rm -rf cache/pip/* tmp/*; du -sh . ; df -h /System/Volumes/Data; ls -lt ~/.local/share/z0live/voice-traces/$(
+  - cd ~/.hermes/profiles/tek/cache/scratch/loose && python3 -I -c " import json L=[json.loads(l) for l in open('fixx-log.jsonl')] print(len(L), sum(1 for x in L if
+  - ssh groot 'D=~/.hermes/profiles/clean/cache/scratch/pass-cli-inspect; ls -la $D/selfhosted/proton_broker 2>&1; git -C $D status --short --branch 2>&1 | head; gi
+  - cd /Users/kvn/.hermes/profiles/tek/cache/scratch/passhunt/ && python3 - <<'EOF' import re,json t=open('db_865d33.txt').read() blocks=re.split(r'(?m)^(?=##### )'
+  - gh run cancel 45002207090 -R kvnloo/z0live; cd /Users/kvn/.hermes/profiles/tek/cache/scratch/ghci && for f in z0live-pub/.github/workflows/text-climb.yml z0-hil
+  - cd ~; python3 -I - <<'EOF' import sqlite3,time,collections,json a=json.load(open('/Users/kvn/.hermes/profiles/tek/workspace/ephemeral-dash/.hermes/abab/ephemera
+  - cat ~/.agentsview/config.toml; echo; rg -n -i 'agentsview|AGENTSVIEW' ~/.local/bin/memidx | head; ls -la ~/.local/bin/memidx; grep -rIl --exclude-dir=node_modul
+  - cd ~/.hermes/profiles/tek/cache/scratch/avlocal && ssh -o BatchMode=yes groot 'grep -i "studio" /mnt/zer0models/sft-svlm/data/agentsview/debug.log | tail -8; du
+  - cd ~/.hermes/profiles/tek/cache/scratch/qui && cat > put.sh <<'EOF' cat "$1" | timeout 60 ssh -o BatchMode=yes mbp "timeout 50 ssh -o BatchMode=yes root@100.104
