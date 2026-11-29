@@ -1,0 +1,13 @@
+messages 231700 SNAP 1795989215.1022651 strict asks w/ reply 2862 (r50 strict 2862 incl last) clean nonlast 1715 (r50 clean 2197 incl last)
+train n 1211 sessions 148 test n 504 sessions 37
+test exact repeats of train 16 unseen 488
+W1129 15:53:56.255000 13493 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 18462.11it/s]
+jepa in_dim 830 arm jepa-mse ask emb dim 384
+base alpha 10000 cv mse 1.8970
+minilm alpha 10 cv mse 1.6811
+jepa alpha 1 cv mse 1.7006
+both alpha 10 cv mse 1.6760
+primary_unseen {'n': 488, 'rho': {'base': np.float64(-0.0193), 'minilm': np.float64(0.2119), 'jepa': np.float64(0.1787), 'both': np.float64(0.2098)}, 'jepa-minilm': [np.float64(-0.0332), [-0.079, 0.046]], 'jepa-base': [np.float64(0.198), [0.107, 0.303]], 'both-minilm': [np.float64(-0.0021), [-0.014, 0.009]]}
+secondary_all {'n': 504, 'rho': {'base': np.float64(-0.0238), 'minilm': np.float64(0.2159), 'jepa': np.float64(0.1858), 'both': np.float64(0.2148)}, 'jepa-minilm': [np.float64(-0.0301), [-0.076, 0.051]], 'jepa-base': [np.float64(0.2096), [0.124, 0.32]], 'both-minilm': [np.float64(-0.0011), [-0.013, 0.012]]}
