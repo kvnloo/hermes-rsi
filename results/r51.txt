@@ -1,0 +1,10 @@
+messages 231700 SNAP 1795984893.417981 strict asks w/ reply 2862 (r50 strict 2862 incl last) clean nonlast 1715 (r50 clean 2197 incl last)
+train n 1211 sessions 148 test n 504 sessions 37
+test exact repeats of train 16 unseen 488
+W1129 14:41:51.396000 37410 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13719.06it/s]
+base alpha 10000 cv mse 1.8970
+var alpha 10 cv mse 1.6811
+primary_unseen {'n': 488, 'base': np.float64(-0.0193), 'var': np.float64(0.2119), 'delta': np.float64(0.2312), 'ci': [0.124, 0.328]}
+secondary_all {'n': 504, 'base': np.float64(-0.0238), 'var': np.float64(0.2159), 'delta': np.float64(0.2397), 'ci': [0.145, 0.332]}
