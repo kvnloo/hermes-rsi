@@ -1,5 +1,5 @@
 # CURRENT PRIORITY ORDER (round 34, supersedes r28/r33 orderings)
-1. P3 (log post-nudge cost with the decision; tiny, enables r7-style analysis)  2. P1 (randomized Sonnet/Opus pin on one gui-spawned subagent job; only route to cheaper-model safety)  3. P5 (batch-20 tool-result clear A/B, must log re-fetches)  4. P6 (hourly quota log)  P7 labels paused (r31, r34: human-typed turns are 99.7% Opus). P2 withdrawn, P4 weak.
+1. P3 (log post-nudge cost with the decision; tiny, enables r7-style analysis)  2. P1 (randomized Sonnet/Opus pin on one gui-spawned subagent job; only route to cheaper-model safety)  3. P5 (batch-20 tool-result clear A/B, must log re-fetches)  4. P6 (hourly quota log)  P7 labels paused (r31: 293/300 labelled turns Opus). P2 withdrawn (r6).
 
 # Tokenomics proposals (propose-only; nothing applied)
 
