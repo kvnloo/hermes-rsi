@@ -26,7 +26,7 @@ for prof in ("tek", "pc", "poteto"):
             clean = bool(last and last[0] == "assistant" and not last[2] and (last[1] or "").strip())
             nxt = ms[j][1] if j < len(ms) else None
             end = last[4] if last else ms[i][4]
-            steer = any(m[3] for m in seg if m[0] == "user")
+            steer = any(m[3] == "steer" for m in seg if m[0] == "user")  # r6 v1 used any(m[3]) (also process_complete etc.): over-broad, 318 vs r5's 8%
             out.write(json.dumps(dict(prof=prof, sid=sid, src=src, idx=k, ask=(ms[i][1] or "")[:2000],
                                       reply=((last[1] or "")[:1500] if clean else ""), tools=tools, clean=clean,
                                       next=(nxt or "")[:2000] if nxt else None, end=end, tmax=tmax, steer=steer,

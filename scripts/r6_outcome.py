@@ -9,6 +9,8 @@ from r6_common import *
 
 U = load_units(sys.argv[1])
 U = [t for t in U if t["clean"] and t["end"] < t["tmax"] - 86400 and t["prof"] in ("tek", "pc") and not t["steer"] and t["next_real"]]
+if len(sys.argv) > 3 and sys.argv[3] == "dropinj":  # post hoc sensitivity: drop units whose own ask is an injected message
+    U = [t for t in U if not injected(t["ask"])]
 pred = fit_surrogate()
 for t, v in zip(U, pred([t["next_real"] for t in U])): t["red"] = int(v >= THRESH)
 bk = lambda n: "0" if n == 0 else "1-4" if n < 5 else "5-14" if n < 15 else "15-39" if n < 40 else "40+"
@@ -56,7 +58,7 @@ def report(name, us):
     out[name] = r
 
 
-out = {}
+out = {"distinct_next_msgs_among_events": len({(u["sid"], u["next_real"]) for u in U if u["red"]}), "events": sum(u["red"] for u in U)}
 report("primary_all", U)
 report("tek_only", [u for u in U if u["prof"] == "tek"])
 report("no_mutation_turns", [u for u in U if not any(x in MUT for x in u["tools"])])
