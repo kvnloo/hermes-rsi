@@ -1,0 +1,5 @@
+scratch dir exists: True Ephemeral mount: True
+hard stop rows 14 Counter({'read_file': 12, 'kanban_block': 2})
+(403830, 'local-18dee470a5760a9fca50b97387fc2f2229c6fbf0ce8e4e957f3671b3428c7239', 'read_file', 1795968873.7886028, '[Tool loop hard stop: same_tool_failure_halt; count=8; Stopped read_file: it failed 8 times this turn. Stop retrying the same failing tool path and choose a different approach.]')
+(403831, 'local-18dee470a5760a9fca50b97387fc2f2229c6fbf0ce8e4e957f3671b3428c7239', 'read_file', 1795968873.792659, '[Tool loop hard stop: same_tool_failure_halt; count=9; Stopped read_file: it failed 9 times this turn. Stop retrying the same failing tool path and choose a different approach.]')
+gaps n 14 none 0 median 0.0054895877838134766 sum_h 0.0 max 0.011587142944335938

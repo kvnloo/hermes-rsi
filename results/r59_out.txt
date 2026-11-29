@@ -1,0 +1,11 @@
+episodes 56 sessions 49 hard stops all 0 read_file 0
+episodes N 56 asst msg found 56 batch>=3 54 dist [(3, 17), (4, 14), (5, 11), (6, 7), (10, 2), (9, 1)]
+hardstop_rf N 0 asst msg found 0 batch>=3 0 dist []
+ep err none 0
+ep norm top [('File not found: <P>', 56)]
+ep fam top [('/Volumes/Ephemeral/scratch/tek', 56)] share 1.0
+baseline N 308 sessions 101 norm top [('File not found: <P>', 306), ("Cannot read '<P>': not a regular file (directory, dangling symlink, FIFO, socket, or device). Reading it could block indefinitely.", 2)] fam top [('/Volumes/Ephemeral/scratch/tek', 224), ('/Users/kvn/workspace/sandbox', 58), ('/Users/kvn/.z0int/state', 9), ('/Volumes/Ephemeral/kanban/t_e33a6a97', 7)] share 0.7272727272727273
+hardstop gaps n 0 none 0 median None sum_h 0.0 max None
+parent top [(None, 49)] source [('kanban', 49)]
+shared>=5 share 0.0
+time range ep 1795935278.027104 1795973457.990956
