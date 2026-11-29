@@ -1,0 +1,73 @@
+{
+ "n_asks": 4879,
+ "sessions": 2264,
+ "buckets": {
+  "1-5m": 1243,
+  "<1m": 1687,
+  "5-30m": 1389,
+  ">2h": 35,
+  "30m-2h": 525
+ },
+ "max_share": 0.346,
+ "median": 153,
+ "med_ci": [
+  125,
+  187
+ ],
+ "noreply_asks": 37,
+ "last_ask_censored": 2263,
+ "windows_with_injection": 465,
+ "near_1800_multiple": 66,
+ "near_share": 0.014,
+ "nonlast_n": 2616,
+ "nonlast_median": 94,
+ "nonlast_buckets": {
+  "1-5m": 764,
+  "<1m": 1053,
+  "5-30m": 576,
+  ">2h": 16,
+  "30m-2h": 207
+ }
+}
+--- post hoc
+src=api_server n 47 sessions 43 {'<1m': 47} max 1.0 median 13
+src=desktop n 2 sessions 1 {'<1m': 2} max 1.0 median 12
+src=gui n 2351 sessions 193 {'1-5m': 711, '<1m': 943, '5-30m': 519, '>2h': 11, '30m-2h': 167} max 0.401 median 93
+src=local n 289 sessions 111 {'<1m': 179, '5-30m': 34, '1-5m': 70, '>2h': 2, '30m-2h': 4} max 0.619 median 31
+src=oneshot n 434 sessions 429 {'<1m': 241, '1-5m': 148, '5-30m': 39, '30m-2h': 5, '>2h': 1} max 0.555 median 46
+src=subagent n 1530 sessions 1292 {'1-5m': 275, '<1m': 91, '5-30m': 794, '30m-2h': 349, '>2h': 21} max 0.519 median 723
+src=tool n 6 sessions 6 {'<1m': 6} max 1.0 median 20
+src=tui n 220 sessions 189 {'<1m': 178, '1-5m': 39, '5-30m': 3} max 0.809 median 21
+strict n 2862 sessions 494 {'1-5m': 820, '<1m': 1302, '5-30m': 556, '>2h': 13, '30m-2h': 171} max 0.455 median 72
+strict nonlast n 2369 sessions 190 {'1-5m': 709, '<1m': 1018, '5-30m': 479, '>2h': 11, '30m-2h': 152} max 0.43 median 80
+strict no inj/dup window n 2197 sessions 488 {'<1m': 1167, '1-5m': 656, '5-30m': 328, '30m-2h': 45, '>2h': 1} max 0.531 median 52
+windows inj 465 dup-absorbed 319
+gap~1800 windows all 119 strict 51 in 30m-2h 112
+noreply asks excluded from distribution: 37
+SESSION 20261118_133901_49d497 gui
+   user 0 'hi tek whats up hows it going? can you help me out'
+   assistant 10 ''
+   tool 10 '{"status": "queued", "delivery_id": "42847a4410101'
+   assistant 18 'Hey, doing alright! Sorry the PC is falling apart '
+   user 61 '[IMPORTANT: Background process proc_58d163836042 c'
+   assistant 76 "@clean finished its check, and it's way off from t"
+   user 918 'ok gotchu, so can you go thru all the history, rep'
+   assistant 937 ''
+SESSION 20261118_183209_83feb2 gui
+   user 0 'see all messages i sent @ayo today, lets get mac s'
+   assistant 5 ''
+   tool 5 '{"total_count": 13, "files": ["/home/kvn/.hermes/p'
+   tool 6 '{"output": "total 80\\ndrwx------   3 kvn kvn  4096'
+   assistant 10 ''
+   tool 10 '{"output": "---\\nasync_delegations                '
+   assistant 14 ''
+   tool 15 '{"output": "all-providers\\nanalyst\\nayo\\ncfg\\nchie'
+SESSION 20261118_230919_e59540 gui
+   user 0 'lets continue setting up the home repo. pull the p'
+   assistant 6 ''
+   tool 6 '{"content": "1|# tek handoff: groot -> Mac Studio '
+   tool 6 '{"output": "AGENTS.md\\nCLAUDE.md\\nREADME.md\\nmap\\n'
+   tool 6 '{"tools": {"session_search": {"description": "Sear'
+   assistant 12 ''
+   tool 14 '{"output": "total 712\\ndrwxr-xr-x  6 kvn  staff   '
+   tool 14 '{"success": true, "mode": "discover", "query": "Po'

@@ -18,11 +18,14 @@ for sid,m in S.items():
         j = bounds[k+1] if k+1<len(bounds) else len(m)
         seg = m[i+1:j]
         a=[x[1] for x in seg if x[0]=='assistant']
-        hasinj=any(x[0]=='user' for x in seg)
+        hasinj=any(x[0]=='user' and INJ.match(x[2]) for x in seg)
+        hasdup=any(x[0]=='user' and not INJ.match(x[2]) for x in seg)
+        gap=max([b[1]-a_[1] for a_,b in zip(m[i:j],m[i+1:j])] or [0])
+        to=1790<=gap<=1810
         islast = k+1==len(bounds)
         if not a: noreply+=1; continue
         lat=max(a)-m[i][1]
-        asks.append((sid,lat,hasinj,islast))
+        asks.append((sid,lat,hasinj,islast,src.get(sid),hasdup,to))
         inj_win+=hasinj; last+=islast
 v=[a[1] for a in asks]
 cnt=collections.Counter(bk(x) for x in v)
@@ -42,6 +45,20 @@ out=dict(n_asks=len(v),sessions=len(by),buckets=dict(cnt),max_share=round(max(cn
  near_share=round(near/len(v),3),nonlast_n=len(nl),nonlast_median=round(statistics.median(nl)),
  nonlast_buckets=dict(collections.Counter(bk(x) for x in nl)))
 print(json.dumps(out,indent=1))
+print('--- post hoc')
+STRICT=('gui','tui','desktop','local')
+def rep(name,sel):
+    x=[a[1] for a in sel]
+    if not x: print(name,0); return
+    cn=collections.Counter(bk(y) for y in x)
+    print(name,'n',len(x),'sessions',len({a[0] for a in sel}),dict(cn),'max',round(max(cn.values())/len(x),3),'median',round(statistics.median(x)))
+for sname in sorted({a[4] for a in asks},key=str): rep('src='+str(sname),[a for a in asks if a[4]==sname])
+rep('strict',[a for a in asks if a[4] in STRICT])
+rep('strict nonlast',[a for a in asks if a[4] in STRICT and not a[3]])
+rep('strict no inj/dup window',[a for a in asks if a[4] in STRICT and not a[2] and not a[5]])
+print('windows inj',sum(a[2] for a in asks),'dup-absorbed',sum(a[5] for a in asks))
+print('gap~1800 windows all',sum(a[6] for a in asks),'strict',sum(a[6] for a in asks if a[4] in STRICT),'in 30m-2h',sum(a[6] for a in asks if 1800<=a[1]<7200))
+print('noreply asks excluded from distribution:',noreply)
 n=0
 for sid,m in S.items():
     if len(by.get(sid,[]))>=3 and n<3:
