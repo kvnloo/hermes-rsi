@@ -3,7 +3,7 @@
 # Prints, per run: whether the gate fired, the predicted evidence kind, whether evidence existed,
 # tools after the last edit, and final reply length.
 set -u
-PROF=${PROF:-poteto}; H=/Users/kvn/.hermes/profiles/$PROF
+: "${PROF:?set PROF to a throwaway Hermes profile}"; H=${HERMES_ROOT:-$HOME/.hermes}/profiles/$PROF
 task=$1 frac=$2 runs=$3
 S=$HERMES_HOME/cache/scratch
 R=$S/rsi-e2e-$task
