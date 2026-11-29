@@ -1,0 +1,6 @@
+# r34 prereg (written before the run script; committed alone)
+Orientation (not evidence): control = tek gui 20261128_115836_5be243. Kevin steer msg 302283 at 19:01:41 arrived 0 s after assistant row 302282; next assistant row 302292 (19:01:47) is a no-tool final; silence until "??" 302631 at 19:08:50 (gap 423 s). Rows have active=0, compacted=1, so NO active/compacted filter is used. rsi-hourly counted 3 such interrupts in 36 h from agent.log, 1 owner-visible. The r34 probe (user->user rows) found only 12 pairs; not used as a metric.
+Hypothesis: a ping-free state.db signature of a steer-drop recovers the control and yields >=20 events over 11-20..11-29 (tek/poteto/pc, sources gui,tui,local,acp,api_server,desktop).
+Signature: S = user row <=10 s after a preceding assistant/tool row of the same session (id order); D = the next assistant row after S has no tool_calls; Q = the next user row after D is >=120 s later (or none).
+Metric: count of S&D&Q events, summed Q gaps (hours), share whose next user msg is a short ping (<=20 chars).
+Gates (not loosened): G1 control (id 302283) classified S&D&Q. G2 >=20 events. If G2 fails: VOID, report counts only. Frozen-split metrics untouched. One pass over the whole window, rule fixed here.
