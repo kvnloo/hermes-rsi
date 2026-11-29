@@ -1,0 +1,9 @@
+fleet chars 1127140875 87-session chars 39049301 share of fleet 0.0346 sessions 87
+post-warning (later assistant msg) terminal calls 1786 exit parsed 1765
+all n 87 calls 1786 loose calls 162 strict calls 146 loose/strict char share of session chars 0.0046 / 0.0043
+no-groot n 87 calls 1786 loose calls 162 strict calls 146 loose/strict char share of session chars 0.0046 / 0.0043
+groot n 0 calls 0 loose calls 0 strict calls 0 loose/strict char share of session chars 0.0000 / 0.0000
+clusters 74
+all strict share cluster-bootstrap CI [0.0030, 0.0060]
+no-groot strict share cluster-bootstrap CI [0.0030, 0.0059]
+strict failing post-warning chars 168372 = 0.00015 of fleet; loose 181336 = 0.00016 of fleet
