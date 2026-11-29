@@ -4,15 +4,13 @@
   102
  ],
  "late": [
-  30,
-  27
+  31,
+  28
  ],
- "cov_early": 0.8947368421052632,
- "cov_late": 0.9,
- "diff": 0.0052631578947368585,
+ "diff": 0.008488964346349714,
  "newcombe_ci": [
-  -0.15703418992996315,
-  0.1008811768903257
+  -0.14997574874991346,
+  0.10268941442829863
  ],
- "note": "post hoc from existing r16b json; not frozen split; cluster=session already"
+ "note": "post hoc, no prereg, no bar; fresh run of r38_split.py then r38_tail.py"
 }

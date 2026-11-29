@@ -1,0 +1,87 @@
+{
+ "by_source": {
+  "all": {
+   "sessions": 145,
+   "covered": 130,
+   "cov": 0.897
+  },
+  "api_server": {
+   "sessions": 1,
+   "covered": 1,
+   "cov": 1.0
+  },
+  "cron": {
+   "sessions": 2,
+   "covered": 2,
+   "cov": 1.0
+  },
+  "gui": {
+   "sessions": 5,
+   "covered": 5,
+   "cov": 1.0
+  },
+  "kanban": {
+   "sessions": 105,
+   "covered": 92,
+   "cov": 0.876
+  },
+  "oneshot": {
+   "sessions": 27,
+   "covered": 27,
+   "cov": 1.0
+  },
+  "subagent": {
+   "sessions": 5,
+   "covered": 3,
+   "cov": 0.6
+  }
+ },
+ "by_day": {
+  "2026-11-20": {
+   "sessions": 30,
+   "covered": 30,
+   "cov": 1.0
+  },
+  "2026-11-21": {
+   "sessions": 84,
+   "covered": 72,
+   "cov": 0.857
+  },
+  "2026-11-22": {
+   "sessions": 9,
+   "covered": 8,
+   "cov": 0.889
+  },
+  "2026-11-23": {
+   "sessions": 5,
+   "covered": 5,
+   "cov": 1.0
+  },
+  "2026-11-24": {
+   "sessions": 7,
+   "covered": 7,
+   "cov": 1.0
+  },
+  "2026-11-25": {
+   "sessions": 2,
+   "covered": 2,
+   "cov": 1.0
+  },
+  "2026-11-26": {
+   "sessions": 3,
+   "covered": 2,
+   "cov": 0.667
+  },
+  "2026-11-28": {
+   "sessions": 2,
+   "covered": 1,
+   "cov": 0.5
+  },
+  "2026-11-29": {
+   "sessions": 3,
+   "covered": 3,
+   "cov": 1.0
+  }
+ },
+ "decision_sessions_without_edit_call": 1
+}
