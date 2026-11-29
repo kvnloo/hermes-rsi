@@ -44,11 +44,11 @@ def _python() -> Path:
 # ---- per-session observation -------------------------------------------------
 
 class _Session:
-    __slots__ = ("ask", "history", "tools", "nudge_at", "nudge_kind")
+    __slots__ = ("ask", "history", "tools", "nudge_at", "nudge_kind", "nudge_ts")
 
     def __init__(self):
         self.ask, self.history, self.tools = "", [], []
-        self.nudge_at, self.nudge_kind = None, ""  # len(tools) when the nudge fired; evidence kind it asked for
+        self.nudge_at, self.nudge_kind, self.nudge_ts = None, "", None  # len(tools) when the nudge fired; evidence kind it asked for
 
 
 _sessions: dict[str, _Session] = {}
@@ -168,16 +168,16 @@ def _db():
     # Outcome events (P1): re-fires after a nudge, the nudge text shown. Separate table so `decisions` is unchanged.
     conn.execute("""CREATE TABLE IF NOT EXISTS decision_events (
         session_id TEXT, ts REAL, attempt INTEGER, kind TEXT, nudge_text TEXT, tools_after TEXT,
-        evidence_present_after INTEGER, reply_tail TEXT)""")
+        evidence_present_after INTEGER, reply_tail TEXT, decision_ts REAL)""")
     return conn
 
 
-def _log_event(session_id, attempt, kind, nudge="", tools_after=(), have_after=None, reply=""):
+def _log_event(session_id, attempt, kind, nudge="", tools_after=(), have_after=None, reply="", decision_ts=None):
     try:
         with _db() as conn:
-            conn.execute("INSERT INTO decision_events VALUES (?,?,?,?,?,?,?,?)",
+            conn.execute("INSERT INTO decision_events VALUES (?,?,?,?,?,?,?,?,?)",
                          (session_id, time.time(), attempt, kind, nudge, json.dumps(list(tools_after)),
-                          None if have_after is None else int(have_after), reply[-300:]))
+                          None if have_after is None else int(have_after), reply[-300:], decision_ts))
     except Exception:
         logger.debug("rsi: event log failed", exc_info=True)
 
@@ -188,11 +188,11 @@ def make_pre_verify(ctx):
         if attempt and session_id:
             s = _session(session_id)
             with _lock:
-                at, kind = s.nudge_at, s.nudge_kind
+                at, kind, dts = s.nudge_at, s.nudge_kind, s.nudge_ts
                 after = list(s.tools[at:]) if at is not None else None
             if after is not None:  # a re-fire of a turn we nudged: record what the nudge led to
                 _log_event(session_id, attempt, "refire", tools_after=after,
-                           have_after=evidence_present(after, kind), reply=final_response)
+                           have_after=evidence_present(after, kind), reply=final_response, decision_ts=dts)
             return None
         if not session_id:
             return None  # one nudge per turn; Hermes re-fires the hook after each continue
@@ -209,10 +209,11 @@ def make_pre_verify(ctx):
         # A nudge when the evidence already exists only makes the reply longer (measured: ~5x chars, no new checks).
         fire = arm == "treat" and not have and bool(ctx.get_config("enabled", default=True))
         pred["quotes"] = pred["quotes"][: int(ctx.get_config("quotes", default=2))]
+        dts = time.time()
         try:
             with _db() as conn:
                 conn.execute("INSERT INTO decisions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                             (session_id, time.time(), arm, int(fire), pred["version"], pred["p"], pred["mode"],
+                             (session_id, dts, arm, int(fire), pred["version"], pred["p"], pred["mode"],
                               json.dumps(pred["quotes"]), pred["guidance"], len(changed_paths or []), platform, model,
                               final_response[-300:], kind, int(have)))
         except Exception:
@@ -221,8 +222,8 @@ def make_pre_verify(ctx):
             return None
         text = nudge_text(pred)
         with _lock:
-            s.nudge_at, s.nudge_kind = len(s.tools), kind
-        _log_event(session_id, 0, "nudge", nudge=text, reply=final_response)
+            s.nudge_at, s.nudge_kind, s.nudge_ts = len(s.tools), kind, dts
+        _log_event(session_id, 0, "nudge", nudge=text, reply=final_response, decision_ts=dts)
         return {"action": "continue", "message": text}
 
     return on_pre_verify
