@@ -1,0 +1,101 @@
+[
+ {
+  "sid": "tek:20261122_081142_30ae77",
+  "ts": 1795357529.5286882,
+  "rts": 1795357619.85841,
+  "limit": 90.0,
+  "elapsed": 90.32972168922424,
+  "command": "timeout 90 ssh groot 'D=$(find /mnt/zer0models -maxdepth 7 -type d -path \"*hyperframes/skills/reverse-any-video\" 2>/dev/null | head -1); echo $D; ls $D $D/* | head -30; wc -l $D/SKILL.md; cat $D/SKILL.md | head -c 9000; git -C $D log -1 --format=\"%h %cs\" 2>/dev/null'",
+  "exit_code": 124,
+  "out_tail": "",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:20261126_090735_4edb2f",
+  "ts": 1795707898.195085,
+  "rts": 1795707958.66867,
+  "limit": 60.0,
+  "elapsed": 60.4735848903656,
+  "command": "cd /Users/kvn/workspace/wt/journey-game/.dream-loop && cat r01/walkclose-strip.jpg | timeout 60 ssh groot 'cat > ~/.hermes/profiles/tek/cache/scratch/agy-critic/probe-walk.jpg && ls -la ~/.hermes/profiles/tek/cache/scratch/agy-critic/'",
+  "exit_code": 124,
+  "out_tail": "",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:20261128_101154_165053",
+  "ts": 1795883312.627504,
+  "rts": 1795883613.0255911,
+  "limit": 300.0,
+  "elapsed": 300.3980870246887,
+  "command": "cd /Users/kvn/workspace/sandbox/tek/work/prepost-scan && sed -i '' 's/S = importlib.util.module_from_spec(spec); spec.loader.exec_module(S)/S = importlib.util.module_from_spec(spec); sys.modules[\"sc\"] = S; spec.loader.exec_module(S)/' timing.py && timeout 300 python3 -I timing.py corpus/public_writes.jsonl",
+  "exit_code": 124,
+  "out_tail": "",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:20261129_011118_df0b20",
+  "ts": 1795938246.673803,
+  "rts": 1795938307.4565508,
+  "limit": 60.0,
+  "elapsed": 60.782747745513916,
+  "command": "timeout 60 ssh groot 'bash -c \"ls ~/.local/bin | grep -E \\\"^uv$\\\"; ls /mnt/zer0models | grep -i -E \\\"jepa|venv|torch|z0\\\" ; find /mnt/zer0models -maxdepth 6 -type d -name torch -path \\\"*site-packages/torch\\\" 2>/dev/null | head -5\"'",
+  "exit_code": 124,
+  "out_tail": "uv\njepa\nlawnchair-z0live\nnoop-agent-z0bridge\nvenvs\nz0-farm\nz0-jepa\nz0-wt\nz0evals-noop-hermes-agent\nz0id-backups\nz0id-work",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:local-1ee1e96d2cd3233383183f65b526b2bf702397aef086982a709469af1097b1ee",
+  "ts": 1795378208.033487,
+  "rts": 1795378248.618583,
+  "limit": 40.0,
+  "elapsed": 40.58509588241577,
+  "command": "find ~/.local/share/z0live/voice-traces -type f -mmin -2 | head -3; echo \"recent-traces-above(empty=ok)\"; ls ~/.local/share/z0live/research/*.md | xargs -n1 basename | tr '\\n' ' '; echo; timeout 40 ssh groot 'nvidia-smi --query-gpu=pstate,utilization.gpu,memory.used --format=csv,noheader; nvidia-smi --query-compute-apps=pid,name --format=csv,noheader; adb devices; pgrep -fa \"adb.*install\"; df -h /mnt/zer0models | tail -1; systemctl --user list-units --state=running | grep -i -E \"jepa|gpu\" | head' 2>&1",
+  "exit_code": 124,
+  "out_tail": "md R11-fused-decode-kernels.md R12-s25-runkit.md R13-hole-stall.md R14-inductor-rival.md R15-drain-guard.md R16-native-media-leg.md R17-paced-release.md R18-opus-fec-uplink.md R19-adaptive-playout-prebuffer.md R2-duplex.md R20-hybrid-pacer.md R21-chunk2-lateness.md R22-android-opus-fec.md R23-vad-append-cadence.md R24-fused-sampler-sm86.md R25-slack-calibration.md R26-fused-add-rmsnorm-sm86.md R27-standing-buffer-reorder.md R28-asr-equal-audio-gate.md R29-adaptive-reorder-delay.md R3-local-voice.md R30-android-perf-caps.md R31-far-late-policy.md R32-s25-hexagon-llm.md R4-autokernel.md R5-multiparty.md R6-phone.md R7-ampere-cuda.md R8-apple-metal.md R9-snapdragon-npu.md README.md heartbeat.md",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:local-3ceb4c714e8318cea1efc9d66e0f5dcab02b9a0eeee1b060a7b317eab3f9db02",
+  "ts": 1795429827.127962,
+  "rts": 1795429867.390902,
+  "limit": 40.0,
+  "elapsed": 40.26293992996216,
+  "command": "timeout 40 ssh groot 'id -u; ls -la /run/user/ 2>&1 | head; systemctl is-active user@$(id -u).service; pgrep -u $(id -u) -a systemd | head -3; pgrep -af \"recurring-graph|ghcache|hermes.*gateway\" | cut -c1-120 | head; journalctl --since \"-60min\" -p warning --no-pager 2>/dev/null | tail -8 | cut -c1-200'",
+  "exit_code": 124,
+  "out_tail": "",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:local-4ea4e6deb85e8713b0f2b1d7a19325e1329b8ecc993aae2b0a645e6d4c8851a0",
+  "ts": 1795547324.893259,
+  "rts": 1795547445.362279,
+  "limit": 120.0,
+  "elapsed": 120.46901988983154,
+  "command": "timeout 120 ssh groot 'find /home/kvn /mnt/zer0models /workspace -maxdepth 8 -name probe.mjs -path \"*2867*\" 2>/dev/null | head'",
+  "exit_code": 124,
+  "out_tail": "",
+  "profile": "tek"
+ },
+ {
+  "sid": "tek:local-93a6b08bbac4bc9d7da7f8b480b4ff70b4cabd79de489d908d26a871b2d51463",
+  "ts": 1795739731.478519,
+  "rts": 1795739792.244286,
+  "limit": 60.0,
+  "elapsed": 60.765767097473145,
+  "command": "~/.local/bin/boat ls --json 2>&1 | head -c 800; echo; timeout 60 du -sh ~/.hermes/profiles/tek/cache/scratch ~/workspace/wt/ ~/.local/share/z0live ~/Library/Caches 2>/dev/null",
+  "exit_code": 124,
+  "out_tail": "error: unrecognized subcommand 'ls'\n\n  tip: a similar subcommand exists: 'list'\n\nUsage: boat [OPTIONS] [COMMAND]\n\nFor more information, try '--help'.",
+  "profile": "tek"
+ },
+ {
+  "sid": "poteto:local-b5f04b906d48d083c412df4564dfab8ab00ceab1830aee0c2c41d96995a4b307",
+  "ts": 1795233942.973472,
+  "rts": 1795234093.377045,
+  "limit": 150.0,
+  "elapsed": 150.40357279777527,
+  "command": "df -k /System/Volumes/Data|tail -1 | awk '{print $4/1048576}'; cd /private/var/folders/fx/7mdrjt996hvf8t1m3nd0vkpr0000gn && timeout 150 du -xsk T C 2>/dev/null",
+  "exit_code": 124,
+  "out_tail": "11.8079",
+  "profile": "poteto"
+ }
+]
