@@ -1,0 +1,44 @@
+{
+ "n_runs": 1587,
+ "total_cache_write": 126439304,
+ "tek_prompt_tokens": 24821371539,
+ "pairs_skipped_model_or_gap": 4,
+ "B_hash_differs_le3600": {
+  "pairs": 130,
+  "tokens": 2899275.5,
+  "share_cw": 0.022930176047156983,
+  "share_prompt": 0.00011680561227023983
+ },
+ "A_same_hash_le3600": {
+  "pairs": 690,
+  "tokens_cap": 14605872.0,
+  "share_cw": 0.11551686491409348
+ },
+ "C_same_hash_gt3600": {
+  "pairs": 536,
+  "tokens_cap": 8613429.0,
+  "share_cw": 0.06812303395785854
+ },
+ "onecall_hit_by_gap_300s_bucket": {
+  "6": [
+   1,
+   2
+  ],
+  "7": [
+   1,
+   1
+  ],
+  "11": [
+   5,
+   5
+  ],
+  "12": [
+   4,
+   7
+  ],
+  "14": [
+   1,
+   2
+  ]
+ }
+}
