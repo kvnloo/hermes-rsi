@@ -13,7 +13,8 @@ cells = [
     "100",
     time.strftime("%FT%TZ", time.gmtime()) + " (clock read at row write; checks about 09:41-09:44Z)",
     "none run (null round): is any P9 wake condition met",
-    sha + " (notes/r100.md, scripts/r100_append.py; r92_wake.py and r90_count.py rerun unchanged); no model change",
+    sha + " (notes/r100.md, scripts/r100_append.py; r92_wake.py and r90_count.py rerun unchanged; "
+    "this script also appends a P9 note to PROPOSALS.md); no model change",
     "no model metric, no scoring: (a) tek primary 258 asks / 16 sessions at 13.04 h after SNAP (gate 490/55; 222/13 in r99); "
     "(b) 4 new fired since r57 over 4 sessions, 0 non-kanban (bar 10 over 5 sessions, 3 non-kanban); "
     "(c) 0 of 4 non-kanban fires have a later user-role message in the same session (unfiltered upper bound); "
