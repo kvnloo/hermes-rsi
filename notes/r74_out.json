@@ -1,0 +1,419 @@
+{
+ "suppress_tools": [
+  "patch",
+  "write_file"
+ ],
+ "r60_table": {
+  "terminal": {
+   "calls": 4280,
+   "fires": 750,
+   "pos_fires": 200,
+   "firstpos": 213,
+   "hits": 143
+  },
+  "tool_call": {
+   "calls": 330,
+   "fires": 1,
+   "pos_fires": 0,
+   "firstpos": 1,
+   "hits": 0
+  },
+  "read_file": {
+   "calls": 4076,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "search_files": {
+   "calls": 617,
+   "fires": 2,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "tool_describe": {
+   "calls": 89,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_show": {
+   "calls": 484,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "execute_code": {
+   "calls": 236,
+   "fires": 190,
+   "pos_fires": 72,
+   "firstpos": 73,
+   "hits": 64
+  },
+  "patch": {
+   "calls": 461,
+   "fires": 36,
+   "pos_fires": 5,
+   "firstpos": 11,
+   "hits": 5
+  },
+  "write_file": {
+   "calls": 1992,
+   "fires": 88,
+   "pos_fires": 1,
+   "firstpos": 13,
+   "hits": 1
+  },
+  "vision_analyze": {
+   "calls": 71,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "skill_view": {
+   "calls": 1268,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "delegate_task": {
+   "calls": 7,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_comment": {
+   "calls": 221,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_heartbeat": {
+   "calls": 31,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_create": {
+   "calls": 114,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "skill_manage": {
+   "calls": 27,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_link": {
+   "calls": 34,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_block": {
+   "calls": 130,
+   "fires": 1,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_request_changes": {
+   "calls": 1,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_complete": {
+   "calls": 323,
+   "fires": 1,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "tool_search": {
+   "calls": 15,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_list": {
+   "calls": 26,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_request_review": {
+   "calls": 4,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "web_extract": {
+   "calls": 3,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "web_search": {
+   "calls": 9,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "clarify": {
+   "calls": 6,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_unblock": {
+   "calls": 20,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_attach": {
+   "calls": 10,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_attachments": {
+   "calls": 9,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "memory": {
+   "calls": 4,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  }
+ },
+ "fresh_table": {
+  "kanban_show": {
+   "calls": 205,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "terminal": {
+   "calls": 2314,
+   "fires": 384,
+   "pos_fires": 144,
+   "firstpos": 147,
+   "hits": 98
+  },
+  "skill_view": {
+   "calls": 742,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "search_files": {
+   "calls": 423,
+   "fires": 1,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "read_file": {
+   "calls": 515,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 1,
+   "hits": 0
+  },
+  "tool_describe": {
+   "calls": 54,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "tool_call": {
+   "calls": 221,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_comment": {
+   "calls": 141,
+   "fires": 1,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "execute_code": {
+   "calls": 56,
+   "fires": 29,
+   "pos_fires": 17,
+   "firstpos": 16,
+   "hits": 10
+  },
+  "tool_search": {
+   "calls": 6,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "write_file": {
+   "calls": 232,
+   "fires": 30,
+   "pos_fires": 0,
+   "firstpos": 2,
+   "hits": 0
+  },
+  "kanban_heartbeat": {
+   "calls": 27,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "patch": {
+   "calls": 263,
+   "fires": 4,
+   "pos_fires": 0,
+   "firstpos": 2,
+   "hits": 0
+  },
+  "web_search": {
+   "calls": 16,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_create": {
+   "calls": 47,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 2,
+   "hits": 0
+  },
+  "kanban_link": {
+   "calls": 18,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_block": {
+   "calls": 40,
+   "fires": 2,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_complete": {
+   "calls": 32,
+   "fires": 1,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "delegate_task": {
+   "calls": 2,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "skill_manage": {
+   "calls": 19,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_attachments": {
+   "calls": 12,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_attach": {
+   "calls": 1,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_request_review": {
+   "calls": 3,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_request_changes": {
+   "calls": 1,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "vision_analyze": {
+   "calls": 20,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "skills_list": {
+   "calls": 1,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  },
+  "kanban_list": {
+   "calls": 1,
+   "fires": 0,
+   "pos_fires": 0,
+   "firstpos": 0,
+   "hits": 0
+  }
+ },
+ "fires_before": 452,
+ "fires_after": 418,
+ "reduction": 0.0752212389380531,
+ "recall_before": 0.6352941176470588,
+ "recall_after": 0.6352941176470588,
+ "precision_before": 0.3561946902654867,
+ "precision_after": 0.38516746411483255,
+ "first_pos": 170,
+ "recall_loss": 0.0,
+ "verdict_by_prereg": "DROP"
+}
