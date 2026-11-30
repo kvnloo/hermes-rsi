@@ -1,0 +1,61 @@
+{
+ "anchored_calls": 834,
+ "sessions": 329,
+ "by_family": {
+  "opus": {
+   "sessions": 247,
+   "calls_FAIL": 160,
+   "calls_PASS": 222,
+   "determinate": 124,
+   "msgs_to_green": 10429,
+   "msgs_tok_pos": 0,
+   "calls_UNPARSED": 231,
+   "pass_after_unparsed": 22,
+   "unparsed_rate": 0.377,
+   "tok_pos_share": 0.0
+  },
+  "sonnet": {
+   "sessions": 23,
+   "calls_UNPARSED": 21,
+   "calls_FAIL": 21,
+   "calls_PASS": 15,
+   "pass_after_unparsed": 1,
+   "determinate": 10,
+   "msgs_to_green": 329,
+   "msgs_tok_pos": 0,
+   "unparsed_rate": 0.368,
+   "tok_pos_share": 0.0
+  },
+  "gpt": {
+   "sessions": 51,
+   "calls_UNPARSED": 57,
+   "calls_FAIL": 43,
+   "calls_PASS": 42,
+   "pass_after_unparsed": 5,
+   "determinate": 18,
+   "msgs_to_green": 1343,
+   "msgs_tok_pos": 0,
+   "unparsed_rate": 0.401,
+   "tok_pos_share": 0.0
+  },
+  "fable": {
+   "sessions": 8,
+   "calls_UNPARSED": 9,
+   "calls_PASS": 6,
+   "pass_after_unparsed": 2,
+   "calls_FAIL": 7,
+   "determinate": 1,
+   "msgs_to_green": 265,
+   "msgs_tok_pos": 0,
+   "unparsed_rate": 0.409,
+   "tok_pos_share": 0.0
+  }
+ },
+ "bar": {
+  "determinate": {
+   "opus": 124,
+   "sonnet": 10
+  },
+  "pass": false
+ }
+}
