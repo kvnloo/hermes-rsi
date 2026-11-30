@@ -1,0 +1,40 @@
+{
+ "test_calls": 4089,
+ "sessions_with_exit": 907,
+ "per_family": {
+  "opus": {
+   "sessions": 689,
+   "tok_gt0": 689,
+   "cost_nonnull": 689,
+   "verified_sessions": 682,
+   "tok_sum_verified": 8942528327
+  },
+  "sonnet": {
+   "sessions": 56,
+   "tok_gt0": 56,
+   "cost_nonnull": 56,
+   "verified_sessions": 56,
+   "tok_sum_verified": 296590551
+  },
+  "other:gpt-6.2-sol": {
+   "sessions": 150,
+   "tok_gt0": 150,
+   "cost_nonnull": 150,
+   "verified_sessions": 145,
+   "tok_sum_verified": 889533119
+  },
+  "fable": {
+   "sessions": 12,
+   "tok_gt0": 12,
+   "cost_nonnull": 12,
+   "verified_sessions": 11,
+   "tok_sum_verified": 69129545
+  }
+ },
+ "families_meeting_30": [
+  "opus",
+  "sonnet",
+  "other:gpt-6.2-sol"
+ ],
+ "bar_pass": true
+}
