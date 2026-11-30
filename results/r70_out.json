@@ -1,0 +1,16 @@
+{
+ "waits": 132,
+ "by_source": {
+  "gui": 22,
+  "subagent": 88,
+  "kanban": 21,
+  "local": 1
+ },
+ "ub_tokens": 19463946,
+ "ub_cw_variant": 434323,
+ "total_cache_write": 485141727,
+ "total_prompt": 21666655445,
+ "share_cw_ub": 0.0401,
+ "share_cw_variant": 0.0009,
+ "share_prompt_ub": 0.0009
+}
