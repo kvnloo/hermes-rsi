@@ -1,0 +1,21 @@
+{
+ "masked_n": 2489,
+ "masked_bad": 723,
+ "masked_bad_share": 0.2904781036560868,
+ "unmasked_n": 383,
+ "unmasked_bad": 7,
+ "unmasked_bad_share": 0.018276762402088774,
+ "all_runner_bad": 730,
+ "masked_windows": [
+  "u | tr '\\n' ' '); echo $F; env -u PYTHONPATH -u HERMES_HOME .venv/bin/python -m pytest -q -p no:xdist -p no:cacheprovider $F tests/persistence_sqlite/conversation_store/test_message_search.py tests/persiste",
+  "cd /Users/kvn/workspace/wt/intel-c56/voice-adapter; .venv/bin/python -m unittest discover -s . -p 'test_*.py' > $TMPDIR/ut.txt 2>&1; grep -E \"^(FAIL|ERROR):|^Ran|^FAILED|^OK\" $TMPDIR/ut.txt",
+  "cd /Users/kvn/workspace/wt/openpaw; $TMPDIR/openpaw-venv/bin/python -m pytest -q 2>&1 | tail -2; ls /Users/kvn/workspace/sandbox/tek/work/openpaw/tools/ | tr '\\n' ' '; grep -n \"card-shot\" /Users/kv",
+  "de-sessions.txt; head -2 ~/.local/state/recall/exclude-sessions.txt; python3 -m unittest tests.test_recall 2>&1 | tail -3; cp tools/avlocal/recall.py tools/avlocal/recall_emb.py ~/.local/state/recall/lib/; sh",
+  "hermes/profiles/tek/cache/scratch/limitless/r48; HOME=$R/fakehome python3 -I -m unittest tests/test_00_hermetic.py 2>&1 | tail -8",
+  "cd /Users/kvn/workspace/repos/hermes-limitless/tests && /usr/bin/python3 -I -m unittest test_window_provider test_sender_probe 2>&1 | grep -E \"^(FAIL|ERROR):|^Ran|^OK|^FAILED\" | head -20",
+  "cd /Users/kvn/workspace/repos/hermes-limitless && python3 -I -m unittest tests.test_jobs_card_window_words tests.test_cron_spec 2>&1 | tail -3",
+  "PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m unittest test_ask_readings test_finding test_needs; git diff --check",
+  "kvn/workspace/repos/hermes-limitless && python3 -I -W error::ResourceWarning -m unittest discover -s tests > /Users/kvn/.hermes/profiles/tek/cache/scratch/limitless/suite46.txt 2>&1; echo rc=$?; tail -3 /User",
+  "cd ~/workspace/wt/home-avq-speed && /opt/homebrew/bin/python3 -m unittest tests.test_avq tests.test_avcache 2>&1 | grep -E \"^(FAIL|ERROR|OK|Ran)|Error\"; /usr/bin/python3 -m unittest tests.test_"
+ ]
+}
