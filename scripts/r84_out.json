@@ -1,0 +1,185 @@
+{
+ "cut": 1796017143,
+ "scanned": 264540,
+ "base_rows": 714,
+ "new_rows": 13,
+ "row_ratio": 0.018207282913165267,
+ "base_sessions": 541,
+ "new_only_sessions": 8,
+ "R": 0.014787430683918669,
+ "ci": [
+  0.005494505494505495,
+  0.026168224299065422
+ ],
+ "excluded_args_quote": {},
+ "new_by_rule": {
+  "E": 13
+ },
+ "new_by_tool": {
+  "execute_code": 13
+ },
+ "new_by_profile": {
+  "tek": 10,
+  "pc": 3
+ },
+ "new_by_msg": {
+  "Cell timed out after #s; the session ker": 13
+ },
+ "hours_base": 46.776448125375644,
+ "hours_union": 47.86202614923318,
+ "masked_rows": 719,
+ "masked_sessions": 358,
+ "masked_hours": 31.594717902210025,
+ "posthoc_unk_top": [
+  [
+   "read_file",
+   "File not found: #",
+   648
+  ],
+  [
+   "execute_code",
+   "Traceback (most recent call last):\n  File \"# line #, in run_cell\n    e",
+   451
+  ],
+  [
+   "write_file",
+   "[write_file] wrote to # (# lines)",
+   157
+  ],
+  [
+   "read_file",
+   "[read_file] read # from line # (#,# chars)",
+   156
+  ],
+  [
+   "kanban_comment",
+   "task_id is required: comments are per-task and this session has no dis",
+   126
+  ],
+  [
+   "terminal",
+   "[terminal output demoted at compaction \u2014 #,# chars preserved in sessio",
+   114
+  ],
+  [
+   "search_files",
+   "Path not found: #",
+   98
+  ],
+  [
+   "patch",
+   "[patch] replace in # (#,# chars result)",
+   84
+  ],
+  [
+   "patch",
+   "Patch validation failed (no files were modified):\n  \u2022 # hunk # (no hin",
+   74
+  ],
+  [
+   "terminal",
+   "[terminal] ran `cd # -> exit #, # lines output",
+   66
+  ],
+  [
+   "vision_analyze",
+   "media file not found: '#",
+   38
+  ],
+  [
+   "patch",
+   "[patch output demoted at compaction \u2014 #,# chars preserved in session h",
+   36
+  ],
+  [
+   "skill_view",
+   "Skill 'hermes-context' not found.",
+   32
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'R-don-b#-sheet.jpg'",
+   30
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'R-don-a#-sheet.jpg'",
+   30
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'R-leelin-sheet.jpg'",
+   30
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'R-flxrnc-done-sheet.jpg'",
+   30
+  ],
+  [
+   "memory",
+   "Applying all # operations would put memory at #,## chars: free at leas",
+   29
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'A-full.jpg'",
+   29
+  ],
+  [
+   "read_file",
+   "[read_file output demoted at compaction \u2014 #,# chars preserved in sessi",
+   28
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'B-full.jpg'",
+   28
+  ],
+  [
+   "tool_call",
+   "[tool_call] calls=[{'name': 'process_manage', 'arguments': (# chars re",
+   27
+  ],
+  [
+   "patch",
+   "Could not find a match for old_string in the file\n\nDid you mean one of",
+   27
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'A-p#-strip.jpg'",
+   24
+  ],
+  [
+   "vision_analyze",
+   "vision_analyze refused: this image has already been loaded into contex",
+   23
+  ],
+  [
+   "vision_analyze",
+   "media file not found: 'review#",
+   23
+  ],
+  [
+   "tool_call",
+   "tool_call to 'process_manage' is missing required argument(s): action.",
+   22
+  ],
+  [
+   "terminal",
+   "[test-runner] Ad hoc Hermes test execution is blocked. Next: From an a",
+   22
+  ],
+  [
+   "patch",
+   "Found # matches for old_string. Provide more context to make it unique",
+   22
+  ],
+  [
+   "delegate_task",
+   "[delegate_task] '' (#,# chars result)",
+   20
+  ]
+ ]
+}

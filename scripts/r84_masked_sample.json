@@ -1,0 +1,102 @@
+[
+ {
+  "sid": "tek:20261122_024052_67c935",
+  "ts": 1795337100.651859,
+  "rts": 1795337251.0291488,
+  "tool": "terminal",
+  "args": "{\"command\":\"sleep 150; timeout 20 ssh groot 'cd /mnt/zer0models/models/zlv-tts/g0; grep -c ROW g1a2.log; grep -E \\\"^(SUMMARY|MULTI|IDENT|CONC|DONE|EXIT|Trace)\\\" g1a2.log | cut -c1-400 | tail -30'\",\"timeout\":200}",
+  "limit": 20.0,
+  "command": "sleep 150; timeout 20 ssh groot 'cd /mnt/zer0models/models/zlv-tts/g0; grep -c ROW g1a2.log; grep -E \"^(SUMMARY|MULTI|IDENT|CONC|DONE|EXIT|Trace)\" g1a2.log | cut -c1-400 | tail -30'",
+  "out_tail": "ms\": 0.0, \"audio_s\": 2.48}, \"s1\": {\"ttfa_ms\": 782.3764760105405, \"first_pcm_ms\": 782.3764760105405, \"rtf\": 0.5802185127289372, \"underruns\": 2, \"max_late_ms\": 280.5703719786834, \"underruns_pb0\": 2, \"ma"
+ },
+ {
+  "sid": "tek:20261128_234015_ccd6db",
+  "ts": 1795931424.666121,
+  "rts": 1795931508.348145,
+  "tool": "terminal",
+  "args": "{\"command\":\"W=/Users/kvn/.hermes/kanban/workspaces/t_845c02c3/guest-preview; sed -i '' 's|m5-guest-peer-runner-5sh19ngi1-kvnloos-projects|m5-guest-peer-runner-bg0fuxd2h-kvnloos-projects|' $W/harness/run-test.py && timeout 30 scp -o BatchMode=yes -o ConnectTimeout=8 $W/harness/run-test.py groot:tmp/t_845c02c3/harness/ && timeout 280 ssh -o BatchMode=yes -o ConnectTimeout=8 groot 'cd ~/tmp/t_845c02c3/harness && npm install --no-audit --no-fund 2>&1 | tail -1; cd .. && npx --yes vercel remove m5-guest-peer-runner-5sh19ngi1-kvnloos-projects.vercel.app --yes 2>&1 | tail -1; python3 harness/run-test",
+  "limit": 30.0,
+  "command": "W=/Users/kvn/.hermes/kanban/workspaces/t_845c02c3/guest-preview; sed -i '' 's|m5-guest-peer-runner-5sh19ngi1-kvnloos-projects|m5-guest-peer-runner-bg0fuxd2h-kvnloos-projects|' $W/harness/run-test.py && timeout 30 scp -o BatchMode=yes -o ConnectTimeout=8 $W/harness/run-test.py groot:tmp/t_845c02c3/ha",
+  "out_tail": " \"networkType\": \"ethernet\"}, \"remote\": {\"candidateType\": \"host\", \"protocol\": \"udp\", \"address\": \"161.115.182.28\", \"port\": 50000}, \"state\": \"succeeded\"}], \"policy\": [\"all\", \"all\"], \"ownerRoutes\": [404]}"
+ },
+ {
+  "sid": "tek:20261129_203127_1377e1",
+  "ts": 1796006401.079304,
+  "rts": 1796006682.803414,
+  "tool": "terminal",
+  "args": "{\"command\":\"# KEVIN: Runs my script that reads thread participants from GitHub (read-only) into scratch.\\n# WHY: Needed to score collaborators.\\n# RISK: Uses some GitHub API quota (~100 queries).\\n# UNDO: Delete scratch files.\\ncd /Users/kvn/.hermes/profiles/tek/cache/scratch/pr160280; timeout 280 python3 -I fetch.py 2>&1 | tail -8\",\"timeout\":290}",
+  "limit": 280.0,
+  "command": "# KEVIN: Runs my script that reads thread participants from GitHub (read-only) into scratch.\n# WHY: Needed to score collaborators.\n# RISK: Uses some GitHub API quota (~100 queries).\n# UNDO: Delete scratch files.\ncd /Users/kvn/.hermes/profiles/tek/cache/scratch/pr160280; timeout 280 python3 -I fetch.",
+  "out_tail": "1845 1860\n1860 1875\n1875 1890\n1890 1905\n1905 1920\n1920 1935\n1935 1950\n1950 1965"
+ },
+ {
+  "sid": "poteto:20261119_090345_cba554",
+  "ts": 1795164064.539634,
+  "rts": 1795164264.8978791,
+  "tool": "terminal",
+  "args": "{\"command\":\"timeout 200 find ~ /private/var/folders -xdev -type f -size +300M -mmin -40 2>/dev/null | head -15 | while read f; do ls -la \\\"$f\\\" | awk '{printf \\\"%6.1f GB \\\", $5/2^30}'; echo \\\"$f\\\"; done; sysctl vm.swapusage\",\"timeout\":240}",
+  "limit": 200.0,
+  "command": "timeout 200 find ~ /private/var/folders -xdev -type f -size +300M -mmin -40 2>/dev/null | head -15 | while read f; do ls -la \"$f\" | awk '{printf \"%6.1f GB \", $5/2^30}'; echo \"$f\"; done; sysctl vm.swapusage",
+  "out_tail": "vm.swapusage: total = 1024.00M  used = 16.62M  free = 1007.38M  (encrypted)"
+ },
+ {
+  "sid": "tek:20261118_231432_b32f5e",
+  "ts": 1795092026.690125,
+  "rts": 1795092067.3376708,
+  "tool": "terminal",
+  "args": "{\"command\":\"rsync -a ~/.hermes/profiles/tek/cache/scratch/zeron/sol-scene0-pass3.md mbp:glide-studio/sol-scene0-pass3.md && timeout 40 ssh -o BatchMode=yes mbp \\\"bash -c 'cd ~/glide-studio/lv && git log --oneline -1 && git status --short | head -3; free -g | sed -n 2p; uptime; pgrep -f gpt-6.2-sol | wc -l; cd ~/glide-studio/lv/films/glide-meta/src && setsid nohup nice -n 5 fx ask --auto --model gpt-6.2-sol --effort high --json \\\\\\\"Follow the brief at ~/glide-studio/sol-scene0-pass3.md exactly. Work autonomously until done.\\\\\\\" > ~/glide-studio/sol-s0p3.jsonl 2> ~/glide-studio/sol-s0p3.err < /d",
+  "limit": 40.0,
+  "command": "rsync -a ~/.hermes/profiles/tek/cache/scratch/zeron/sol-scene0-pass3.md mbp:glide-studio/sol-scene0-pass3.md && timeout 40 ssh -o BatchMode=yes mbp \"bash -c 'cd ~/glide-studio/lv && git log --oneline -1 && git status --short | head -3; free -g | sed -n 2p; uptime; pgrep -f gpt-6.2-sol | wc -l; cd ~/",
+  "out_tail": " ~/glide-studio/sol-scene0-pass3.md exactly. Work autonomously until done.\" > ~/glide-studio/sol-s0p3.jsonl 2> ~/glide-studio/sol-s0p3.err < /dev/null & sleep 8; pgrep -fa \"sol-scene0-pass3\" | head -3"
+ },
+ {
+  "sid": "pc:local-b88ead3c5164d0d225f765ba938e0fe681142ab9ace45a23b4a32460e5b77e5d",
+  "ts": 1795886050.311551,
+  "rts": 1795886231.524857,
+  "tool": "terminal",
+  "args": "{\"command\":\"cd /Users/kvn/workspace/repos/home && timeout 180 /Users/kvn/.local/share/home-tools/venv/bin/python -I tools/census.py status 2>&1 | tail -10; echo rc=$?; git status -s | wc -l; git ls-remote origin wip/repos-home-predeploy-1128; git stash list | head -2; tools/hermes-dev --help 2>&1 | head -3\",\"timeout\":240}",
+  "limit": 180.0,
+  "command": "cd /Users/kvn/workspace/repos/home && timeout 180 /Users/kvn/.local/share/home-tools/venv/bin/python -I tools/census.py status 2>&1 | tail -10; echo rc=$?; git status -s | wc -l; git ls-remote origin wip/repos-home-predeploy-1128; git stash list | head -2; tools/hermes-dev --help 2>&1 | head -3",
+  "out_tail": "On skills-home: pre-deploy 11-28 (now on main via #69)\nhermes-dev: one entry point for Hermes checkout, venv, test and push setup on the Studio.\n\n  hermes-dev wt <task> [--base REF | --pr N] [--fresh]"
+ },
+ {
+  "sid": "tek:local-0a071d0fb1dd2e24aae9d5d8c8595d78be83f96baf5df598ad5ae8ca25b9c6e9",
+  "ts": 1796013277.880089,
+  "rts": 1796013282.102529,
+  "tool": "terminal",
+  "args": "{\"command\": \"printf '%s\\\\n' '--- repository document names ---'; for r in /workspace/repos/*; do if test -d \\\"$r/.git\\\" -o -f \\\"$r/.git\\\"; then timeout 3 git -C \\\"$r\\\" ls-files 'AGENTS.md' 'CLAUDE.md' 'prompt.md' 'specs.md' '.claude/ANCHOR.md' 'docs/adr/*' 'docs/AUTONOMOUS-WORKFLOW.md' 'docs/CONTROL-PLANE.md' | /usr/bin/grep -v '^$' | /usr/bin/sed \\\"s|^|$r/|\\\"; fi; done\", \"timeout\": 60}",
+  "limit": 3.0,
+  "command": "printf '%s\\n' '--- repository document names ---'; for r in /workspace/repos/*; do if test -d \"$r/.git\" -o -f \"$r/.git\"; then timeout 3 git -C \"$r\" ls-files 'AGENTS.md' 'CLAUDE.md' 'prompt.md' 'specs.md' '.claude/ANCHOR.md' 'docs/adr/*' 'docs/AUTONOMOUS-WORKFLOW.md' 'docs/CONTROL-PLANE.md' | /usr/bi",
+  "out_tail": "kspace/repos/home/docs/adr/0002-decisions-from-comments.md\n/workspace/repos/localSBOs/AGENTS.md\n/workspace/repos/localSBOs/CLAUDE.md\n/workspace/repos/sft-svlm/prompt.md\n/workspace/repos/z0id/prompt.md"
+ },
+ {
+  "sid": "tek:20261125_082804_7e53ad",
+  "ts": 1795617164.125835,
+  "rts": 1795617257.437435,
+  "tool": "terminal",
+  "args": "{\"command\":\"cd /Users/kvn; for d in .local/state/observability .t3 workspace/sandbox/wt workspace/wt workspace/repos .cache Library/Caches .local/share/asks .agentsview .lmstudio .ollama; do [ -e \\\"$d\\\" ] && echo \\\"$(timeout 90 du -sk \\\"$d\\\" 2>/dev/null | cut -f1) $d\\\"; done | sort -nr | awk '{printf \\\"%.1fG %s\\\\n\\\",$1/1048576,$2}'\",\"timeout\":500}",
+  "limit": 90.0,
+  "command": "cd /Users/kvn; for d in .local/state/observability .t3 workspace/sandbox/wt workspace/wt workspace/repos .cache Library/Caches .local/share/asks .agentsview .lmstudio .ollama; do [ -e \"$d\" ] && echo \"$(timeout 90 du -sk \"$d\" 2>/dev/null | cut -f1) $d\"; done | sort -nr | awk '{printf \"%.1fG %s\\n\",$1/",
+  "out_tail": "103.2G workspace/sandbox/wt\n8.5G Library/Caches\n5.1G .cache\n3.7G .local/share/asks\n0.6G .t3\n0.5G .local/state/observability\n0.0G .agentsview\n0.0G workspace/wt\n0.0G workspace/repos"
+ },
+ {
+  "sid": "tek:20261124_191611_02d847",
+  "ts": 1795572798.712621,
+  "rts": 1795573039.4084191,
+  "tool": "terminal",
+  "args": "{\"command\":\"sleep 240; timeout 30 ssh groot 'cat ~/.cache/k1c/g18fh3/runner.log | tail -6'\",\"timeout\":300}",
+  "limit": 30.0,
+  "command": "sleep 240; timeout 30 ssh groot 'cat ~/.cache/k1c/g18fh3/runner.log | tail -6'",
+  "out_tail": "_OK load1=1.01 io_full10=0.57 2026-11-24T19:25:45-06:00\nGPU_GATE_OK util=0 P8, 209 MiB, 210 MHz 2026-11-24T19:25:45-06:00\nBENCH_RC=0 gpu_s=2988 2026-11-24T20:15:33-06:00 AFTER apps=[] 0 %, P0, 209 MiB"
+ },
+ {
+  "sid": "tek:local-d3e645aeaa6e3c1360fcac99bd7ce8592785f109df3ba516d1921828b22db738",
+  "ts": 1795563031.648928,
+  "rts": 1795563212.332572,
+  "tool": "terminal",
+  "args": "{\"command\":\"time (timeout 120 ls /Volumes/storage/gevg-open/rounds/r2/H0-V0 | wc -l); timeout 60 ls /Volumes/storage/gevg-open/rounds/r2 | wc -l\",\"timeout\":200}",
+  "limit": 120.0,
+  "command": "time (timeout 120 ls /Volumes/storage/gevg-open/rounds/r2/H0-V0 | wc -l); timeout 60 ls /Volumes/storage/gevg-open/rounds/r2 | wc -l",
+  "out_tail": "0\n\nreal\t2m0.110s\nuser\t0m0.002s\nsys\t0m0.004s\n       0"
+ }
+]
