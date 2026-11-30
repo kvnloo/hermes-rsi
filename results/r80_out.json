@@ -1,0 +1,190 @@
+{
+ "tek": {
+  "earlier": {
+   "terminal": 77691,
+   "gate": 4601,
+   "timeout": 466,
+   "rate": 0.05922178888159504
+  },
+  "recent": {
+   "terminal": 18799,
+   "gate": 370,
+   "timeout": 67,
+   "rate": 0.01968189797329645
+  },
+  "ratio": 0.3323421724502009,
+  "ratio_ci": [
+   0.23604868104311877,
+   0.44817719517372484
+  ],
+  "timeout_share_earlier": 0.10128232992827646,
+  "timeout_share_recent": 0.1810810810810811,
+  "last_ts": "2026-11-30T04:39:59.108338+00:00",
+  "by_day": {
+   "11-23": {
+    "terminal": 8830,
+    "gate": 652,
+    "timeout": 86
+   },
+   "11-24": {
+    "terminal": 17071,
+    "gate": 644,
+    "timeout": 116
+   },
+   "11-25": {
+    "terminal": 11303,
+    "gate": 421,
+    "timeout": 54
+   },
+   "11-26": {
+    "terminal": 12450,
+    "gate": 1079,
+    "timeout": 67
+   },
+   "11-27": {
+    "terminal": 9815,
+    "gate": 893,
+    "timeout": 72
+   },
+   "11-28": {
+    "terminal": 18222,
+    "gate": 912,
+    "timeout": 71
+   },
+   "11-29": {
+    "terminal": 16369,
+    "gate": 324,
+    "timeout": 55
+   },
+   "11-30": {
+    "terminal": 2430,
+    "gate": 46,
+    "timeout": 12
+   }
+  }
+ },
+ "poteto": {
+  "earlier": {
+   "terminal": 949,
+   "gate": 87,
+   "timeout": 4,
+   "rate": 0.0916754478398314
+  },
+  "recent": {
+   "terminal": 1837,
+   "gate": 4,
+   "timeout": 0,
+   "rate": 0.002177463255307567
+  },
+  "ratio": 0.023751869302148055,
+  "ratio_ci": [
+   0.003666115490496947,
+   0.07552381576503593
+  ],
+  "timeout_share_earlier": 0.04597701149425287,
+  "timeout_share_recent": 0.0,
+  "last_ts": "2026-11-30T04:22:54.355435+00:00",
+  "by_day": {
+   "11-23": {
+    "terminal": 270,
+    "gate": 21,
+    "timeout": 1
+   },
+   "11-24": {
+    "terminal": 348,
+    "gate": 19,
+    "timeout": 2
+   },
+   "11-25": {
+    "terminal": 87,
+    "gate": 26,
+    "timeout": 0
+   },
+   "11-26": {
+    "terminal": 125,
+    "gate": 19,
+    "timeout": 1
+   },
+   "11-28": {
+    "terminal": 119,
+    "gate": 2,
+    "timeout": 0
+   },
+   "11-29": {
+    "terminal": 623,
+    "gate": 1,
+    "timeout": 0
+   },
+   "11-30": {
+    "terminal": 1214,
+    "gate": 3,
+    "timeout": 0
+   }
+  }
+ },
+ "pc": {
+  "earlier": {
+   "terminal": 2611,
+   "gate": 236,
+   "timeout": 44,
+   "rate": 0.09038682497127537
+  },
+  "recent": {
+   "terminal": 6194,
+   "gate": 132,
+   "timeout": 50,
+   "rate": 0.021310946076848563
+  },
+  "ratio": 0.23577491612987966,
+  "ratio_ci": [
+   0.165982978015811,
+   0.32792354084491243
+  ],
+  "timeout_share_earlier": 0.1864406779661017,
+  "timeout_share_recent": 0.3787878787878788,
+  "last_ts": "2026-11-30T04:40:02.917372+00:00",
+  "by_day": {
+   "11-23": {
+    "terminal": 1,
+    "gate": 0,
+    "timeout": 0
+   },
+   "11-24": {
+    "terminal": 56,
+    "gate": 1,
+    "timeout": 1
+   },
+   "11-25": {
+    "terminal": 119,
+    "gate": 9,
+    "timeout": 3
+   },
+   "11-26": {
+    "terminal": 174,
+    "gate": 16,
+    "timeout": 2
+   },
+   "11-27": {
+    "terminal": 9,
+    "gate": 2,
+    "timeout": 1
+   },
+   "11-28": {
+    "terminal": 2252,
+    "gate": 208,
+    "timeout": 37
+   },
+   "11-29": {
+    "terminal": 4178,
+    "gate": 119,
+    "timeout": 43
+   },
+   "11-30": {
+    "terminal": 2016,
+    "gate": 13,
+    "timeout": 7
+   }
+  }
+ },
+ "verdict": "INCONCLUSIVE"
+}

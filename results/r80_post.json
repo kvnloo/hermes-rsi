@@ -1,0 +1,95 @@
+{
+ "tek": {
+  "cols": "terminal,key_marker,substr_marker,raw_timeout,classified_timeout",
+  "earlier": [
+   77691,
+   4115,
+   4139,
+   466,
+   200
+  ],
+  "recent": [
+   18918,
+   302,
+   305,
+   67,
+   50
+  ],
+  "raw_not_classified": {
+   "E": 266,
+   "R": 17
+  },
+  "key_marker_ratio": 0.30139260608905327,
+  "key_ci": [
+   0.2008685181157357,
+   0.4205088713372897
+  ],
+  "classified_timeout_ratio": 1.0266809387884557,
+  "tt_ci": [
+   0.6393188619193761,
+   1.4909130434594107
+  ]
+ },
+ "poteto": {
+  "cols": "terminal,key_marker,substr_marker,raw_timeout,classified_timeout",
+  "earlier": [
+   949,
+   83,
+   83,
+   4,
+   4
+  ],
+  "recent": [
+   1837,
+   4,
+   4,
+   0,
+   0
+  ],
+  "raw_not_classified": {
+   "E": 0,
+   "R": 0
+  },
+  "key_marker_ratio": 0.02489653770225158,
+  "key_ci": [
+   0.004183037347858491,
+   0.08642369899103279
+  ],
+  "classified_timeout_ratio": 0.0,
+  "tt_ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "pc": {
+  "cols": "terminal,key_marker,substr_marker,raw_timeout,classified_timeout",
+  "earlier": [
+   2611,
+   192,
+   192,
+   44,
+   38
+  ],
+  "recent": [
+   6195,
+   81,
+   82,
+   50,
+   47
+  ],
+  "raw_not_classified": {
+   "E": 6,
+   "R": 3
+  },
+  "key_marker_ratio": 0.1778072033898305,
+  "key_ci": [
+   0.1068762241233585,
+   0.2684774656320519
+  ],
+  "classified_timeout_ratio": 0.5212905144216473,
+  "tt_ci": [
+   0.3477531773765549,
+   0.7830067916462016
+  ]
+ }
+}
