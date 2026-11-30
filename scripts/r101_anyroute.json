@@ -1,0 +1,74 @@
+{
+ "PRE tek": {
+  "n": 469,
+  "user_row": 134,
+  "system_prompt": 0,
+  "any": 134
+ },
+ "POST tek": {
+  "n": 558,
+  "user_row": 30,
+  "system_prompt": 0,
+  "any": 30
+ },
+ "LAST6 tek": {
+  "n": 60,
+  "user_row": 7,
+  "system_prompt": 0,
+  "any": 7
+ },
+ "PRE poteto": {
+  "n": 4,
+  "user_row": 1,
+  "system_prompt": 0,
+  "any": 1
+ },
+ "POST poteto": {
+  "n": 86,
+  "user_row": 24,
+  "system_prompt": 0,
+  "any": 24
+ },
+ "LAST6 poteto": {
+  "n": 38,
+  "user_row": 23,
+  "system_prompt": 0,
+  "any": 23
+ },
+ "PRE pc": {
+  "n": 225,
+  "user_row": 0,
+  "system_prompt": 0,
+  "any": 0
+ },
+ "POST pc": {
+  "n": 250,
+  "user_row": 8,
+  "system_prompt": 0,
+  "any": 8
+ },
+ "LAST6 pc": {
+  "n": 75,
+  "user_row": 6,
+  "system_prompt": 0,
+  "any": 6
+ },
+ "PRE pooled": {
+  "n": 698,
+  "user_row": 135,
+  "system_prompt": 0,
+  "any": 135
+ },
+ "POST pooled": {
+  "n": 894,
+  "user_row": 62,
+  "system_prompt": 0,
+  "any": 62
+ },
+ "LAST6 pooled": {
+  "n": 173,
+  "user_row": 36,
+  "system_prompt": 0,
+  "any": 36
+ }
+}
