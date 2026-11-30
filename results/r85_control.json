@@ -1,0 +1,10 @@
+{
+ "train_rows": 10306,
+ "test_rows": 647,
+ "test_eligible_both_ge40": 399,
+ "ask_match_any_len": 43,
+ "ask_match_ge40": 3,
+ "next_match_any_len": 45,
+ "next_match_ge40": 3,
+ "pair_match_any_len": 1
+}

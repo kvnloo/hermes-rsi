@@ -1,0 +1,10 @@
+{
+ "train_rows": 10306,
+ "test_rows": 647,
+ "test_corrections": 219,
+ "a_straddle": 0,
+ "b_pair_copy": 0,
+ "union": 0,
+ "union_corrections": 0,
+ "gate_met": false
+}
