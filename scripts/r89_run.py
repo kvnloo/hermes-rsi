@@ -1,10 +1,15 @@
-"""r89: blind replication of r10 TOP3 (see r89_prereg.md). Usage: python -I -B r89_run.py out.json"""
+"""r89: out-of-time replication of r10 TOP3 (see r89_prereg.md). Usage: python -I -B r89_run.py out.json
+Code check only (amendment while VOID): python -I -B r89_run.py check.json B END  (known window; never r89_out.json)"""
 import sqlite3, json, collections, sys, re, random, time, os
 sys.path.insert(0, "/Volumes/sandbox/tek/rsi-lab/wt/failures/sidecar")
 from rsi_sidecar import toolfail as T
 H = "/Users/kvn/.hermes/profiles/"
 B = 1795944934.0
 END = time.time() - 3600
+if len(sys.argv) == 4:
+    if os.path.basename(sys.argv[1]) == "r89_out.json" or float(sys.argv[3]) > B:
+        sys.exit("override is for earlier known windows and another output file only")
+    B, END = float(sys.argv[2]), float(sys.argv[3])
 if os.path.exists(sys.argv[1]) and json.load(open(sys.argv[1]))["verdict"] != "VOID":
     sys.exit("final result already exists; not rerunning")
 DENY = re.compile(r"cron jobs run without a user|single-query mode|no approval channel|this session runs without|unattended", re.I)

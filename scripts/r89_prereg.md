@@ -1,4 +1,4 @@
-# r89 prereg: blind replication of the r10 TOP3 command-shape rule (queued since r24)
+# r89 prereg: out-of-time replication of the r10 TOP3 command-shape rule (queued since r24)
 
 Hypothesis (r10, unchanged): TOP3 = {cp_mv_rm, heredoc, pycmd} (regexes copied verbatim from shape_r10.py)
 covers held-out kanban+subagent terminal approval_timeouts at >=0.40 with precision >=2x base.
@@ -26,3 +26,7 @@ Population changes inside or just before the window: kevin_header blocks appear 
 kanban calls in r27's new window (possible pre-emption of prompts, unchecked); the auto-approve result marker fell
 to ~0.3x (r75/r76/r80) while classified approval_timeout per terminal result held on tek (r80, ratio 1.03).
 A KEEP changes no live thing; at most it adds a replication line to P6.
+
+Amendment (made while VOID, no r89-window shape or outcome seen): title/docstring wording; a window override (4th
+argument form) that only accepts END <= B and a different output file, used to check the post-gate code on r10's test
+window (11-28 00:00Z .. B). Gates, rule and window of r89 unchanged.

@@ -1,0 +1,89 @@
+{
+ "end": 1795944934.0,
+ "result_rows": 25261,
+ "calls": 25261,
+ "unique_timeouts": 90,
+ "timeout_sessions": 82,
+ "timeouts_outside_pc": 33,
+ "base": 0.003562804322869245,
+ "TOP3": {
+  "cov": 0.7444444444444445,
+  "prec": 0.02228134353175923,
+  "fires": 3007,
+  "hits": 67,
+  "npos": 90,
+  "volshare_nontimeout": 0.11680108060863692,
+  "cov_ci": [
+   0.6455696202531646,
+   0.8369565217391305
+  ],
+  "prec_ci": [
+   0.01693831895174177,
+   0.02793481875623545
+  ]
+ },
+ "pycmd": {
+  "cov": 0.4444444444444444,
+  "prec": 0.045454545454545456,
+  "fires": 880,
+  "hits": 40,
+  "npos": 90,
+  "volshare_nontimeout": 0.03337173731675341,
+  "cov_ci": [
+   0.3375,
+   0.5471698113207547
+  ],
+  "prec_ci": [
+   0.03185437997724687,
+   0.05944055944055944
+  ]
+ },
+ "verdict": "KEEP",
+ "max_session_share": 0.022222222222222223,
+ "by_profile_source": {
+  "tek/kanban": [
+   13084,
+   26,
+   22
+  ],
+  "tek/subagent": [
+   7731,
+   7,
+   5
+  ],
+  "poteto/kanban": [
+   164,
+   0,
+   0
+  ],
+  "poteto/subagent": [
+   0,
+   0,
+   0
+  ],
+  "pc/kanban": [
+   4147,
+   54,
+   39
+  ],
+  "pc/subagent": [
+   135,
+   3,
+   1
+  ]
+ },
+ "scope": "pooled",
+ "pycmd_outcomes": {
+  "kanban": {
+   "other": 518,
+   "timeout": 37
+  },
+  "subagent": {
+   "other": 268,
+   "deny": 54,
+   "timeout": 3
+  }
+ },
+ "wait_h": 15.083818911976284,
+ "wait_h_top3": 11.229099537067944
+}
