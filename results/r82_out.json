@@ -1,0 +1,115 @@
+{
+ "n_rows": 834,
+ "n_sessions": 329,
+ "flips_total": 3,
+ "all": {
+  "sessions": 329,
+  "unlabeled": 54,
+  "first_green": 153,
+  "red_first": 105,
+  "greens": 69,
+  "P_green": 0.657,
+  "P_lo": 0.562,
+  "P_hi": 0.743,
+  "never_green_share": 0.343,
+  "median_calls_fail_to_pass": 1,
+  "same_suite_share": 0.014,
+  "top3_cluster_share": 0.219,
+  "top3": [
+   [
+    "unittest discover -s",
+    11
+   ],
+   [
+    "pytest -q -p",
+    8
+   ],
+   [
+    "npm test >",
+    4
+   ]
+  ]
+ },
+ "half0": {
+  "sessions": 164,
+  "unlabeled": 30,
+  "first_green": 69,
+  "red_first": 53,
+  "greens": 37,
+  "P_green": 0.698,
+  "P_lo": 0.566,
+  "P_hi": 0.755,
+  "never_green_share": 0.302,
+  "median_calls_fail_to_pass": 1,
+  "same_suite_share": 0.027,
+  "top3_cluster_share": 0.226,
+  "top3": [
+   [
+    "pytest -q -p",
+    7
+   ],
+   [
+    "npx vitest run",
+    3
+   ],
+   [
+    "npm test >",
+    2
+   ]
+  ]
+ },
+ "flips_half0": 0,
+ "half1": {
+  "sessions": 165,
+  "unlabeled": 24,
+  "first_green": 84,
+  "red_first": 52,
+  "greens": 32,
+  "P_green": 0.615,
+  "P_lo": 0.558,
+  "P_hi": 0.731,
+  "never_green_share": 0.385,
+  "median_calls_fail_to_pass": 1.0,
+  "same_suite_share": 0.0,
+  "top3_cluster_share": 0.269,
+  "top3": [
+   [
+    "unittest discover -s",
+    9
+   ],
+   [
+    "pytest -q tests/test_claude_commands.py",
+    3
+   ],
+   [
+    "npm test 2>&1",
+    2
+   ]
+  ]
+ },
+ "flips_half1": 3,
+ "P_green_ci": [
+  0.568,
+  0.748
+ ],
+ "flips": [
+  {
+   "was": "PASS",
+   "now": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/atlas-engine-app && npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\" && npm run e2e 2>&1 | grep -E \"F",
+   "tail": "\u2139 pass 15\n\u2139 fail 0\nFAIL - lens is in the URL hash @1440\n# e2e pass 31 fail 1"
+  },
+  {
+   "was": "PASS",
+   "now": "FAIL",
+   "cmd": "cd ~/workspace/wt/atlas-engine-links && npm run test 2>&1 | grep -E \"^\u2139 (tests|pass)\"; ls examples/demo/data/ 2>&1; npm ",
+   "tail": "L - primary link buttons: website and demo open in a new tab @1440\nFAIL - the links block is visible without scrolling @1440 \u00b7 undefined of 900\nFAIL - grouped artifacts with kind labels, badges, fold and no unsafe links @1440 \u00b7 {\"groups\":[],\"badges\":[],\"more\":0,\"bad\":0}\n# briefing e2e pass 40 fail 8"
+  },
+  {
+   "was": "FAIL",
+   "now": "UNPARSED",
+   "cmd": "cd ~/workspace/wt/ctx-r15/voice-adapter && R15_BLIND_RAW=~/.local/share/z0live/research/evidence/C1-ctx-compress-r15/bli",
+   "tail": "/bin/bash: line 6: /tmp/..//Users/kvn/.hermes/profiles/tek/cache/scratch/r15t.log: No such file or directory\nrc=1\ngrep: /Users/kvn/.hermes/profiles/tek/cache/scratch/r15t.log: No such file or directory"
+  }
+ ]
+}
