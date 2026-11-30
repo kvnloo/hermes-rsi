@@ -1,4 +1,5 @@
-"""R87 PREREG (committed before any post-SNAP latency is computed). One-shot forward test of P12 / r51-r52 on tek.
+"""AMENDED by r87_forward_amend.md (population, gate; set a new END before running).
+R87 PREREG (committed before any post-SNAP latency is computed). One-shot forward test of P12 / r51-r52 on tek.
 Off harness.json (it joins no tek asks), no labels, no retrain, off-plugin ridge. state.db mode=ro.
 Trigger (r66): >=55 strict post-SNAP tek sessions. r66 power arithmetic governs; r67/68 "25" and P12 "100 asks/10
 sessions" are superseded.
@@ -58,13 +59,13 @@ tr = [r for r in clean if r[0] not in test_s]
 trtxt = set(r[2] for r in tr)
 old = [(sid,)+r for sid, m in S.items() if sid in test_s for r in asks(m, False) if r[1] not in trtxt]
 post = [(sid,)+r for sid, m in P.items() for r in asks(m, False) if r[1] not in trtxt]
-prim = np.array([r[0] not in S and P[r[0]][-1][1] <= END-1800 for r in post])
+prim = np.array([r[0] not in S and P[r[0]][-1][1] <= END-1800 and src[r[0]] != 'local' for r in post])
 nsess = len(set(r[0] for r, k in zip(post, prim) if k))
 counts = dict(train_n=len(tr), train_sessions=len(order)-ntest, old_n=len(old), post_n=len(post),
               post_sessions=len(set(r[0] for r in post)), primary_n=int(prim.sum()), primary_sessions=nsess)
 print(counts)
 assert len(tr) == 1211, len(tr)
-if nsess < 55: sys.exit('gate: primary sessions < 55; no metric computed')
+if nsess < 55 or prim.sum() < 490: sys.exit('gate: need >=55 primary sessions and >=490 asks; no metric computed')
 from rsi_sidecar.model import encode
 L = lambda R: np.log1p([len(r[2]) for r in R])[:, None]
 Y = lambda R: np.log1p([r[3] for r in R])
@@ -91,7 +92,7 @@ def score(m):
 
 sr = np.array([src[r[0]] for r in post])
 res = dict(counts=counts, old_delta=round(float(od), 4), primary=score(prim), all_post=score(np.ones(len(post), bool)))
-for lab, m in (('primary_local', prim & (sr == 'local')), ('primary_gui_tui', prim & (sr != 'local'))):
+for lab, m in (('local_all_post', sr == 'local'), ('typed_all_post', sr != 'local')):
     res[lab] = score(m) if m.sum() >= 10 and len(set(ts[m])) >= 3 else dict(n=int(m.sum()))
 p = res['primary']
 res['verdict'] = ('KEEP' if p['delta'] >= 0.05 and p['delta_ci'][0] > 0 and p['var_ci'][0] > 0
