@@ -1,0 +1,196 @@
+{
+ "test_split": {
+  "rows": 47442,
+  "k": 4744,
+  "count_recall": 0.7105500450856628,
+  "by_class[n,hits]": {
+   "approval_timeout": [
+    78,
+    50
+   ],
+   "bg_wrapper": [
+    38,
+    32
+   ],
+   "disk_floor": [
+    10,
+    3
+   ],
+   "execute_code_block": [
+    8,
+    8
+   ],
+   "heredoc_block": [
+    44,
+    29
+   ],
+   "kevin_header": [
+    197,
+    124
+   ],
+   "leave_no_trace": [
+    92,
+    81
+   ],
+   "live_guard": [
+    136,
+    115
+   ],
+   "overwrite_refusal": [
+    28,
+    11
+   ],
+   "recursive_delete_block": [
+    5,
+    4
+   ],
+   "script_flag_block": [
+    21,
+    17
+   ],
+   "sysgraph_guard": [
+    115,
+    85
+   ],
+   "timer_guard": [
+    35,
+    15
+   ],
+   "tool_timeout": [
+    96,
+    50
+   ],
+   "unresolved": [
+    206,
+    164
+   ]
+  },
+  "grid": {
+   "primary": {
+    "weighted_recall": 0.650222882615156,
+    "diff": -0.060327162470506734,
+    "ci": [
+     -0.11424612823763178,
+     0.0035940837803345813
+    ]
+   },
+   "tt0.5": {
+    "weighted_recall": 0.6032166508987701,
+    "diff": -0.1073333941868927,
+    "ci": [
+     -0.1568892232083434,
+     -0.05238571971963346
+    ]
+   },
+   "guards0": {
+    "weighted_recall": 0.6172839506172839,
+    "diff": -0.09326609446837886,
+    "ci": [
+     -0.17916852158399307,
+     -0.010112339806805518
+    ]
+   },
+   "equal": {
+    "weighted_recall": 0.7105500450856628,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "r23_r60": {
+  "rows": 26854,
+  "k": 2685,
+  "count_recall": 0.7813084112149533,
+  "by_class[n,hits]": {
+   "approval_timeout": [
+    24,
+    21
+   ],
+   "bg_wrapper": [
+    6,
+    5
+   ],
+   "execute_code_block": [
+    2,
+    2
+   ],
+   "heredoc_block": [
+    28,
+    24
+   ],
+   "kevin_header": [
+    174,
+    146
+   ],
+   "leave_no_trace": [
+    36,
+    25
+   ],
+   "live_guard": [
+    55,
+    52
+   ],
+   "overwrite_refusal": [
+    13,
+    2
+   ],
+   "script_flag_block": [
+    1,
+    0
+   ],
+   "sysgraph_guard": [
+    51,
+    39
+   ],
+   "timer_guard": [
+    40,
+    26
+   ],
+   "tool_timeout": [
+    50,
+    26
+   ],
+   "unresolved": [
+    55,
+    50
+   ]
+  },
+  "grid": {
+   "primary": {
+    "weighted_recall": 0.7826086956521741,
+    "diff": 0.0013002844372207445,
+    "ci": [
+     -0.05644636269529748,
+     0.0572437677185854
+    ]
+   },
+   "tt0.5": {
+    "weighted_recall": 0.6689744699264388,
+    "diff": -0.11233394128851448,
+    "ci": [
+     -0.19525602626762578,
+     -0.035940177679942814
+    ]
+   },
+   "guards0": {
+    "weighted_recall": 0.7705882352941176,
+    "diff": -0.01072017592083574,
+    "ci": [
+     -0.12214729122124157,
+     0.08357284431700877
+    ]
+   },
+   "equal": {
+    "weighted_recall": 0.7813084112149533,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}
