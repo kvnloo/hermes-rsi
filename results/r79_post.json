@@ -1,0 +1,105 @@
+{
+ "test_regex_calls": 4092,
+ "with_exit_code": 3841,
+ "exit0": 3468,
+ "exit0_rate": 0.9028898724290549,
+ "runner_position_exit0": 2872,
+ "runner_share_of_exit0": 0.8281430219146482,
+ "masked": 2489,
+ "masked_share": 0.8666434540389972,
+ "failtext_share_masked": 0.3366813981518682,
+ "failtext_share_unmasked": 0.06788511749347259,
+ "verdict": "HIGH",
+ "handcheck": [
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/.hermes/profiles/tek/cache/scratch/ss156687 && F=$(grep -rl \"session_search_tool\" tests --include=*.py | sort -u | tr '\\n' ' '); echo $F; env -u PYTHONPATH -u HERMES_HOME .venv/bin/python -m pytest -q -p no:xdist -p no:cacheprovider $F tests/persistence_sqlite/conversation_store/test_m"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/wt/intel-c56/voice-adapter; .venv/bin/python -m unittest discover -s . -p 'test_*.py' > $TMPDIR/ut.txt 2>&1; grep -E \"^(FAIL|ERROR):|^Ran|^FAILED|^OK\" $TMPDIR/ut.txt"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/wt/openpaw; $TMPDIR/openpaw-venv/bin/python -m pytest -q 2>&1 | tail -2; ls /Users/kvn/workspace/sandbox/tek/work/openpaw/tools/ | tr '\\n' ' '; grep -n \"card-shot\" /Users/kvn/workspace/sandbox/tek/work/openpaw/LOG.md | tail -1 | grep -o \"card-shot[^;]*\""
+  },
+  {
+   "masked": true,
+   "cmd": "cd ~/workspace/wt/home-recall; sqlite3 -readonly ~/.local/state/agentsview/sessions.db \"select replace(id,'hermes:',''), 'r4/r5 e2e test turn' from sessions where first_message like '%Answer in at most 3 sentences and name the exact source%'\" | tr '|' ' ' > ~/.local/state/recall/exclude-sessions.txt"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-limitless; R=/Users/kvn/.hermes/profiles/tek/cache/scratch/limitless/r48; HOME=$R/fakehome python3 -I -m unittest tests/test_00_hermetic.py 2>&1 | tail -8"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-limitless/tests && /usr/bin/python3 -I -m unittest test_window_provider test_sender_probe 2>&1 | grep -E \"^(FAIL|ERROR):|^Ran|^OK|^FAILED\" | head -20"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-limitless && python3 -I -m unittest tests.test_jobs_card_window_words tests.test_cron_spec 2>&1 | tail -3"
+  },
+  {
+   "masked": true,
+   "cmd": "PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m unittest test_ask_readings test_finding test_needs; git diff --check"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-limitless && python3 -I -W error::ResourceWarning -m unittest discover -s tests > /Users/kvn/.hermes/profiles/tek/cache/scratch/limitless/suite46.txt 2>&1; echo rc=$?; tail -3 /Users/kvn/.hermes/profiles/tek/cache/scratch/limitless/suite46.txt"
+  },
+  {
+   "masked": true,
+   "cmd": "cd ~/workspace/wt/home-avq-speed && /opt/homebrew/bin/python3 -m unittest tests.test_avq tests.test_avcache 2>&1 | grep -E \"^(FAIL|ERROR|OK|Ran)|Error\"; /usr/bin/python3 -m unittest tests.test_avq tests.test_avcache 2>&1 | grep -E \"^(FAIL|ERROR|OK|Ran)|Error:\"; S=~/.hermes/profiles/tek/cache/scratch"
+  },
+  {
+   "masked": false,
+   "cmd": "$HOME/.local/share/z0live/releases/a9fc213/voice-adapter/.venv/bin/python -m unittest discover -q > \"$HERMES_KANBAN_WORKSPACE/voice-suite.log\" 2>&1"
+  },
+  {
+   "masked": false,
+   "cmd": "cd /Users/kvn/workspace/wt/gev-preview && npm test > /Users/kvn/workspace/sandbox/tek/work/gev-factory/native-dpr/unit-preview-merge3.log 2>&1"
+  },
+  {
+   "masked": false,
+   "cmd": "Z0LIVE_DESKTOP=../desktop HERMES_MOBILE_VOICE_LANES=0 ~/.local/share/z0live/releases/3844edc/voice-adapter/.venv/bin/python -m unittest test_spoken_actions test_lane_layout test_lane_cards test_ask_bot test_voice_approvals test_mobile_live > /Users/kvn/.hermes/kanban/workspaces/t_97d47665/f3-final.l"
+  },
+  {
+   "masked": false,
+   "cmd": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q tests/test_check_export.py"
+  },
+  {
+   "masked": false,
+   "cmd": "env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 TMPDIR=/Users/kvn/.hermes/kanban/workspaces/t_7ed688ba Z0LIVE_DESKTOP=../desktop /Users/kvn/.local/share/z0live/releases/c3c2036/voice-adapter/.venv/bin/python -m unittest -v test_openai_login test_rolling_restart > ../targeted-final.log 2>&1"
+  },
+  {
+   "masked": false,
+   "cmd": "TMPDIR=/Users/kvn/.hermes/kanban/workspaces/t_ea9ff618 Z0LIVE_DESKTOP=/Users/kvn/workspace/sandbox/wt/z0live-voice-prefs/desktop env -u PYTHONPATH /Users/kvn/.hermes/kanban/workspaces/t_ea9ff618/adapter-env/bin/python -B -m unittest discover -p 'test_*.py' > /Users/kvn/.hermes/kanban/workspaces/t_ea"
+  },
+  {
+   "masked": false,
+   "cmd": "env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 TMPDIR=/Users/kvn/.hermes/kanban/workspaces/t_7ed688ba Z0LIVE_DESKTOP=../desktop /Users/kvn/.local/share/z0live/releases/c3c2036/voice-adapter/.venv/bin/python -m unittest -v test_openai_login test_rolling_restart > ../targeted-green.log 2>&1"
+  },
+  {
+   "masked": false,
+   "cmd": "env Z0LIVE_REALTIME_PREVIEW_WAV=/Users/kvn/.hermes/kanban/workspaces/t_ea9ff618/cedar-realtime-smoke.wav /Users/kvn/.hermes/kanban/workspaces/t_ea9ff618/adapter-env/bin/python -m unittest discover -s desktop/tests -p test_voice_preview.py -v > /Users/kvn/.hermes/kanban/workspaces/t_ea9ff618/desktop-"
+  },
+  {
+   "masked": false,
+   "cmd": "~/.local/share/z0live/releases/3844edc/voice-adapter/.venv/bin/python -m unittest test_spoken_actions test_lane_layout test_lane_cards test_ask_bot test_voice_approvals > /Users/kvn/.hermes/kanban/workspaces/t_97d47665/f3-green.log 2>&1"
+  },
+  {
+   "masked": false,
+   "cmd": "Z0LIVE_CONDUCTOR=/Users/kvn/.hermes/kanban/workspaces/t_32bd33ed/conductor /Users/kvn/workspace/sandbox/tek/tools/tvserve-venv/bin/python -m unittest test_fleet_view test_fleet_data test_idle_context test_lane_pool test_reqledger test_textlayer"
+  }
+ ],
+ "mention_sample": [
+  "S=/Users/kvn/workspace/sandbox/tek/scratch/approval-batch; cd $S && rm -f dl/*.whl; /Users/kvn/.hermes/tools/python-3.14.9+20261021-darwin-arm64/bin/python3 -m pip download --no-deps -d $S/dl \"pytest-",
+  "timeout 590 ssh groot 'cd ~/wt/tek-rb && mkdir -p /tmp/tekrb-home && HERMES_HOME=/tmp/tekrb-home timeout 560 ~/.hermes/hermes-agent/venv/bin/python -m pytest -q -p no:cacheprovider -o addopts=\"\" tests",
+  "printf '%s\\n' /Users/kvn/workspace/sandbox/tek/scratch/{pv,r5/v,v13,approval-batch/tvenv,vpenv}/lib/python*/site-packages/pytest-*.dist-info; rg -n 'def resolve_profile_env|profile_root_for_env_home' ",
+  "cd /Users/kvn/workspace/sandbox/kanban/t_ec0a9148 && for p in /Users/kvn/.hermes/installs/c5d325b0bc3be11a/environments/*/venv/bin/python3; do echo $p; PYTHONPATH=/Users/kvn/.hermes/hermes-agent $p -B",
+  "ls -la /Volumes/Ephemeral/scratch/tek/ | grep pytest; grep -oE \"basetemp[= ][^ ]+\" /Users/kvn/.hermes/profiles/tek/cache/delegation/live/deleg_886c228a/task-0.log | sort -u | head",
+  "cd ~/.hermes/profiles/tek/cache/scratch/svspot && PY=\"env -u PYTHONPATH -u HERMES_HOME $HOME/workspace/repos/hermes-lanes/.venv/bin/python -m pytest -q -p no:cacheprovider\"; cd cb9e054bb && git status",
+  "PY=/Users/kvn/.hermes/tools/python-3.14.9+20261021-darwin-arm64/bin/python3; $PY -I -c 'import pytest, pydantic, yaml, httpx; print(pytest.__version__)'; ls /Users/kvn/.hermes/tools/",
+  "cd /Users/kvn/workspace/wt/openpaw && git status --short && git add app/episodes.js app/test/episodes.test.mjs && git commit -qm \"field: session-check signs tapped inside an open episode before Reacti"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "test_regex_calls": 4092,
+ "with_exit_code": 3841,
+ "exit0": 3468,
+ "exit0_rate": 0.9028898724290549,
+ "runner_position_exit0": 816,
+ "runner_share_of_exit0": 0.23529411764705882,
+ "masked": 710,
+ "masked_share": 0.8700980392156863,
+ "failtext_share_masked": 0.21690140845070421,
+ "failtext_share_unmasked": 0.02830188679245283,
+ "verdict": "INCONCLUSIVE(junk regex)",
+ "handcheck": [
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/sandbox/tek/work/gev-city-recovery-20261122/theme-engine/loop && VPY=/Users/kvn/.hermes/installs/c5d325b0bc3be11a/environments/7c9be2271159469fae0bd6626c689f6b/venv/bin/python; $VPY -c \"\nimport json; p=json.load(open('best-preset-v2.json')); p['uniforms']['outline']=p['unifor"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/.hermes/profiles/tek/cache/scratch/av-lane1 && export GOPATH=/Users/kvn/workspace/sandbox/tek/scratch/gopath GOCACHE=/Users/kvn/workspace/sandbox/tek/scratch/gocache; (make sqlite-vec-header >/dev/null 2>&1; go run ./internal/pricing/cmd/litellm-snapshot -restore 2>&1 | tail -2) && tim"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/sandbox/wt/agentsview-codexfork-fix && export GOPATH=/Users/kvn/workspace/sandbox/tek/scratch/gopath-review GOCACHE=/Users/kvn/workspace/sandbox/tek/scratch/gocache-review GOTMPDIR=/Users/kvn/workspace/sandbox/tek/scratch && go test -tags fts5 ./internal/artifact -run 'TestAr"
+  },
+  {
+   "masked": true,
+   "cmd": "npm run build 2>&1 | tail -14 && npm test 2>&1 | grep -E \"^not ok|^\u2139 (tests|pass|fail)|# Subtest|expected|actual\" | head"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; git add -A; git commit -q -m \"fix(pages): unblock covered inventory (renamed pins, HTML 200 retry, page-size recovery)\n\nEvery scheduled Deploy GitHub Pages run since 2026-11-10 failed\n'Verif"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/repos/atlas-engine-tv/apps/z0live-tv && /usr/bin/python3 -I -m py_compile conductor.py serve.py && echo compiled && /usr/bin/python3 -I test_views.py 2>&1 | tail -1 && /Users/kvn/workspace/sandbox/tek/tools/tvserve-venv/bin/python -I test_idle_context.py 2>&1 | tail -1 && cd "
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/repos/localSBOs && echo 'keyes-fox,Keyes & Fox LLP,legal_energy_regulatory,San Francisco,CA,no,https://www.keyesfox.com/,https://www.keyesfox.com/our-team/,research,2026-11-25,,Send Poojan the private demo site (public FERC EL25-96 case study); no firm data' >> crm/accounts.c"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /workspace/repos/z0live-tv && git log --oneline -3 288ddf3; git merge-base --is-ancestor 90cdcf6 288ddf3 && echo \"has sh-1\"; git merge-base --is-ancestor 691d587 288ddf3 && echo \"has sh-3\" || echo \"no sh-3\"; git worktree add -q --detach /Users/kvn/.hermes/profiles/tek/cache/scratch/sh2-check 288d"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/sandbox/wt/meetings-m1 && timeout 120 python3 -m unittest meetings.test_meetings tests.test_hermes_plugin 2>&1 | tail -3; cat > /Users/kvn/.hermes/profiles/tek/cache/scratch/m1-pr.md <<'EOF'\nDraft. First cut of hermes-meetings (M1): a private LiveKit room whose bot participan"
+  },
+  {
+   "masked": true,
+   "cmd": "cd /Users/kvn/workspace/wt/threert-up-parity && npm run typecheck > /Users/kvn/.hermes/profiles/tek/cache/scratch/trt-103-tc.log 2>&1; echo tc=$?; tail -5 /Users/kvn/.hermes/profiles/tek/cache/scratch/trt-103-tc.log; npm test > /Users/kvn/.hermes/profiles/tek/cache/scratch/trt-103-test.log 2>&1; ech"
+  },
+  {
+   "masked": false,
+   "cmd": "npm test"
+  },
+  {
+   "masked": false,
+   "cmd": "npm run test"
+  },
+  {
+   "masked": false,
+   "cmd": "cd \"$HERMES_KANBAN_WORKSPACE\"; git -C av archive perf/sqlite-rsync-over-ssh | timeout 550 ssh -o BatchMode=yes -o ConnectTimeout=8 groot 'systemd-run --user --scope -q -p MemoryMax=3G bash -euo pipefail -c '\\''umask 077; dir=$HOME/.cache/av-field-9a3cf116/rsync-branch; mkdir -p \"$dir\"; cd \"$dir\"; ta"
+  },
+  {
+   "masked": false,
+   "cmd": "npm test"
+  },
+  {
+   "masked": false,
+   "cmd": "npm run test"
+  },
+  {
+   "masked": false,
+   "cmd": "npm test > /Users/kvn/.hermes/kanban/workspaces/t_61d25412/frontend-tests.log 2>&1"
+  },
+  {
+   "masked": false,
+   "cmd": "npm run test"
+  },
+  {
+   "masked": false,
+   "cmd": "npm run test:all"
+  },
+  {
+   "masked": false,
+   "cmd": "npm run test"
+  },
+  {
+   "masked": false,
+   "cmd": "npm run test"
+  }
+ ],
+ "mention_sample": [
+  "cd /Users/kvn/workspace/wt/openpaw && PYTHONDONTWRITEBYTECODE=1 $TMPDIR/openpaw-venv/bin/python -m pytest -q -p no:cacheprovider tests/test_timeline.py 2>&1 | tail -3",
+  "cd ~/workspace/wt/z0live-ctx-c1/voice-adapter && ~/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unittest test_ctx_compress_eval test_brief_compress; echo rc=$?",
+  "PYTHONPATH=../../voice-deps-gil Z0LIVE_DESKTOP=../desktop /opt/homebrew/bin/python3.13 -m unittest -v test_openai_login > ../../auth-green.log 2>&1",
+  "S=/Users/kvn/workspace/sandbox/tek/scratch/approval-batch; cd $S && rm -f dl/*.whl; /Users/kvn/.hermes/tools/python-3.14.9+20261021-darwin-arm64/bin/python3 -m pip download --no-deps -d $S/dl \"pytest-",
+  "cd /Users/kvn/workspace/repos/hermes-limitless; git add README.md limitless/state_reader.py && git -c user.name=kvnloo -c user.email=kvnloo@users.noreply.github.com commit -q --no-edit && python3 -I -",
+  "cd /Users/kvn/workspace/repos/hermes-limitless/tests; python3 -I -m pytest -q -p no:cacheprovider test_sender_confirm_job.py -k ingest_pass 2>&1 | tail -6",
+  "timeout 590 ssh groot 'cd ~/wt/tek-rb && mkdir -p /tmp/tekrb-home && HERMES_HOME=/tmp/tekrb-home timeout 560 ~/.hermes/hermes-agent/venv/bin/python -m pytest -q -p no:cacheprovider -o addopts=\"\" tests",
+  "cd ~/workspace/wt/z0live-od-slice-5/voice-adapter && env -u PYTHONPATH ~/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unittest discover 2>&1 | tail -4"
+ ]
+}
