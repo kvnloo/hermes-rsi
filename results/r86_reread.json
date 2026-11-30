@@ -1,0 +1,15 @@
+{
+ "sessions": 4842,
+ "tool_chars": 670713502,
+ "read_rows": 18822,
+ "read_chars": 180113146,
+ "read_line_chars": 169693428,
+ "redundant_chars": 625352,
+ "redundant_text_chars": 953005,
+ "read_unparsed": 243,
+ "copy_rows_skipped": 2,
+ "share": 0.0009323682885990269,
+ "share_text": 0.0014208823844431865,
+ "read_share": 0.2685396155928288,
+ "verdict": "DROP"
+}

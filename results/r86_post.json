@@ -1,0 +1,18 @@
+{
+ "rows": {
+  "not_json": 190,
+  "keys:content_returned,dedup,message,path,status|unchanged_or_dedup_word": 43,
+  "keys:error": 6,
+  "keys:note,success": 2,
+  "keys:already_read,error,guardrail_refusal,path|unchanged_or_dedup_word": 1,
+  "not_json|unchanged_or_dedup_word": 1
+ },
+ "chars": {
+  "not_json": 27241,
+  "keys:note,success": 418,
+  "keys:error": 1464,
+  "keys:content_returned,dedup,message,path,status|unchanged_or_dedup_word": 15700,
+  "keys:already_read,error,guardrail_refusal,path|unchanged_or_dedup_word": 371,
+  "not_json|unchanged_or_dedup_word": 2175
+ }
+}
