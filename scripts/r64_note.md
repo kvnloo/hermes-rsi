@@ -1,3 +1,2 @@
-# r64 note (goal 1 HIT metric, descriptive)
-
-Source: rsi-hourly runs/*/PREDICTIONS-CHECK.md (133 files, 11-22..11-29). Free prose, no structured HIT/total field. Only 18 files carry an explicit "HIT a / MISS b" summary (all from 11-27 on). Raw token counts of HIT/MISS are repeated status headers, not events, so no per-day rate is computed. The latest check (11-29 11:51) reports all 45 proposals PENDING-MERGE, HIT 0 / MISS 0: PR #23 unmerged, no prediction clock started. Conclusion: goal-1 metric is not machine-measurable as stored; proposal below.
+# r64 note
+Null round. Goal-1 HIT metric was already audited in r24 (1 HIT / 3 MISS resolved, all 11-22..11-24; PR #23 unmerged; P6). Re-look at 133 PREDICTIONS-CHECK files (latest 11-29 11:51: 45 PENDING-MERGE, HIT 0 / MISS 0) found nothing new. First r64 script duplicated r24_hits.py and was reverted. Gate: data.db 167 rows/22 fired (mode=ro); tek post-SNAP asks 73 in 45 sessions (unfiltered upper bound, bars 100/10 unmet). metrics.tsv last row 2026-11-29T11:51-06:00, no predictions column.
