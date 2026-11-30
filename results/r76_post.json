@@ -1,0 +1,10 @@
+{
+ "n_runs": 1588,
+ "total_cw": 126464228,
+ "jobs": 30,
+ "fallback_jobs": 12,
+ "B_pairs": 130,
+ "B_uncapped_tokens": 13600880,
+ "B_uncapped_share_cw": 0.10754725043670056,
+ "hash_differs_gap_gt3600_pairs": 197
+}
