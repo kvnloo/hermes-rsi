@@ -1,0 +1,13 @@
+{
+ "fires": 41,
+ "sessions": 12,
+ "largest_session_fires": 9,
+ "explicit_timeout_arg": 41,
+ "inferred_180s": 0,
+ "other_class": {
+  "None": 40,
+  "bg_wrapper": 1
+ },
+ "train_straight_sleep_calls": 3683,
+ "train_with_later": 3662
+}

@@ -1,0 +1,46 @@
+{
+ "grid": [
+  {
+   "f": 0.5,
+   "train_fires": 1692,
+   "train_hits": 12,
+   "train_precision": 0.0070921985815602835,
+   "expected_test_fires": 382.9968263596287
+  },
+  {
+   "f": 0.6,
+   "train_fires": 1399,
+   "train_hits": 12,
+   "train_precision": 0.008577555396711936,
+   "expected_test_fires": 316.67408988009487
+  },
+  {
+   "f": 0.7,
+   "train_fires": 1123,
+   "train_hits": 11,
+   "train_precision": 0.009795191451469279,
+   "expected_test_fires": 254.19943026114836
+  },
+  {
+   "f": 0.8,
+   "train_fires": 879,
+   "train_hits": 10,
+   "train_precision": 0.011376564277588168,
+   "expected_test_fires": 198.96820943860143
+  },
+  {
+   "f": 0.9,
+   "train_fires": 485,
+   "train_hits": 9,
+   "train_precision": 0.018556701030927835,
+   "expected_test_fires": 109.7833692579314
+  }
+ ],
+ "chosen_f": 0.9,
+ "any_eligible": true,
+ "train_all_later_sleeps": [
+  3662,
+  25
+ ],
+ "train_terminal_timeout_rate": 0.005101653975715693
+}

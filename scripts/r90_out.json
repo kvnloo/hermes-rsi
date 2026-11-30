@@ -1,0 +1,45 @@
+{
+ "f": 0.9,
+ "test_calls": 47951,
+ "join": {
+  "missing": 0,
+  "ambiguous": 0
+ },
+ "positives": 116,
+ "first_positives": 96,
+ "fires": 41,
+ "later_sleep_calls": 391,
+ "rule": {
+  "fires": 41,
+  "hits": 0,
+  "precision": 0.0,
+  "first_pos_hits": 0,
+  "coverage_first_pos": 0.0
+ },
+ "lr_same_n": {
+  "fires": 41,
+  "hits": 1,
+  "precision": 0.024390243902439025,
+  "first_pos_hits": 1,
+  "coverage_first_pos": 0.010416666666666666
+ },
+ "all_later_sleeps": {
+  "fires": 391,
+  "hits": 1,
+  "precision": 0.0025575447570332483,
+  "first_pos_hits": 1,
+  "coverage_first_pos": 0.010416666666666666
+ },
+ "rule_ci95": {
+  "precision": [
+   0.0,
+   0.0
+  ],
+  "coverage": [
+   0.0,
+   0.0
+  ]
+ },
+ "fire_sessions": 12,
+ "verdict": "DROP"
+}

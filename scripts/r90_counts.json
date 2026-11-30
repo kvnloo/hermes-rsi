@@ -1,0 +1,12 @@
+{
+ "f": 0.9,
+ "test_calls": 47951,
+ "join": {
+  "missing": 0,
+  "ambiguous": 0
+ },
+ "positives": 116,
+ "first_positives": 96,
+ "fires": 41,
+ "later_sleep_calls": 391
+}
