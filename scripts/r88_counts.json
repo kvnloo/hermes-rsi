@@ -1,0 +1,19 @@
+{
+ "test_calls": 47951,
+ "terminal": 20898,
+ "join": {
+  "missing": 0,
+  "ambiguous": 0
+ },
+ "terminal_unparsed": 0,
+ "positives": 116,
+ "first_positives": 96,
+ "fires": 0,
+ "under_limit_sleep_calls": 398,
+ "secondary_fires": {
+  "loop": 0,
+  "cond": 0,
+  "bg": 0,
+  "hidden": 0
+ }
+}

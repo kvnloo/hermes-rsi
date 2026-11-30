@@ -1,0 +1,35 @@
+{
+ "train": {
+  "rule_fires": 1,
+  "terminal_with_sleep_literal": 4426,
+  "fg_max_ge_limit": 12,
+  "background": 138,
+  "fg_sum_ge_limit": 13,
+  "sum_ge_limit_by_stratum": {
+   "hidden": 9,
+   "bg": 1,
+   "straight": 3
+  },
+  "fg_n": 4288,
+  "sum_over_limit_p50_p90_p99_max": [
+   0.225,
+   0.9,
+   0.992,
+   45.0
+  ]
+ },
+ "test": {
+  "rule_fires": 0,
+  "terminal_with_sleep_literal": 529,
+  "fg_max_ge_limit": 0,
+  "background": 22,
+  "sum_ge_limit_by_stratum": {},
+  "fg_n": 507,
+  "sum_over_limit_p50_p90_p99_max": [
+   0.139,
+   0.85,
+   0.983,
+   0.992
+  ]
+ }
+}
