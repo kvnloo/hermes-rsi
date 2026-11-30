@@ -1,0 +1,90 @@
+{
+ "exposed": 638,
+ "distinct": 194,
+ "bands": {
+  "0-40": {
+   "rows": 415,
+   "pos_rate": 0.28433734939759037
+  },
+  "40-200": {
+   "rows": 139,
+   "pos_rate": 0.2805755395683453
+  },
+  "200-1000000000": {
+   "rows": 84,
+   "pos_rate": 0.2619047619047619
+  }
+ },
+ "top10": [
+  {
+   "head": "continue",
+   "chars": 8,
+   "rows": 70,
+   "pos_rate": 0.2571428571428571,
+   "sessions": 52
+  },
+  {
+   "head": "done",
+   "chars": 4,
+   "rows": 26,
+   "pos_rate": 0.2692307692307692,
+   "sessions": 22
+  },
+  {
+   "head": "what happened",
+   "chars": 13,
+   "rows": 15,
+   "pos_rate": 0.6,
+   "sessions": 15
+  },
+  {
+   "head": "yo",
+   "chars": 2,
+   "rows": 15,
+   "pos_rate": 0.06666666666666667,
+   "sessions": 14
+  },
+  {
+   "head": "yes",
+   "chars": 3,
+   "rows": 11,
+   "pos_rate": 0.2727272727272727,
+   "sessions": 7
+  },
+  {
+   "head": "ya go ahead",
+   "chars": 11,
+   "rows": 11,
+   "pos_rate": 0.2727272727272727,
+   "sessions": 10
+  },
+  {
+   "head": "go ahead",
+   "chars": 8,
+   "rows": 10,
+   "pos_rate": 0.3,
+   "sessions": 10
+  },
+  {
+   "head": "handoff",
+   "chars": 7,
+   "rows": 10,
+   "pos_rate": 0.0,
+   "sessions": 3
+  },
+  {
+   "head": "ok what s next",
+   "chars": 14,
+   "rows": 9,
+   "pos_rate": 0.2222222222222222,
+   "sessions": 8
+  },
+  {
+   "head": "ok",
+   "chars": 2,
+   "rows": 9,
+   "pos_rate": 0.2222222222222222,
+   "sessions": 2
+  }
+ ]
+}

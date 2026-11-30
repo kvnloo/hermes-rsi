@@ -1,0 +1,102 @@
+{'train_n': 1211, 'train_sessions': 148, 'old_n': 655, 'post_n': 343, 'post_sessions': 92, 'primary_n': 159, 'primary_sessions': 80}
+W1130 00:14:08.052000 33488 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Traceback (most recent call last):
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 537, in cached_files
+    hf_hub_download(
+    ~~~~~~~~~~~~~~~^
+        path_or_repo_id,
+        ^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        tqdm_class=tqdm_class,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/huggingface_hub/utils/_http.py", line 276, in _inner
+    return fn(*args, **kwargs)
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 1047, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+        # Destination
+    ...<15 lines>...
+        dry_run=dry_run,
+    )
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/huggingface_hub/file_download.py", line 1945, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+    ...<2 lines>...
+    )
+huggingface_hub.errors.LocalEntryNotFoundError: Cannot find the requested files in the disk cache and outgoing traffic has been disabled. To enable hf.co look-ups and downloads online, set 'local_files_only' to False.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Volumes/sandbox/tek/rsi-lab/wt/velocity/scripts/r87_run.py", line 72, in <module>
+    mb = Ridge(alpha=10000).fit(L(tr), Y(tr)); mv = Ridge(alpha=10).fit(X(tr), Y(tr))
+                                                                        ~^^^^
+  File "/Volumes/sandbox/tek/rsi-lab/wt/velocity/scripts/r87_run.py", line 71, in <lambda>
+    X = lambda R: np.hstack([encode([r[2][:1000] for r in R]), L(R)])
+                             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/sandbox/tek/rsi-lab/wt/velocity/sidecar/rsi_sidecar/model.py", line 36, in encode
+    _encoder = SentenceTransformer(ENCODER, device=DEV)
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/util/decorators.py", line 46, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/sentence_transformer/model.py", line 207, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        model_name_or_path=model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+        default_prompt_name=default_prompt_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/base/model.py", line 290, in __init__
+    modules, self.module_kwargs = self._load_modules(
+                                  ~~~~~~~~~~~~~~~~~~^
+        model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        config_kwargs=config_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/base/model.py", line 1242, in _load_modules
+    return self._load_default_modules(model_name_or_path, **load_kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/sentence_transformer/model.py", line 1286, in _load_default_modules
+    transformer_model = Transformer(
+        model_name_or_path,
+    ...<4 lines>...
+        backend=self.backend,
+    )
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/util/decorators.py", line 92, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/base/modules/transformer.py", line 883, in __init__
+    config, is_peft_model = self._load_config(model_name_or_path, backend, config_kwargs)
+                            ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/sentence_transformers/base/modules/transformer.py", line 2305, in _load_config
+    return AutoConfig.from_pretrained(model_name_or_path, **config_kwargs), False
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 405, in from_pretrained
+    config_dict, unused_kwargs = PreTrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 936, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 988, in _get_config_dict
+    resolved_config_file = cached_file(
+        pretrained_model_name_or_path,
+    ...<8 lines>...
+        subfolder=subfolder,
+    )
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 370, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/Users/kvn/.hermes/profiles/poteto/plugin-data/rsi/venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 620, in cached_files
+    raise OSError(
+    ...<3 lines>...
+    ) from e
+OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
