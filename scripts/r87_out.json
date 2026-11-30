@@ -1,0 +1,130 @@
+{
+ "snapshot_sha": "4a2be4fcfeeab8dc",
+ "rows": 50675,
+ "sessions": 1242,
+ "primary": {
+  "units": 51,
+  "rate_k1": 0.5098039215686274,
+  "rate_k3_10": 0.36988795518207285,
+  "d": -0.13991596638655465,
+  "ci": [
+   -0.28149042950513536,
+   0.0013970588235292939
+  ]
+ },
+ "verdict": "INCONCLUSIVE",
+ "curve": [
+  {
+   "k": 1,
+   "n": 51,
+   "blocked": 26
+  },
+  {
+   "k": 2,
+   "n": 51,
+   "blocked": 32
+  },
+  {
+   "k": 3,
+   "n": 51,
+   "blocked": 22
+  },
+  {
+   "k": 4,
+   "n": 31,
+   "blocked": 13
+  },
+  {
+   "k": 5,
+   "n": 21,
+   "blocked": 10
+  },
+  {
+   "k": 6,
+   "n": 14,
+   "blocked": 4
+  },
+  {
+   "k": 7,
+   "n": 10,
+   "blocked": 3
+  },
+  {
+   "k": 8,
+   "n": 8,
+   "blocked": 2
+  },
+  {
+   "k": 9,
+   "n": 5,
+   "blocked": 0
+  },
+  {
+   "k": 10,
+   "n": 3,
+   "blocked": 0
+  }
+ ],
+ "first_opp_all_sessions": {
+  "n": 268,
+  "blocked": 149
+ },
+ "k1_all_blocked_sessions": {
+  "n": 143,
+  "blocked": 69
+ },
+ "per_profile": {
+  "tek": {
+   "units": 15,
+   "rate_k1": 0.4666666666666667,
+   "rate_k3_10": 0.39706349206349206,
+   "d": -0.06960317460317463,
+   "ci": [
+    -0.26727182539682537,
+    0.1113829365079363
+   ]
+  },
+  "poteto": {
+   "units": 4,
+   "rate_k1": 0.25,
+   "rate_k3_10": 0.41666666666666663,
+   "d": 0.16666666666666666,
+   "ci": [
+    -0.25,
+    0.6249999999999999
+   ]
+  },
+  "pc": {
+   "units": 32,
+   "rate_k1": 0.5625,
+   "rate_k3_10": 0.3513020833333333,
+   "d": -0.2111979166666667,
+   "ci": [
+    -0.4170052083333333,
+    -0.007812500000000014
+   ]
+  }
+ },
+ "sensitivity_no_other_fail": {
+  "units": 50,
+  "rate_k1": 0.52,
+  "rate_k3_10": 0.3639523809523809,
+  "d": -0.15604761904761905,
+  "ci": [
+   -0.2977261904761905,
+   -0.01975595238095268
+  ]
+ },
+ "units_read_between": 14,
+ "counts": {
+  "blocked_sessions": 222,
+  "blocked_sessions_with_0_later_opps": 79,
+  "blocked_opps_k1_10": 112,
+  "blocked_opps_read_heads_only": 3
+ },
+ "live_guard_rows": 411,
+ "live_guard_rows_that_are_opps": 398,
+ "terminal_unparsed_args": 0,
+ "cost_scale_hours_at_4_6s": 0.5251666666666667,
+ "window_days": 0.9321859640876452
+}
