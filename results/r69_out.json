@@ -1,0 +1,24 @@
+{
+ "n_train": 10503,
+ "n_test": 690,
+ "thr": 23.0,
+ "test_pos": 149,
+ "auc_lr": 0.6254884690295127,
+ "auc_prior": 0.5,
+ "delta": 0.12548846902951272,
+ "ci": [
+  0.07414510255757545,
+  0.18088245386933252
+ ],
+ "test_agents": {
+  "antigravity-cli": 0,
+  "claude": 0,
+  "codex": 0,
+  "cursor": 0,
+  "cursor-ide": 0,
+  "hermes": 690,
+  "kimi": 0,
+  "omp": 0,
+  "opencode": 0
+ }
+}
