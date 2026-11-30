@@ -1,0 +1,137 @@
+{
+ "n": 834,
+ "counts": {
+  "FAIL": 231,
+  "PASS": 285,
+  "UNPARSED": 318
+ },
+ "R_needed": 68,
+ "buckets": {
+  "PIPE": 88,
+  "DIED": 24,
+  "UNREC": 137,
+  "OTHER": 69
+ },
+ "handcheck": [
+  {
+   "cmd": "npm run test",
+   "ctx": "ers toward moved meters and names why (0.512667ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.090708ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 83.201875"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "ers toward moved meters and names why (0.659375ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.101375ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 98.678334"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": " freeze_start: 0 freeze_start: 1.1 \nface widths: {\"ava\":144.82023371634256,\"dev\":131.91475685858626,\"mo\":159.53010246616648,\"sal\":141.83372620953605}\nPASS: all checks"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "eers toward moved meters and names why (0.689583ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.11575ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 104.676417"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "ers toward moved meters and names why (0.675625ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.118541ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 106.27525"
+  },
+  {
+   "cmd": "npm run test; python3 -c 'from pathlib import Path; import struct; p=Path(\"/Users/kvn/workspace/sand",
+   "ctx": "eze_start: 0 freeze_start: 2.783333 \nface widths: {\"ava\":149.20912472734736,\"dev\":135.82417462949425,\"mo\":156.64824281574099,\"sal\":143.8445743632466}\nPASS: all checks\n/Users/kvn/workspace/sandbox/kanban/t_9a1fb5e9/methodC/out/methodC.mp4 2169110\n0 32 ftyp\n32 4439 moov\n4471 8 free\n4479 2164631 mdat\n7c3a0"
+  },
+  {
+   "cmd": "npm run test 2>&1 | tail -12; cd apps/z0live-tv && for t in test_remote_hosts.py test_phone.py test_",
+   "ctx": "teers toward moved meters and names why (0.7165ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.110459ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 96.668958\ntest_remote_hosts.py exit 0\ntest_phone.py exit 0\ntest_views.py exit 1\nFAIL\n  on"
+  },
+  {
+   "cmd": "cd ~/workspace/wt/keyconf-studio-glass/repo && npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"",
+   "ctx": "\u2139 tests 266\n\u2139 pass 266\n\u2139 fail 0"
+  },
+  {
+   "cmd": "npm test",
+   "ctx": "ers toward moved meters and names why (0.814833ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.156042ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 119.221917"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "ansparently (4.040083ms)\n\u2714 serve.mjs --ask-upstream: proxies, keeps the token server-side, logs 0600, refuses unsafe setups (494.366417ms)\n\u2714 safeHref passes http(s), relative paths and anchors only (0.937625ms)\n\u2714 every section escapes its text (0.538667ms)\n\u2714 empty sections render nothing; untyped sections"
+  },
+  {
+   "cmd": "TZ=UTC npm run test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; git status --short | grep -v '^??' | wc -",
+   "ctx": "\u2139 tests 127\n\u2139 pass 127\n\u2139 fail 0\n       0\nf98caeef"
+  },
+  {
+   "cmd": "cd ~/workspace/sandbox/wt/z0lanes-v03 && npm run test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; ~/works",
+   "ctx": "\u2139 tests 5\n\u2139 pass 5\n\u2139 fail 0\ncompile ok\nb4d73ad feat(z0live-tv 0.4.0): remote focus: Down leaves the page tabs into the page (views list focus regions in \"nav\"), Left/"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/lanes-kit-jarvis && npm test > /Volumes/Ephemeral/scratch/tek/npmtest.log",
+   "ctx": "rc=0\n\u2139 tests 72\n\u2139 pass 72\n\u2139 fail 0\n\u2139 skipped 0"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "ers toward moved meters and names why (0.635042ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.113542ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 100.711083"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "ers toward moved meters and names why (0.455833ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.074583ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 85.188708"
+  },
+  {
+   "cmd": "npm test",
+   "ctx": "r fully filtered snapshot is a fresh success that clears old rows (1.628292ms)\n\u2714 an invented wrapped snapshot never replaces the cache (0.356167ms)\n\u2714 failure serves stale for at most 24 hours and never reports a cold success (0.268875ms)\n\u2714 upstream 429 honors Retry-After, caps it, and spends no requests wh"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/z0live-s2ship/voice-adapter && .venv/bin/python -m unittest discover -s .",
+   "ctx": "FAIL: test_smol_answer_is_plain_and_driver_only_if_it_adds (test_mobile_live.OneFastLaneTests.test_smol_answer_is_plain_and_driver_only_if_it_adds)\n0\n1514"
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "ers toward moved meters and names why (0.496666ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.085125ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 90.608208"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/tek-disk-full-resilience; ~/workspace/repos/hermes-lanes/.venv/bin/python",
+   "ctx": "n\\\". Set it to \\\"fixture-scope\\\" to keep the current behavior.\\n\\n...............                                                          [100%]\\n15 passed in 1.34s\", \"exit_code\": 0, \"error\": null}\n\nLSP diagnostics introduced by your earlier edit of /Users/kvn/workspace/sandbox/wt/tek-disk-full-resilienc"
+  },
+  {
+   "cmd": "cd ~/workspace/repos/cookbook && npm test 2>&1 | tail -12",
+   "ctx": "75ms)\n\u2714 every Classics / Street / Sweet recipe has a 4K hero photo; Kevin's is labelled; Farmer keeps its plates (6.470875ms)\n\u2139 tests 24\n\u2139 suites 0\n\u2139 pass 24\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 4360.984542"
+  },
+  {
+   "cmd": "cd ~/workspace/wt/atlas-engine-app && npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; git stash -q &",
+   "ctx": "\u2139 tests 37\n\u2139 pass 37\n\u2139 fail 0\n\u2139 pass 9\n\u2139 fail 0\n test/ask.test.mjs    | 13 +++++++++++--\n tools/ask-bridge.mjs |  6 +++++-\n 2 files changed, 16 insertions(+), 3 deleti"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/lanes-kit-jarvis && npm test; echo \"exit=$?\"; git status --short | head -",
+   "ctx": " settles at 1 (0.164958ms)\n\u2714 trail points are the lane position dt ago (0.090125ms)\n\u2714 reduced motion seats lanes and never moves them (13.1195ms)\n\u2714 a failed lane is parked at the top of its ring; an away lane leaves an empty socket (1.835792ms)\n\u2714 planets are plain dots, not orbs: one orb group per orbit f"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 > ../t2.log; grep -E \"^\u2139",
+   "ctx": "\u2139 tests 124\n\u2139 pass 124\n\u2139 fail 0"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/gev-app-dreamloop && npm test > /Users/kvn/.hermes/profiles/tek/cache/scr",
+   "ctx": "exit=0\n8984bbec76cba0aa5c46b6acd833cbebf46485a6\n\u2139 tests 16396\n\u2139 pass 16390\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 6\n\u2139 tests 1\n\u2139 pass 1\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 tests 14\n\u2139 pass 14\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped "
+  },
+  {
+   "cmd": "npm run test 2>&1 | tail -7; cd apps/z0live-tv && /usr/bin/python3 -I test_views.py 2>&1 | tail -1; ",
+   "ctx": "\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 100.501333\nall passed\nfast ask -> haiku\ndeep ask -> fable\nplain research -> sonnet"
+  },
+  {
+   "cmd": "cd ~/workspace/wt/atlas-engine-tv-taste && npm run test 2>&1 | tail -12",
+   "ctx": "ers toward moved meters and names why (0.863959ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.195834ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 140.919"
+  },
+  {
+   "cmd": "cd ~/workspace/wt/atlas-engine-graph && npm test 2>&1 | grep -E '^(\u2716|\u2139 (pass|fail))'; cd ~/.hermes/p",
+   "ctx": "\u2139 pass 11\n\u2139 fail 0\nCHAINS scj-software\n   video:scj-canvas -> video:hb-film1 -> video:kf-film -> video:lv-glide-meta\n   video:scj-canvas -> video:kf-canvas "
+  },
+  {
+   "cmd": "npm run test",
+   "ctx": "teers toward moved meters and names why (2.437041ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.3075ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 138.262625"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/gev-cast-mobile && npm test > /Users/kvn/workspace/sandbox/tek/work/gev-f",
+   "ctx": "\u2139 tests 14438\n\u2139 pass 14432\n\u2139 fail 2\n\u2716 failing tests:\n\u2716 the committed camera traces are what the installed Cesium records (99.81125ms)\n\u2716 a pose measures heading, pitch and"
+  },
+  {
+   "cmd": "cd /Users/kvn/workspace/wt/tv-switch-1128 && npm run test 2>&1 | tail -8; cd apps/z0live-tv && for t",
+   "ctx": "\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 144.827625\ntest_views.py rc=1\ntest_lane_pool.py rc=0\ntest_textlayer.py rc=0"
+  }
+ ]
+}
