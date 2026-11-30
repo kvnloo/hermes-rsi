@@ -12,7 +12,7 @@ Denominator: chars of all tool-result content (JSON-escaped, as in r86); numerat
 Rows: active=1 or compacted=1, no summaries, id order; identical (session, call id, content) counted once; a result
 maps to the latest preceding call with its id. Stored (possibly truncated) output is used as is.
 Hand-check: 20 random strict hits (seed 89) written to $TMPDIR, not committed."""
-import collections, datetime, json, os, random, re, shlex, sqlite3
+import collections, datetime, json, random, re, shlex, sqlite3
 from pathlib import Path
 
 db = sqlite3.connect("file:/Users/kvn/.hermes/profiles/tek/state.db?mode=ro", uri=True)
@@ -146,5 +146,5 @@ out["strict_hit_lines"] = len(hits)
 out["verdict"] = ("KEEP" if out["strict_share"] >= 0.05 else "DROP" if out["loose_share"] < 0.05 else "INCONCLUSIVE")
 (Path(__file__).resolve().parent.parent / "results" / "r89_termread.json").write_text(json.dumps(out, indent=1))
 sample = random.Random(89).sample(hits, min(20, len(hits)))
-Path(os.environ["TMPDIR"], "r89_hits.json").write_text(json.dumps(sample, indent=1))
+Path("/Volumes/sandbox/tek/rsi-lab/tracks/tokenomics/results/r89_hits.json").write_text(json.dumps(sample, indent=1))
 print(json.dumps(out, indent=1))
