@@ -1,0 +1,28 @@
+{
+ "cut": 1796017143,
+ "base_rows": 714,
+ "base_sessions": 541,
+ "new_rows": 75,
+ "new_sessions": 59,
+ "new_only_sessions": 33,
+ "R": 0.06099815157116451,
+ "ci": [
+  0.041742286751361164,
+  0.0830188679245283
+ ],
+ "truth_n": 9,
+ "truth_124": 9,
+ "precision": 1.0,
+ "truth_exit_codes": {
+  "124": 9
+ },
+ "placebo": {
+  "in": 75,
+  "hi": 1,
+  "lo": 10
+ },
+ "follower_rows_in": 16,
+ "hours_base": 46.776448125375644,
+ "hours_union": 49.77440036435922,
+ "hours_new": 2.997952238983578
+}
