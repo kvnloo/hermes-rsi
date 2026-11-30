@@ -1,0 +1,344 @@
+{
+ "train": {
+  "N": 614.0,
+  "out": {
+   "none": 0.03908794788273615,
+   "same": 0.003257328990228013,
+   "rewrite": 0.43159609120521175,
+   "shift": 0.5260586319218241
+  },
+  "p_shift": 0.5260586319218241,
+  "ctrl_shift": 0.5141419057619674,
+  "diff": 0.011916726159856728,
+  "mix_cov": 1.0,
+  "ci_diff": [
+   -0.024378677368714262,
+   0.05244708730197965
+  ],
+  "ci_shift": [
+   0.48940413987138265,
+   0.5712071778140293
+  ],
+  "by_cls": {
+   "tool_timeout": {
+    "n": 352,
+    "none": 1,
+    "same": 0,
+    "rewrite": 197,
+    "shift": 154
+   },
+   "approval_timeout": {
+    "n": 262,
+    "none": 23,
+    "same": 2,
+    "rewrite": 68,
+    "shift": 169
+   }
+  },
+  "gap_h": {
+   "shift": {
+    "n": 323,
+    "sum_h": 75.74036480459903,
+    "median_s": 539.3227400779724
+   },
+   "rewrite": {
+    "n": 265,
+    "sum_h": 52.469766129983796,
+    "median_s": 186.8385410308838
+   },
+   "same": {
+    "n": 2,
+    "sum_h": 2.096654073331091,
+    "median_s": 3773.977331995964
+   },
+   "none": {
+    "n": 1,
+    "sum_h": 0.5099490927987629,
+    "median_s": 1835.8167340755463
+   }
+  },
+  "top_pairs": [
+   [
+    [
+     "other",
+     "search_files"
+    ],
+    21
+   ],
+   [
+    [
+     "execute_code",
+     "other"
+    ],
+    20
+   ],
+   [
+    [
+     "git",
+     "other"
+    ],
+    20
+   ],
+   [
+    [
+     "other",
+     "write_file"
+    ],
+    19
+   ],
+   [
+    [
+     "heredoc",
+     "other"
+    ],
+    18
+   ],
+   [
+    [
+     "other",
+     "net"
+    ],
+    17
+   ],
+   [
+    [
+     "other",
+     "tool_call"
+    ],
+    13
+   ],
+   [
+    [
+     "cp_mv_rm",
+     "other"
+    ],
+    11
+   ],
+   [
+    [
+     "net",
+     "other"
+    ],
+    11
+   ],
+   [
+    [
+     "other",
+     "read_file"
+    ],
+    9
+   ]
+  ],
+  "fail_shapes": [
+   [
+    "other",
+    364
+   ],
+   [
+    "execute_code",
+    58
+   ],
+   [
+    "heredoc",
+    56
+   ],
+   [
+    "git",
+    39
+   ],
+   [
+    "net",
+    32
+   ],
+   [
+    "cp_mv_rm",
+    28
+   ],
+   [
+    "pyscript",
+    20
+   ],
+   [
+    "tool_call",
+    9
+   ]
+  ]
+ },
+ "te": {
+  "N": 174.0,
+  "out": {
+   "none": 0.022988505747126436,
+   "same": 0.0,
+   "rewrite": 0.4367816091954023,
+   "shift": 0.5402298850574713
+  },
+  "p_shift": 0.5402298850574713,
+  "ctrl_shift": 0.6046489694558778,
+  "diff": -0.06441908439840649,
+  "mix_cov": 1.0,
+  "ci_diff": [
+   -0.1281087502810791,
+   0.009696099594675836
+  ],
+  "ci_shift": [
+   0.47176870202036425,
+   0.6183060109289618
+  ],
+  "by_cls": {
+   "tool_timeout": {
+    "n": 96,
+    "none": 0,
+    "same": 0,
+    "rewrite": 54,
+    "shift": 42
+   },
+   "approval_timeout": {
+    "n": 78,
+    "none": 4,
+    "same": 0,
+    "rewrite": 22,
+    "shift": 52
+   }
+  },
+  "gap_h": {
+   "rewrite": {
+    "n": 76,
+    "sum_h": 5.895315064854092,
+    "median_s": 185.14271104335785
+   },
+   "none": {
+    "n": 2,
+    "sum_h": 0.33612646725442674,
+    "median_s": 605.0276410579681
+   },
+   "shift": {
+    "n": 94,
+    "sum_h": 8.21800900015566,
+    "median_s": 185.19831037521362
+   }
+  },
+  "top_pairs": [
+   [
+    [
+     "other",
+     "search_files"
+    ],
+    12
+   ],
+   [
+    [
+     "other",
+     "git"
+    ],
+    8
+   ],
+   [
+    [
+     "other",
+     "skill_view"
+    ],
+    8
+   ],
+   [
+    [
+     "other",
+     "patch"
+    ],
+    5
+   ],
+   [
+    [
+     "other",
+     "read_file"
+    ],
+    5
+   ],
+   [
+    [
+     "other",
+     "kanban_comment"
+    ],
+    4
+   ],
+   [
+    [
+     "other",
+     "kanban_show"
+    ],
+    3
+   ],
+   [
+    [
+     "other",
+     "write_file"
+    ],
+    3
+   ],
+   [
+    [
+     "other",
+     "tool_call"
+    ],
+    3
+   ],
+   [
+    [
+     "other",
+     "kanban_heartbeat"
+    ],
+    2
+   ]
+  ],
+  "fail_shapes": [
+   [
+    "other",
+    135
+   ],
+   [
+    "heredoc",
+    9
+   ],
+   [
+    "git",
+    8
+   ],
+   [
+    "net",
+    5
+   ],
+   [
+    "pycmd",
+    3
+   ],
+   [
+    "execute_code",
+    3
+   ],
+   [
+    "tool_call",
+    3
+   ],
+   [
+    "pyscript",
+    3
+   ]
+  ]
+ },
+ "secondary_top1_cov_te": {
+  "n_te_shift": 94,
+  "cov": 0.2127659574468085,
+  "map": {
+   "pycmd": "other",
+   "cp_mv_rm": "other",
+   "skill_view": "other",
+   "heredoc": "other",
+   "execute_code": "other",
+   "git": "other",
+   "write_file": "other",
+   "other": "search_files",
+   "pyscript": "other",
+   "tool_call": "other",
+   "net": "other"
+  }
+ }
+}
