@@ -1,0 +1,109 @@
+{
+ "suppress": [
+  "<write_file>",
+  "bash",
+  "boat",
+  "cat",
+  "curl",
+  "echo",
+  "export",
+  "for",
+  "gh",
+  "grep",
+  "python",
+  "sed",
+  "sleep",
+  "ssh",
+  "tail"
+ ],
+ "ocut": 0.35624360364158253,
+ "te_cut": 0.33588255988842325,
+ "repro_term_false_fires": 2820,
+ "fires_before": 4796,
+ "fires_after": 3586,
+ "reduction": 0.2522935779816514,
+ "first_pos": 1109,
+ "recall_before": 0.6916140667267808,
+ "recall_after": 0.5644724977457168,
+ "precision_before": 0.23269391159299416,
+ "precision_after": 0.254601226993865,
+ "recall_loss": 0.127141568981064,
+ "verdict": "DROP",
+ "by_class": {
+  "execute_code_block": [
+   8,
+   8,
+   8
+  ],
+  "tool_timeout": [
+   96,
+   47,
+   35
+  ],
+  "leave_no_trace": [
+   92,
+   78,
+   70
+  ],
+  "heredoc_block": [
+   44,
+   28,
+   19
+  ],
+  "script_flag_block": [
+   21,
+   17,
+   10
+  ],
+  "recursive_delete_block": [
+   5,
+   4,
+   4
+  ],
+  "unresolved": [
+   206,
+   159,
+   156
+  ],
+  "live_guard": [
+   136,
+   113,
+   72
+  ],
+  "sysgraph_guard": [
+   115,
+   85,
+   78
+  ],
+  "disk_floor": [
+   10,
+   3,
+   2
+  ],
+  "approval_timeout": [
+   78,
+   48,
+   36
+  ],
+  "bg_wrapper": [
+   38,
+   32,
+   27
+  ],
+  "overwrite_refusal": [
+   28,
+   10,
+   0
+  ],
+  "timer_guard": [
+   35,
+   14,
+   9
+  ],
+  "kevin_header": [
+   197,
+   121,
+   100
+  ]
+ }
+}
