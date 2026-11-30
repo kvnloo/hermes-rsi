@@ -1,0 +1,171 @@
+{
+ "mode": "design",
+ "n": 450,
+ "sessions_rows": 164,
+ "v1_cov": 0.618,
+ "v2_cov": 0.764,
+ "v2_counts": {
+  "FAIL": 137,
+  "UNPARSED": 106,
+  "PASS": 207
+ },
+ "json_bad": 8,
+ "ceiling_all": 0.793,
+ "newly_parsed": 66,
+ "newly_eligible": 46,
+ "sessions_with_label": 134,
+ "first_not_pass_share": 0.485,
+ "excl_n": 30,
+ "handcheck": [
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "gine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.650542ms)\n\u2714 percentiles rank within the catalogue (0.072542ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.23025ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.519458ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.09625ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 97.392375"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/sandbox/wt/z0lanes-v03 && timeout 400 npm run test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)|not ok|Error\" | head -20; cd apps/z0l",
+   "tail": "\u2139 tests 5\n\u2139 pass 5\n\u2139 fail 0\ntest_views.py: all passed\ntest_textlayer.py: OK\ntest_idle_context.py: OK\ntest_lane_pool.py: OK\ntest_reqledger.py: all passed"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test 2>&1 | grep -E '\u2139 (tests|pass|fail)'; cd apps/z0live-tv && /usr/bin/python3 -I -m py_compile conductor.py && echo py_compile-ok",
+   "tail": "\u2139 tests 5\n\u2139 pass 5\n\u2139 fail 0\npy_compile-ok\n29\nFAIL\n  factory over the TV item/anim budget\n  only 78% of 389 chats match a workstream rule\nbuild-sh-syntax-ok"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/gca-e2e-army && TZ=UTC timeout 300 npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)|\u2716\" | head -6",
+   "tail": "\u2139 tests 31\n\u2139 pass 31\n\u2139 fail 0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/ice-orb && npm test; echo \"test exit=$?\"",
+   "tail": "hed, not raw (0.077292ms)\n\u2714 lanes: speed order, even spacing, tail length order, opaque dots count (0.266833ms)\n\u2714 busy lane swells its halo; split 0 hides the lane (0.153667ms)\n\u2714 bare entry has no lanes: requesting them throws, orb alone works (0.08025ms)\n\u2714 SVG output has the film palette (0.06225ms)\n\u2714 IceOrb class: state machine, smoothing, reduced motion (no DOM needed) (1.102666ms)\n\u2139 tests 13\n\u2139 suites 0\n\u2139 pass 13\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 122.326833\ntest exit=0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test 2>&1 | grep -E '^\u2139 (pass|fail)'; cd apps/z0live-tv && /usr/bin/python3 -I test_views.py 2>&1 | grep -v '^ok' | tail -5",
+   "tail": "\u2139 pass 5\n\u2139 fail 0\nFAIL\n  factory over the TV item/anim budget\n  only 56% of 329 chats match a workstream rule"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm test; /Users/kvn/workspace/sandbox/tek/tools/tvserve-venv/bin/python test_views.py; /Users/kvn/workspace/sandbox/tek/tools/tvserve-venv/",
+   "tail": "st/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (6.648667ms)\n\u2714 percentiles rank within the catalogue (0.1175ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.352584ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.957583ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.217375ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 113.321041\n\n[Command timed out after 30s]"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/keyconf-studio-glass/repo && npm test > $TMPDIR/test.txt 2>&1; echo rc=$?; tail -12 $TMPDIR/test.txt; npm run ver",
+   "tail": "rc=0\n\u2714 switch instances follow every 75% key center (2.916083ms)\n\u2714 UI theme tokens stay readable on chrome surfaces (0.865375ms)\n\u2714 studio mode keeps default chrome while stage follows palette (0.158375ms)\n\u2714 typing bridge accepts only known keyboard events and bounded sizing (0.59775ms)\n\u2139 tests 266\n\u2139 suites 0\n\u2139 pass 266\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 8595.637792\n\nPASS: theme mechanism regression confirmed"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/repos/atlas-engine-tv && npm run test",
+   "tail": "ine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.998208ms)\n\u2714 percentiles rank within the catalogue (0.106292ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.217417ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.6865ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.114542ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 108.945959"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/repos/atlas-engine-tv && npm run test 2>&1 | tail -8; cd apps/z0live-tv && node shots/views.mjs http://127.0.0.1:879",
+   "tail": "\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 96.382792\nfactory     822 items   515.6 ms build fits | the factory\npage errors: none"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "engine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.456584ms)\n\u2714 percentiles rank within the catalogue (0.098042ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.19ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.672917ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.11025ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 102.466208"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd ~/workspace/wt/home-avq-speed && /opt/homebrew/bin/python3 -m unittest discover -s tests -t . > $TMPDIR/ut.log 2>&1; echo rc=$?; tail -4 ",
+   "tail": "rc=1\n                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py\", line 341, in discover\n    raise ImportError('Start directory is not importable: %r' % start_dir)\nImportError: Start directory is not importable: '/Users/kvn/workspace/sandbox/wt/home-avq-speed/tests'"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/atlas-engine-tv-taste && npm run test 2>&1 | tail -12",
+   "tail": "\u2714 percentiles rank within the catalogue (0.089375ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.178666ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.863959ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.195834ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 140.919"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/atlas-engine-graph && npm test 2>&1 | grep -E '^(\u2716|\u2139 (pass|fail))'; cd ~/.hermes/profiles/tek/cache/scratch/graph-real && ",
+   "tail": "\u2139 pass 11\n\u2139 fail 0\nCHAINS scj-software\n   video:scj-canvas -> video:hb-film1 -> video:kf-film -> video:lv-glide-meta\n   video:scj-canvas -> video:kf-canvas -> video:kf-film -> video:lv-glide-meta\n   video:scj-canvas -> video:kf-canvas -> plugin:z0live -> product:z0live-stack\n   video:scj-canvas -> video:kf-canvas -> plugin:z0live -> product:hermes-agent\n\nROUTE scjohnson -> hermes-agent"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/sandbox/wt/atlas-engine-app && npm test 2>&1 | grep -E '^\u2139 (pass|fail)'; git status --short; gh pr list -R kvnloo/atlas-engin",
+   "tail": "\t2026-11-27T01:21:03Z\n3\tTaste atlas view + voice routing + Taste Atlas native app project\tfeat/z0live-tv-taste\tMERGED\t2026-11-27T01:11:02Z\n2\tcore: typed entity graph (rollup, lens, lineage, route)\tfeat/entity-graph\tOPEN\t2026-11-27T00:53:13Z\n4\tBoardy \u2192 research \u2192 Frappe CRM workflow (+ Cengage / Chris DiPesa)\tfeat/boardy-pipeline\tDRAFT\t2026-11-24T17:34:24Z\n2\tSeed Naperville SBO research vault, evidence CRM and six playable demo prototypes\tfeat/naperville-sbo-research-crm\tOPEN\t2026-10-20T04:29:33Z"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test 2>&1 | tail -7; cd apps/z0live-tv && /usr/bin/python3 -I test_views.py 2>&1 | tail -1; Z0LIVE_CONDUCTOR=$TMPDIR/condtest /usr/b",
+   "tail": "\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 100.501333\nall passed\nfast ask -> haiku\ndeep ask -> fable\nplain research -> sonnet"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "npm run test",
+   "tail": "     at Test.start (node:internal/test_runner/test:1262:17)\n      at node:internal/test_runner/test:1903:71\n      at node:internal/per_context/primordials:505:82\n      at new Promise (<anonymous>)\n      at new SafePromise (node:internal/per_context/primordials:479:3)\n      at node:internal/per_context/primordials:505:9\n      at Array.map (<anonymous>) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 2025,\n    expected: 2026,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/lanes-kit-jarvis && npm run test",
+   "tail": "8.305208ms)\n\u2714 privacy: scenario text carries no personal or client names (0.123666ms)\n\u2714 renderLanesPanel is deterministic across calls (18.494125ms)\n\u2714 dist bundle renders the same bytes as src (11.99475ms)\n\u2714 demo moments match the committed snapshots (7.382625ms)\n\u2714 the demo tells the whole story (3.107625ms)\n\u2714 store stamps spin-up and word times on its clock and derives the call state (1.35875ms)\n\u2139 tests 72\n\u2139 suites 0\n\u2139 pass 72\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 291.570083"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/gev-preview && timeout 580 npm test > /Users/kvn/workspace/sandbox/tek/work/gev-factory/native-dpr/unit-preview-m",
+   "tail": "rc=1\n\u2139 fail 2\n\u2139 pass 16427\n\u2139 tests 16435\n\u2716 failing tests:\n\u2716 the small surfaces hand-write no Material glyph; each is a UiIcon (0.296791ms)\n\u2716 the small surfaces hand-write no button; each is a kit button (1.329958ms)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "e it came from (0.351708ms)\n\u2714 rollup of a business holds its site, and its site's plugin is upstream (0.072417ms)\n\u2714 chains: a film's lineage reads back to the first demo, longest story first, no prefixes (0.187833ms)\n\u2714 lens: neighbours grouped by relation, a few greyed second-hop items, the rest hidden (0.138ms)\n\u2714 route ties two entities together with evidence, and say() reads it out (0.126375ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 101.163458"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/keyconf-studio-glass/repo && npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"",
+   "tail": "\u2139 tests 266\n\u2139 pass 266\n\u2139 fail 0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ngine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.195ms)\n\u2714 percentiles rank within the catalogue (0.077583ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.168584ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.510208ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.081916ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 94.715167"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/.hermes/profiles/tek/cache/scratch/taste-audit/atlas-engine && npm test 2>&1 | grep -E '^\u2139 (tests|pass|fail)' | tr '\\n' ' '; e",
+   "tail": "ry): resurface reads the ask ledger; project rules sort 92% of chats\n421d452 2026-11-25 10:53:39 -0600 feat(views): factory view - every bot's chats on one event trace, projects, where time went, ranked resurface list of dropped work; conductor routes 'factory/everything/event trace/what's abandoned' to it\n5f24628 2026-11-20 23:05:39 -0600 z0live TV v0: 10-foot constellation of services, lanes, calls and artifacts on atlas-engine core, stdlib server with propose-only lane presets, Tizen launcher"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm test",
+   "tail": "op (8.4015ms)\n\u2714 privacy: scenario text carries no personal or client names (0.131875ms)\n\u2714 renderLanesPanel is deterministic across calls (19.539459ms)\n\u2714 dist bundle renders the same bytes as src (15.133041ms)\n\u2714 demo moments match the committed snapshots (8.78525ms)\n\u2714 the demo tells the whole story (3.265375ms)\n\u2714 store stamps spin-up and word times on its clock and derives the call state (1.294666ms)\n\u2139 tests 84\n\u2139 suites 0\n\u2139 pass 84\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 774.486"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm test",
+   "tail": "> orb@1.0.0 test\n> node --test\n\n\u2714 a lane buds from the surface, pinches off, then follows the same path back (0.44775ms)\n\u2714 capacity is bounded; reversing a transition does not reset its pose (0.277792ms)\n\u2714 reduced motion settles each lane immediately without a bulge (0.419125ms)\n\u2714 semantic reactions use existing event names and reject unknown cues (0.057083ms)\n\u2139 tests 4\n\u2139 suites 0\n\u2139 pass 4\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 105.966166"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/atlas-engine-graph && npm test 2>&1 | tail -40",
+   "tail": " it came from (0.313208ms)\n\u2714 rollup of a business holds its site, and its site's plugin is upstream (0.0715ms)\n\u2714 chains: a film's lineage reads back to the first demo, longest story first, no prefixes (0.137042ms)\n\u2714 lens: neighbours grouped by relation, a few greyed second-hop items, the rest hidden (0.135375ms)\n\u2714 route ties two entities together with evidence, and say() reads it out (0.127166ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 100.478375"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/gev-preview && npm test > $TMPDIR/b2/npm-test-preview.log 2>&1; echo rc=$?; grep -n \"\u2139 tests\\|\u2139 pass\\|\u2139 fail\" $TM",
+   "tail": "rc=0\n19947:\u2139 tests 16445\n19949:\u2139 pass 16439\n19950:\u2139 fail 0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "TZ=UTC npm run test 2>&1 | tail -9",
+   "tail": "\u2714 public-safe world graph (1.444792ms)\n\u2139 tests 127\n\u2139 suites 32\n\u2139 pass 127\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 13752.927292"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ne@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (4.821042ms)\n\u2714 percentiles rank within the catalogue (0.066042ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.155125ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.504208ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.081292ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 81.863166"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ne@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.317292ms)\n\u2714 percentiles rank within the catalogue (0.081834ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.176292ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.70625ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.133375ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 103.664042"
+  }
+ ]
+}

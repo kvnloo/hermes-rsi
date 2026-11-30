@@ -1,0 +1,171 @@
+{
+ "mode": "score",
+ "n": 384,
+ "sessions_rows": 165,
+ "v1_cov": 0.646,
+ "v2_cov": 0.786,
+ "v2_counts": {
+  "FAIL": 109,
+  "PASS": 193,
+  "UNPARSED": 82
+ },
+ "json_bad": 5,
+ "ceiling_all": 0.793,
+ "newly_parsed": 54,
+ "newly_eligible": 45,
+ "sessions_with_label": 141,
+ "first_not_pass_share": 0.397,
+ "excl_n": 30,
+ "handcheck": [
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ne@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.929584ms)\n\u2714 percentiles rank within the catalogue (0.120125ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.222333ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.736666ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.11275ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 104.016125"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/sandbox/wt/z0lanes-v03 && npm run test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; ~/workspace/sandbox/tek/tools/tvserve-venv/bin/",
+   "tail": "\u2139 tests 5\n\u2139 pass 5\n\u2139 fail 0\ncompile ok\nb4d73ad feat(z0live-tv 0.4.0): remote focus: Down leaves the page tabs into the page (views list focus regions in \"nav\"), Left/Right move within a row, OK opens the focused item, Back returns; ask page browses every ask (events.jsonl history + live state, outcome per ask, kanban proof resolved) and OK opens askd: one ask's outcome, lanes and cards, ledger proof (Kevin 11-28: \"click down to select the Ask ... see the lanes for each ask\")"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/atlas-engine-app && npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; git stash -q && node --test test/ask.test.mjs 2>&1 | g",
+   "tail": "\u2139 tests 37\n\u2139 pass 37\n\u2139 fail 0\n\u2139 pass 9\n\u2139 fail 0\n test/ask.test.mjs    | 13 +++++++++++--\n tools/ask-bridge.mjs |  6 +++++-\n 2 files changed, 16 insertions(+), 3 deletions(-)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "e@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (6.957709ms)\n\u2714 percentiles rank within the catalogue (0.087292ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.186416ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.764958ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.230875ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 140.349833"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ngine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.138958ms)\n\u2714 percentiles rank within the catalogue (0.069292ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.182ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.527042ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.104125ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 92.799917"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/aodl-ephemeral && npm run test 2>&1 | grep -E '^\u2139 (tests|pass|fail|skipped)'; echo \"exit=${PIPESTATUS[0]}\"; git s",
+   "tail": "\n0d63170 feat(z0live-tv ephemeral): AODL contract on the live-call screen: orchestration card draws the contract's AODL topology silhouette (aodl-views TopologyGlyph port, encodings read as data) lit by lane state; AODL dream rounds as lettered picks\n0d63170 feat(z0live-tv ephemeral): AODL contract on the live-call screen: orchestration card draws the contract's AODL topology silhouette (aodl-views TopologyGlyph port, encodings read as data) lit by lane state; AODL dream rounds as lettered picks"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/tv-switch-1128 && npm run test 2>&1 | tail -8; cd apps/z0live-tv && for t in test_views.py test_lane_pool.py test",
+   "tail": "\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 144.827625\ntest_views.py rc=1\ntest_lane_pool.py rc=0\ntest_textlayer.py rc=0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/cookbook-github-auth && npm test 2>&1 | grep -E '^\u2139 (tests|pass|fail)|\u2716' | head; git add -A server test && git -c",
+   "tail": "\u2139 tests 18\n\u2139 pass 18\n\u2139 fail 0\nremote:      https://github.com/kvnloo/cookbook/pull/new/feat/github-auth        \nremote: \nb78451a Sign in with GitHub: GitHub App manifest setup, sessions, repo-backed kitchens (gh:<login>), share links, co-editors, designs; fake GitHub + tests"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm test > /Users/kvn/workspace/sandbox/tek/scratch/bakeoff/npm-test-2cee6de1a.log 2>&1; echo rc=$?; grep -E \"^\u2139 (tests|pass|fail)\" /Users/k",
+   "tail": "rc=0\n\u2139 tests 16405\n\u2139 pass 16399\n\u2139 fail 0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm test",
+   "tail": " shared-host source and bounded Radio text live (4648.278625ms)\n\u2714 steady moving-source frames stay in budget with the bounded submarine-cable reference cohort (1091.620584ms)\n\u2714 steady moving-source frames stay in budget with the air-quality station cohort live (818.953167ms)\n\u2714 steady moving-source frames stay in budget with the Dense detection lane active over 5,000 observations (5086.279833ms)\n\u2139 tests 14\n\u2139 suites 0\n\u2139 pass 14\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 42973.404791"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/sandbox/wt/z0lanes-v03 && npm run test 2>&1 | tail -8; cd apps/z0live-tv && P=~/workspace/sandbox/tek/tools/tvserve-venv/bin/",
+   "tail": "\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 110.277\ntest_views.py: all passed\ntest_reqledger.py: all passed\ntest_textlayer.py: OK"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/repos/cookbook && npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\" && git commit -qam \"shared atlas: xmlns (drawable as image), label",
+   "tail": "\u2139 pass 7\n\u2139 fail 0\naf7f5ef shared atlas: xmlns (drawable as image), labelScale, skip crowded ring-2/3 labels (minLabelGap)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ive (0.37425ms)\n\u2714 sortItems: nulls last both ways, stable ties, zero is a value (0.690333ms)\n\u2714 a throwing value() reads as empty instead of breaking the table (0.108292ms)\n\u2714 groupItems keeps the ring order, counts rows, sends unknown groups last (0.125792ms)\n\u2714 nextSort flips the same column, numbers start high (0.084875ms)\n\u2714 portfolioModel: filtered items in, grouped sorted cells out (0.173209ms)\n\u2139 tests 37\n\u2139 suites 0\n\u2139 pass 37\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 661.896458"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/sandbox/wt/atlas-engine-app && timeout 200 npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)|\u2716\" | head -5; timeout 280 n",
+   "tail": "\u2139 tests 37\n\u2139 pass 37\n\u2139 fail 0\n# briefing e2e pass 40 fail 0\n# e2e pass 32 fail 0"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd ~/workspace/wt/ctx-r15/voice-adapter && R15_BLIND_RAW=~/.local/share/z0live/research/evidence/C1-ctx-compress-r15/blind_raw ~/workspace/s",
+   "tail": "/bin/bash: line 6: /tmp/..//Users/kvn/.hermes/profiles/tek/cache/scratch/r15t.log: No such file or directory\nrc=1\ngrep: /Users/kvn/.hermes/profiles/tek/cache/scratch/r15t.log: No such file or directory"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "gine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (4.844792ms)\n\u2714 percentiles rank within the catalogue (0.0975ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.159917ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.560167ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.104667ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 88.444792"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 > ../t2.log; grep -E \"^\u2139 (tests|pass|fail)\" ../t2.log; grep -A20",
+   "tail": "\u2139 tests 124\n\u2139 pass 124\n\u2139 fail 0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/lanes-kit && npm test 2>&1 | tail -8; ls ~/Library/Caches/ms-playwright/chromium_headless_shell-1255/*/; node -e ",
+   "tail": "nd_resources.pak\nheadless_lib_data.pak\nheadless_lib_strings.pak\nicudtl.dat\nlibEGL.dylib\nlibGLESv2.dylib\nlibvk_swiftshader.dylib\nlibvulkan.dylib\nresources\nv8_context_snapshot.arm64.bin\nvk_swiftshader_icd.json\n[\n  'MODE_DRAWS',\n  'MODE_FRAMES',\n  'STATE_TO_MODE',\n  'finalizeFrame',\n  'makeProj',\n  'paint',\n  'paintFrame',\n  'paintLines',\n  'radiusScale',\n  'resolvePreset'\n]\n1.82 0 138 {\"x\":34.74290137973906,\"y\":34.00762938982415,\"z\":-0.9915741958718958,\"r\":0.3,\"white\":0.6177250328854118} undefined"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "(8.62775ms)\n\u2714 privacy: scenario text carries no personal or client names (0.139334ms)\n\u2714 renderLanesPanel is deterministic across calls (16.434166ms)\n\u2714 dist bundle renders the same bytes as src (11.363334ms)\n\u2714 demo moments match the committed snapshots (7.314583ms)\n\u2714 the demo tells the whole story (3.025458ms)\n\u2714 store stamps spin-up and word times on its clock and derives the call state (1.088541ms)\n\u2139 tests 76\n\u2139 suites 0\n\u2139 pass 76\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 687.4225"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; git add -A; git commit -q -m \"",
+   "tail": "\u2139 tests 122\n\u2139 pass 122\n\u2139 fail 0\n6d424ca60825bcb4066a48692bcf10e41797621e\n6ea4c790c06a04e82efa808dd2fd315a689442e4\nremote:      https://github.com/kvnloo/gh-contrib-archive/pull/new/fix/pages-inventory-pins-budget        \nremote:"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/sandbox/wt/atlas-engine-app && timeout 200 npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\"; timeout 280 node test/e2e/brief",
+   "tail": "\u2139 pass 37\n\u2139 fail 0\n# briefing e2e pass 40 fail 0\n# e2e pass 32 fail 0\n/usr/lib/git-core/git-credential-libsecret store: /usr/lib/git-core/git-credential-libsecret: No such file or directory\n295d6a33a50ce04d2e14b2d1847ca63df2a9b5a9\trefs/heads/feat/app-shell"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/repos/cookbook && npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\"; npx vite build 2>&1 | grep -E \"built in|error\" ; git tag book-r20",
+   "tail": "\u2139 pass 24\n\u2139 fail 0\n\u2713 built in 1.56s\n200\ncheckpoint-10.jpg\ncheckpoint-15.jpg\ncheckpoint-20.jpg\nfinal.jpg\nphotos-classics.jpg\nphotos-kitchen.jpg\nphotos-street.jpg\nphotos-sweet.jpg\ntargets-r00.jpg"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 > ../t2.log; grep -E \"^\u2139 (tests|pass|fail)\" ../t2.log; grep -A20",
+   "tail": "ts:152:3\n\u2716 restarts the authored walk when totalCount changes mid-scan, keeping the stable-count rule (186.739167ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n    actual: 5,\n    expected: 4,\ntest at tests/public-collector-resilience.test.ts:87:3\n\u2716 preserves authenticated GraphQL, retries 502, and accepts public bot/deleted-author rows (1147.001334ms)\n  AssertionError [ERR_ASSERTION]: a transient HTTP 502 must consume one extra request\n    actual: 6,\n    expected: 5,"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/sandbox/wt/atlas-engine-app && timeout 200 npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)|\u2716\" | head -5; timeout 280 n",
+   "tail": "\u2139 tests 37\n\u2139 pass 37\n\u2139 fail 0\n# briefing e2e pass 40 fail 0\n# e2e pass 32 fail 0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ne@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.102458ms)\n\u2714 percentiles rank within the catalogue (0.066042ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.160959ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.552792ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.098917ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 92.281125"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "e@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.490916ms)\n\u2714 percentiles rank within the catalogue (0.147542ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.248125ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.898625ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.168667ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 104.997084"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/sandbox/wt/atlas-engine-app && timeout 200 npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\"; timeout 280 node test/e2e/brief",
+   "tail": "\u2139 pass 37\n\u2139 fail 0\n# briefing e2e pass 40 fail 0\n# e2e pass 32 fail 0\n/usr/lib/git-core/git-credential-libsecret store: /usr/lib/git-core/git-credential-libsecret: No such file or directory\n295d6a33a50ce04d2e14b2d1847ca63df2a9b5a9\trefs/heads/feat/app-shell"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 > ../t2.log; grep -E \"^\u2139 (pass|fail)\" ../t2.log; grep -A6 \"^\u2716 fa",
+   "tail": ".test.ts:52:3\n\u2716 downshifts a persistently failing large GraphQL connection page without losing coverage (4240.34075ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n    actual: false,\n    expected: true,\ntest at tests/public-collector-resilience.test.ts:87:3\n\u2716 preserves authenticated GraphQL, retries 502, and accepts public bot/deleted-author rows (1139.3235ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n    actual: false,\n    expected: true,"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test; git diff --check",
+   "tail": "ne@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (6.506417ms)\n\u2714 percentiles rank within the catalogue (0.123542ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.235209ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.778209ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.27575ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 119.902625"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "npm run test",
+   "tail": "ine@0.1.0 test\n> node --test test/*.test.mjs\n\n\u2714 generic items lay out under any path; leaves keep ids so lenses morph (5.59075ms)\n\u2714 percentiles rank within the catalogue (0.075333ms)\n\u2714 neighbours blend scorers, renormalise nulls, and state reasons (0.176375ms)\n\u2714 tuneMatch steers toward moved meters and names why (0.689583ms)\n\u2714 colour ramps quantise and motion envelopes peak on the event (0.11575ms)\n\u2139 tests 5\n\u2139 suites 0\n\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 104.676417"
+  }
+ ]
+}
