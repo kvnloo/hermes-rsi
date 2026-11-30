@@ -1,0 +1,6 @@
+# r76 prereg (written before any score or fire-conditioned number)
+Hypothesis: on the frozen test split `te` (toolfail_rows, started >= cutoff, ts <= until; 11-28..29, heavy gating), the false fires of the frozen r61 tfidf-LR at the te 0.90 score quantile (fire rate 10% by construction) among terminal cls-None rows are disproportionately gated-then-approved calls (result JSON key `approval`).
+Instrument check (r76_check.py, counts only): marker exists from 11-18 tek / 11-19 poteto / 11-25 pc, te covers 11-28..29 so all known. te terminal cls-None 19705, joined 19476, marked 920; max S_f ~0.47 so bar 0.30 reachable. No overlap with r73 fresh (min ts after `until`). JSON parse fails (non-JSON content) count as M=False; active=0 rows join too (no active filter, r75 used active=1).
+Primary: S_f = marked share among false fires F (terminal, cls None, score>=cut) ; S_b share among non-fired. KEEP: S_f>=0.30 and S_f/S_b>=2. DROP: S_f<=0.10. else INCONCLUSIVE. Session-bootstrap CI reported.
+Secondary (no bar): fire rate among marked vs unmarked; marker split smart-auto vs user-approved.
+Caveats stated up front: the same command pattern drives both the marker and approval_timeout positives, so lift is partly mechanical; S_f carries the verdict. Gating mostly gone since 11-29 (r75), so any KEEP is a retrospective label-noise diagnosis, not a PROPOSAL.
