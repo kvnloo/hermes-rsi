@@ -1,0 +1,242 @@
+{
+ "cut": 1796015367.0,
+ "rows": 834,
+ "sessions": 329,
+ "p82_pairs": 69,
+ "red_first": 105,
+ "counts": {
+  "none": 36,
+  "same": 37,
+  "other": 32
+ },
+ "share_same": 0.352,
+ "ci": [
+  0.257,
+  0.448
+ ],
+ "gap_ge2_share": 0.351,
+ "gap_hist": {
+  "1": 24,
+  "2": 8,
+  "3": 3,
+  "4": 1,
+  "5": 1
+ },
+ "minutes_q25_50_75": [
+  0.29,
+  0.54,
+  1.7
+ ],
+ "nonsame_n": 68,
+ "nonsame_after_le2": 1,
+ "none_after_le2": 1,
+ "unp_same_no_same": 5,
+ "pool": 54,
+ "decisions_rows_fired_firedsessions": [
+  191,
+  24,
+  24
+ ],
+ "handcheck": [
+  {
+   "cat": "other",
+   "gap": 2,
+   "red_key": "('unittest', '/Users/kvn/workspace/wt/intel-c56/voice-adapter', frozenset({'.', 'discover'}), frozenset())",
+   "g_key": "('unittest', '/Users/kvn/workspace/wt/intel-c56/voice-adapter', frozenset({'test_tiers_snapshot_compress', 'test_brief_compress'}), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/intel-c56/voice-adapter; .venv/bin/python -m unittest discover -s . -p 'test_*.py' 2>&1 | tail -15",
+   "green": "cd /Users/kvn/workspace/wt/intel-c56/voice-adapter; .venv/bin/python -m unittest test_brief_compress test_tiers_snapshot_compress 2>&1 | tail -3; rm .venv; cd ..; git add -A; git commit -qm \"Fix lane-request test for in-snapshot compression; bench fixture from PR #154\"; git push -q origin exp/intel-",
+   "red_tail": "reply reply reply reply reply reply reply reply reply end119'\n\n----------------------------------------------------------------------\nRan 380 tests in 91.807s\n\nFAILED (failures=2, errors=1, skipped=2)",
+   "g_tail": "h event listen --resource https://github.com/kvnloo/z0live/pull/181 --event com.github.pull_request.review.submitted.v1,com.github.pull_request.state.changed.v1"
+  },
+  {
+   "cat": "same",
+   "gap": 1,
+   "red_key": "('unittest', '~/workspace/wt/z0live-ctx-r12/voice-adapter', frozenset({'test_ctx_compress_r12'}), frozenset())",
+   "g_key": "('unittest', '~/workspace/wt/z0live-ctx-r12/voice-adapter', frozenset({'test_ctx_compress_r12'}), frozenset())",
+   "red": "cd ~/workspace/wt/z0live-ctx-r12/voice-adapter && /Users/kvn/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unittest test_ctx_compress_r12 2>&1 | tail -40",
+   "green": "cd ~/workspace/wt/z0live-ctx-r12/voice-adapter && /Users/kvn/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unittest test_ctx_compress_r12 2>&1 | tail -4; mkdir -p ~/.local/share/z0live/research/evidence/C1-ctx-compress-r12 && E=~/.local/share/z0live/research/evidence/C1-ctx-compre",
+   "red_tail": "^^^^^^^\nAssertionError: 'G6_no_new_invented_present' not found in ['G1_r12_fm_loss']\n\n----------------------------------------------------------------------\nRan 20 tests in 0.018s\n\nFAILED (failures=1)",
+   "g_tail": "2,\n   \"items\": {\n    \"a_old\": \"ABSENT\",\n    \"b_old\": \"CURRENT\",\n    \"c_old\": \"CURRENT\",\n    \"d_old\": \"CURRENT\",\n    \"e1\": \"CURRENT\",\n    \"e2\": \"CURRENT\",\n    \"f"
+  },
+  {
+   "cat": "same",
+   "gap": 1,
+   "red_key": "('npm test', '~/workspace/repos/cookbook', frozenset(), frozenset())",
+   "g_key": "('npm test', '~/workspace/repos/cookbook', frozenset(), frozenset())",
+   "red": "cd ~/workspace/repos/cookbook && npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\"; npx vite build 2>&1 | grep -E \"built|error\" ; git add -A && git -c user.name=\"Kevin Rajan\" -c user.email=\"7121943+kvnloo@users.noreply.github.com\" commit -qm \"r01: v1 Hardcover, v2 Reading Room, v3 Kitchen Counter functional ",
+   "green": "cd ~/workspace/repos/cookbook && npm test 2>&1 | grep -E \"^\u2139 (pass|fail)\" && git commit -qam \"shared atlas: xmlns (drawable as image), labelScale, skip crowded ring-2/3 labels (minLabelGap)\" && git push -q origin main 2>&1 | grep -v libsecret; git log --oneline | head -1",
+   "red_tail": "/kvn/workspace/sandbox/wt/cookbook-dream-v1 e5ffa82 [dream/v1]\n/Users/kvn/workspace/sandbox/wt/cookbook-dream-v2 e5ffa82 [dream/v2]\n/Users/kvn/workspace/sandbox/wt/cookbook-dream-v3 e5ffa82 [dream/v3]",
+   "g_tail": "\u2139 pass 7\n\u2139 fail 0\naf7f5ef shared atlas: xmlns (drawable as image), labelScale, skip crowded ring-2/3 labels (minLabelGap)"
+  },
+  {
+   "cat": "same",
+   "gap": 4,
+   "red_key": "('unittest', '/Users/kvn/workspace/repos/hermes-limitless', frozenset({'tests', 'discover'}), frozenset())",
+   "g_key": "('unittest', '/Users/kvn/workspace/repos/hermes-limitless', frozenset({'tests', 'discover'}), frozenset())",
+   "red": "cd /Users/kvn/workspace/repos/hermes-limitless; python3 -m unittest discover -s tests -q 2>&1 | tail -30",
+   "green": "cd /Users/kvn/workspace/repos/hermes-limitless; python3 -m unittest discover -s tests -q > /Users/kvn/workspace/sandbox/tek/scratch/limitless/suite27.txt 2>&1; echo rc=$?; tail -4 /Users/kvn/workspace/sandbox/tek/scratch/limitless/suite27.txt",
+   "red_tail": "the way']\n+ ['habit: on the way', 'Ideas recorded this week: two, some triaged.']\n\n----------------------------------------------------------------------\nRan 2123 tests in 47.667s\n\nFAILED (failures=1)",
+   "g_tail": "rc=0\n----------------------------------------------------------------------\nRan 2124 tests in 46.607s\n\nOK"
+  },
+  {
+   "cat": "same",
+   "gap": 3,
+   "red_key": "('unittest', '~/workspace/wt/z0live-ctx-c1/voice-adapter', frozenset({'test_brief_compress', 'test_ctx_compress_eval'}), frozenset())",
+   "g_key": "('unittest', '~/workspace/wt/z0live-ctx-c1/voice-adapter', frozenset({'test_brief_compress', 'test_ctx_compress_eval'}), frozenset())",
+   "red": "cd ~/workspace/wt/z0live-ctx-c1/voice-adapter && ~/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unittest -v test_ctx_compress_eval test_brief_compress 2>&1 | tail -25",
+   "green": "cd ~/workspace/wt/z0live-ctx-c1/voice-adapter && ~/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unittest test_ctx_compress_eval test_brief_compress; echo rc=$?",
+   "red_tail": "ring element 0:\n'KEEP'\n'REVERT'\n\n- ('KEEP', 6)\n?   ^  ^\n\n+ ('REVERT', 6)\n?   ^ + ^^\n\n\n----------------------------------------------------------------------\nRan 18 tests in 0.003s\n\nFAILED (failures=1)",
+   "g_tail": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.003s\n\nOK\nrc=0"
+  },
+  {
+   "cat": "same",
+   "gap": 2,
+   "red_key": "('pytest', '~/workspace/wt/home-skill-sync', frozenset({'tests/test_skill_lint.py', 'tests/test_skill_sync.py'}), frozenset())",
+   "g_key": "('pytest', '~/workspace/wt/home-skill-sync', frozenset({'tests/test_skill_lint.py', 'tests/test_skill_sync.py'}), frozenset())",
+   "red": "cd ~/workspace/wt/home-skill-sync && ~/.local/share/home-tools/venv/bin/python -m pytest -q -p no:cacheprovider tests/test_skill_sync.py tests/test_skill_lint.py 2>&1 | tail -30",
+   "green": "cd ~/workspace/wt/home-skill-sync && ~/.local/share/home-tools/venv/bin/python -m pytest -q -p no:cacheprovider tests/test_skill_sync.py tests/test_skill_lint.py 2>&1 | grep -E 'Error|assert|passed|failed|^E ' | head -30",
+   "red_tail": "_never_deletes\nFAILED tests/test_skill_sync.py::test_conflict_opens_pr_and_leaves_main_alone\nFAILED tests/test_skill_sync.py::test_dirty_worktree_is_refused - assert 1 == 0\n6 failed, 5 passed in 1.70s",
+   "g_tail": "11 passed in 3.25s"
+  },
+  {
+   "cat": "same",
+   "gap": 2,
+   "red_key": "('pytest', '/Users/kvn/workspace/wt/warp-adduck/services/ad-duck', frozenset(), frozenset())",
+   "g_key": "('pytest', '/Users/kvn/workspace/wt/warp-adduck/services/ad-duck', frozenset(), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/warp-adduck/services/ad-duck && ~/.hermes/profiles/tek/cache/scratch/adduck-venv/bin/python -m pytest -q -p no:cacheprovider 2>&1 | tail -30",
+   "green": "cd /Users/kvn/workspace/wt/warp-adduck/services/ad-duck && ~/.hermes/profiles/tek/cache/scratch/adduck-venv/bin/python -m pytest -q -p no:cacheprovider; echo exit=$?; ~/.hermes/profiles/tek/cache/scratch/adduck-venv/bin/python tools/gate_static.py; echo exit=$?; rsync -a --delete --exclude __pycache",
+   "red_tail": "=========\nFAILED tests/test_core.py::test_duck_needs_dwell_and_restore_is_faster - Asse...\nFAILED tests/test_core.py::test_duck_compensation_measures_drop - assert 0.0 ...\n2 failed, 29 passed in 0.12s",
+   "g_tail": "buffer.py']\ngate_static: PASS\nexit=0\n...............................                                          [100%]\n31 passed in 0.21s\nexit=0\ngate_static: PASS"
+  },
+  {
+   "cat": "other",
+   "gap": 1,
+   "red_key": "('unittest', '/Users/kvn/.hermes/kanban/workspaces/t_2fce8066/tv/apps/z0live-tv', frozenset({'discover'}), frozenset())",
+   "g_key": "('unittest', '/Users/kvn/.hermes/kanban/workspaces/t_2fce8066/tv/apps/z0live-tv', frozenset({'test_stats'}), frozenset())",
+   "red": "python3 -m unittest discover; git log -2 --oneline; git diff HEAD^ --stat",
+   "green": "python3 -m unittest test_stats && git add views/stats.py && git commit --amend --no-edit && git branch feat/tv-stats-parity HEAD",
+   "red_tail": "hlight the result\")\n apps/z0live-tv/test_stats.py  | 140 +++++++++\n apps/z0live-tv/views/stats.py | 704 +++++++++++++++++++++++++++++-------------\n 2 files changed, 625 insertions(+), 219 deletions(-)",
+   "g_tail": " pages to native TV\n Date: Sat Nov 28 15:02:14 2026 -0600\n 2 files changed, 625 insertions(+), 219 deletions(-)\n create mode 100644 apps/z0live-tv/test_stats.py"
+  },
+  {
+   "cat": "same",
+   "gap": 2,
+   "red_key": "('pytest', '/Users/kvn/.hermes/kanban/workspaces/t_3d7a4f54/warp/services/ad-duck', frozenset({'tests/test_real_clips.py'}), frozenset())",
+   "g_key": "('pytest', '/Users/kvn/.hermes/kanban/workspaces/t_3d7a4f54/warp/services/ad-duck', frozenset({'tests/test_real_clips.py'}), frozenset())",
+   "red": "cd /Users/kvn/.hermes/kanban/workspaces/t_3d7a4f54/warp/services/ad-duck && ../../../venv/bin/python -m pytest -q tests/test_real_clips.py 2>&1 | tail -5",
+   "green": "cd /Users/kvn/.hermes/kanban/workspaces/t_3d7a4f54/warp/services/ad-duck && ../../../venv/bin/python -m pytest -q tests/test_real_clips.py 2>&1 | tail -15",
+   "red_tail": "================== short test summary info ============================\nERROR tests/test_real_clips.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.12s",
+   "g_tail": "......                                                                   [100%]\n6 passed in 0.45s"
+  },
+  {
+   "cat": "same",
+   "gap": 1,
+   "red_key": "('npm test', '/Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo', frozenset(), frozenset())",
+   "g_key": "('npm test', '/Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo', frozenset(), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; npm test > ../test.log 2>&1; echo exit=$?; grep -E \"^# (tests|pass|fail)\" ../test.log; grep -B2 -A15 \"^not ok\" ../test.log | head -60; git stash -q; npx eslint scripts/public-attention-sync.ts 2>&1 | tail -2; git stash pop -q; git status --short",
+   "green": "cd /Users/kvn/workspace/wt/gh-contrib-deploy-fix/repo; TZ=UTC npm test 2>&1 | grep -E \"^\u2139 (tests|pass|fail)\"; git add -A; git commit -q -m \"fix(pages): unblock covered inventory (renamed pins, HTML 200 retry, page-size recovery)\n\nEvery scheduled Deploy GitHub Pages run since 2026-11-10 failed\n'Verif",
+   "red_tail": "ors, 0 warnings)\n\n M .github/workflows/deploy-pages.yml\n M data/active-repos.json\n M scripts/public-attention-sync.ts\n M tests/active-repos-config.test.ts\n?? tests/collector-inventory-recovery.test.ts",
+   "g_tail": "621e\n6ea4c790c06a04e82efa808dd2fd315a689442e4\nremote:      https://github.com/kvnloo/gh-contrib-archive/pull/new/fix/pages-inventory-pins-budget        \nremote:"
+  },
+  {
+   "cat": "other",
+   "gap": 1,
+   "red_key": "('unittest', '/Users/kvn/workspace/wt/ghcache-fix/oss-factory', frozenset({'tools/factory/test_ghclient_transport.py', 'tools/tests/test_factory_jobs.py', 'tools/tests/test_relay_dispatch.py', 'tools/tests/test_ghcache.py'}), frozenset())",
+   "g_key": "('unittest', '/Users/kvn/workspace/wt/ghcache-fix/oss-factory', frozenset({'tools/tests/test_factory_jobs.py', 'tools/tests/test_relay_dispatch.py', 'tools/tests/test_ghcache.py'}), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/ghcache-fix/oss-factory && python3 -m unittest tools/tests/test_ghcache.py tools/tests/test_factory_jobs.py tools/tests/test_relay_dispatch.py tools/factory/test_ghclient_transport.py 2>&1 | tail -15; python3 -m py_compile tools/factory/*.py tools/factory/ghc && echo compi",
+   "green": "cd /Users/kvn/workspace/wt/ghcache-fix/oss-factory && /opt/homebrew/bin/python3 -m unittest tools/tests/test_ghcache.py tools/tests/test_factory_jobs.py tools/tests/test_relay_dispatch.py 2>&1 | tail -3; python3 -m unittest tools/tests/test_ghcache.py 2>&1 | tail -2",
+   "red_tail": "in <module>\n    import pytest\nModuleNotFoundError: No module named 'pytest'\n\n\n----------------------------------------------------------------------\nRan 38 tests in 16.415s\n\nFAILED (errors=1)\ncompiled",
+   "g_tail": "Ran 38 tests in 19.399s\n\nOK\n\nOK"
+  },
+  {
+   "cat": "other",
+   "gap": 3,
+   "red_key": "('vitest', '/Users/kvn/workspace/sandbox/wt/smartcity-fsd-sim/site', frozenset({'src/traffic-sim.test.ts'}), frozenset())",
+   "g_key": "('npm test', '/Users/kvn/workspace/sandbox/wt/smartcity-fsd-sim/site', frozenset(), frozenset())",
+   "red": "npx vitest run src/traffic-sim.test.ts 2>&1 | tail -15",
+   "green": "npm test > /Users/kvn/.hermes/profiles/tek/cache/scratch/t_3640b569/green.log 2>&1; echo test_rc=$?; grep -E 'traffic-sim|Tests |Test Files' /Users/kvn/.hermes/profiles/tek/cache/scratch/t_3640b569/green.log; npm run build > /Users/kvn/.hermes/profiles/tek/cache/scratch/t_3640b569/build.log 2>&1; ec",
+   "red_tail": "\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[3/3]\u23af\n\n\n Test Files  1 failed (1)\n      Tests  3 failed (3)\n   Start at  23:42:31\n   Duration  213ms (transform 11ms, setup 0ms, collect 10ms, tests 3ms, environment 0ms, prepare 24ms)",
+   "g_tail": "test_rc=0\n \u2713 src/traffic-sim.test.ts (3 tests) 2341ms\n Test Files  10 passed (10)\n      Tests  43 passed (43)\nbuild_rc=0"
+  },
+  {
+   "cat": "same",
+   "gap": 2,
+   "red_key": "('pytest', '/Users/kvn/workspace/wt/t_c25a1790-home', frozenset({'tests/test_census.py'}), frozenset({'-k'}))",
+   "g_key": "('pytest', '/Users/kvn/workspace/wt/t_c25a1790-home', frozenset({'tests/test_census.py'}), frozenset())",
+   "red": "/Users/kvn/.hermes/installs/c5d325b0bc3be11a/test-environment/gen-b60b6b2c4ef74f96a0a45516f42a8973/venv/bin/python -m pytest -q tests/test_census.py -k retired",
+   "green": "PYTHONPATH=/Users/kvn/.hermes/kanban/workspaces/t_c25a1790/python-deps /Users/kvn/.hermes/installs/c5d325b0bc3be11a/test-environment/gen-b60b6b2c4ef74f96a0a45516f42a8973/venv/bin/python -m pytest -q tests/test_census.py",
+   "red_tail": "====================== short test summary info ============================\nERROR tests/test_census.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.06s",
+   "g_tail": ".......                                                                  [100%]\n7 passed in 0.77s"
+  },
+  {
+   "cat": "same",
+   "gap": 1,
+   "red_key": "('unittest', '/Users/kvn/.hermes/kanban/workspaces/t_5d0ca859/candidate', frozenset({'tests.test_avcache.SpaceReclaim.test_empty_cleanup_preserves_messages_committed_by_an_overlapping_pull'}), frozenset())",
+   "g_key": "('unittest', '/Users/kvn/.hermes/kanban/workspaces/t_5d0ca859/candidate', frozenset({'tests.test_avcache.SpaceReclaim.test_empty_cleanup_preserves_messages_committed_by_an_overlapping_pull'}), frozenset())",
+   "red": "/usr/bin/python3 -m unittest -v tests.test_avcache.SpaceReclaim.test_empty_cleanup_preserves_messages_committed_by_an_overlapping_pull",
+   "green": "/usr/bin/python3 -m unittest -v tests.test_avcache.SpaceReclaim.test_empty_cleanup_preserves_messages_committed_by_an_overlapping_pull && /usr/bin/python3 -m unittest -q tests.test_avcache",
+   "red_tail": "Second list contains 1 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,)]\n\n----------------------------------------------------------------------\nRan 1 test in 0.026s\n\nFAILED (failures=1)",
+   "g_tail": " error: --cap-bytes above 5 GB needs Kevin's OK (storage rule)\n----------------------------------------------------------------------\nRan 17 tests in 0.679s\n\nOK"
+  },
+  {
+   "cat": "other",
+   "gap": 1,
+   "red_key": "('pytest', '/Users/kvn/workspace/wt/passd-google', frozenset({'tests/test_capabilities.py'}), frozenset())",
+   "g_key": "('pytest', '/Users/kvn/workspace/wt/passd-google', frozenset({'tests/test_google_service_account.py'}), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/passd-google && .venv/bin/python -m pytest -q -x tests/test_capabilities.py 2>&1 | grep -E \"Error|error|assert|FAILED\" | head -30",
+   "green": "cd /Users/kvn/workspace/wt/passd-google && .venv/bin/python -m pytest -q tests/test_google_service_account.py 2>&1 | tail -40",
+   "red_tail": " [Errno 61] Connection refused\n  ConnectionRefusedError: [Errno 61] Connection refused\nFAILED tests/test_capabilities.py::CapabilityModelTest::test_one_use_capability_lease_is_atomic_under_concurrency",
+   "g_tail": "...........................                                              [100%]\n27 passed in 4.54s"
+  },
+  {
+   "cat": "other",
+   "gap": 1,
+   "red_key": "('pytest', '/Users/kvn/workspace/wt/openpaw', frozenset({'tests/test_claude_commands.py'}), frozenset({'-k'}))",
+   "g_key": "('pytest', '/Users/kvn/workspace/wt/openpaw', frozenset(), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q tests/test_claude_commands.py -k Release 2>&1 | tail -8",
+   "green": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q 2>&1 | tail -3; node --test app/test/ site/test/ 2>&1 | grep -E \"^# (pass|fail)\"; cc -std=c99 -O1 -Wall -Wextra -Werror -o $TMPDIR/opt firmware/test/test_core.c -lm && $TMPDIR/opt $TMPDIR/g.json | tail -1 && diff app/",
+   "red_tail": "sts::test_firmware_header_names_the_same_version\nFAILED tests/test_claude_commands.py::ReleaseLinkTests::test_guide_links_the_release_that_matches_the_firmware_version\n2 failed, 12 deselected in 0.02s",
+   "g_tail": ".......................... [ 92%]\n......                                                                   [100%]\n78 passed in 0.55s\nALL PASS\nGOLDEN_OK\nALL PASS"
+  },
+  {
+   "cat": "same",
+   "gap": 1,
+   "red_key": "('pytest', '/Users/kvn/workspace/wt/openpaw', frozenset({'tests/test_timeline.py'}), frozenset())",
+   "g_key": "('pytest', '/Users/kvn/workspace/wt/openpaw', frozenset({'tests/test_timeline.py'}), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/openpaw && PYTHONDONTWRITEBYTECODE=1 $TMPDIR/openpaw-venv/bin/python -m pytest -q -p no:cacheprovider tests/test_timeline.py 2>&1 | tail -12",
+   "green": "cd /Users/kvn/workspace/wt/openpaw && PYTHONDONTWRITEBYTECODE=1 $TMPDIR/openpaw-venv/bin/python -m pytest -q -p no:cacheprovider tests/test_timeline.py 2>&1 | tail -8",
+   "red_tail": "est_page_never_names_a_feeling_or_recovery\nERROR tests/test_timeline.py::OwnExportTimelineTests::test_shows_the_collar_episode_from_real_origins_without_the_fictional_week\n16 passed, 7 errors in 0.09s",
+   "g_tail": ".......................                                                  [100%]\n23 passed in 0.18s"
+  },
+  {
+   "cat": "other",
+   "gap": 2,
+   "red_key": "('unittest', '/Users/kvn/workspace/sandbox/wt/z0live-voice-prefs', frozenset({'desktop/tests', 'discover'}), frozenset({'-k'}))",
+   "g_key": "('unittest', '/Users/kvn/workspace/sandbox/wt/z0live-voice-prefs', frozenset({'tests', 'discover'}), frozenset())",
+   "red": "python3 -m unittest discover -s desktop/tests -p test_voice_preview.py -k matching -v > \"$HERMES_KANBAN_WORKSPACE/realtime-red.log\" 2>&1; rc=$?; printf 'red exit=%s\\n' \"$rc\"; tail -16 \"$HERMES_KANBAN_WORKSPACE/realtime-red.log\"",
+   "green": "python3 -m unittest discover -s tests > \"$HERMES_KANBAN_WORKSPACE/plugin-round3.log\" 2>&1; rc=$?; tail -12 \"$HERMES_KANBAN_WORKSPACE/plugin-round3.log\"; exit \"$rc\"",
+   "red_tail": " a deeper  voice, please?'\n- use Cedar\n+ Could you switch to a deeper  voice, please?\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.035s\n\nFAILED (failures=1)",
+   "g_tail": " -s\n........Saved endpoint unavailable: offline\n....\n----------------------------------------------------------------------\nRan 23 tests in 0.102s\n\nOK\nconnected"
+  },
+  {
+   "cat": "same",
+   "gap": 1,
+   "red_key": "('pytest', '/Users/kvn/workspace/wt/home-hermes-dev', frozenset({'tests/test_hermes_dev.py'}), frozenset())",
+   "g_key": "('pytest', '/Users/kvn/workspace/wt/home-hermes-dev', frozenset({'tests/test_hermes_dev.py'}), frozenset())",
+   "red": "cd /Users/kvn/workspace/wt/home-hermes-dev && PYTHONDONTWRITEBYTECODE=1 /Users/kvn/workspace/sandbox/tek/scratch/hermes-dev/hermes-dev-proof/venv/bin/python -m pytest -q -p no:cacheprovider tests/test_hermes_dev.py 2>&1 | tail -30",
+   "green": "cd /Users/kvn/workspace/wt/home-hermes-dev && PYTHONDONTWRITEBYTECODE=1 /Users/kvn/workspace/sandbox/tek/scratch/hermes-dev/hermes-dev-proof/venv/bin/python -m pytest -q -p no:cacheprovider tests/test_hermes_dev.py; echo rc=$?",
+   "red_tail": "ionError\n=========================== short test summary info ============================\nFAILED tests/test_hermes_dev.py::test_parse_run_reads_per_file_counts_and_summary\n1 failed, 10 passed in 2.38s",
+   "g_tail": "...........                                                              [100%]\n11 passed in 2.06s\nrc=0"
+  },
+  {
+   "cat": "other",
+   "gap": 2,
+   "red_key": "('unittest', 'plugin', frozenset({'tests', 'discover'}), frozenset())",
+   "g_key": "('unittest', '/Users/kvn/.hermes/kanban/workspaces/t_2fce8066/tv/apps/z0live-tv', frozenset({'test_stats'}), frozenset())",
+   "red": "cd plugin && python3 -m unittest discover -s tests -p test_external_usage.py; git grep -n 'model-dashboard\\|class Model' stats/src/shared-types.ts; command -v bun; git branch --list '*stats*'",
+   "green": "python3 -m unittest test_stats",
+   "red_tail": "el'][0]['tokens'], 9)\nIndexError: list index out of range\n\n----------------------------------------------------------------------\nRan 4 tests in 0.015s\n\nFAILED (errors=1)\n  feat/tv-stats-model-sources",
+   "g_tail": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.141s\n\nOK"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "rater": "single (this round's agent), commands plus output tails, indices into results/r83_out.json handcheck",
+ "n": 20,
+ "wrong": {
+  "0": "red is whole-suite discover, green is two modules of it: narrower, labeled other",
+  "7": "red is discover, green one module (test_stats), same dir: narrower, labeled other",
+  "10": "green runs 3 of the red 4 files: narrower, labeled other"
+ },
+ "ambiguous_counted_right": {
+  "11": "single vitest file then npm test (broader), labeled other: no 'broader' bucket",
+  "12": "red -k subset then whole file, labeled same: green is broader",
+  "15": "-k file then whole suite, labeled other: broader"
+ },
+ "same_vs_not_same_errors": "0 of 20 (1 if index 12 is counted)"
+}
