@@ -18,8 +18,8 @@ cells = [
     "in r112); (b) 5 new fired since r57 over 5 sessions, 0 non-kanban (bar 10 over 5 sessions, 3 non-kanban); (c) 0 "
     "of 4 all-time non-kanban fires have a later user-role message in the same session (unfiltered upper bound); (d) "
     "no reply seen (keyword search since 00:00Z: 1 tek hit at the earlier encoded blob, poteto 0 of 0 so no positive "
-    "control, pc 0 of 8); data.db 222 rows, fired 27. r112 review: required-n figures reproduce by hand, rule "
-    "predates run, DROP unchanged",
+    "control, pc 0 of 8); data.db 222 rows, fired 27. r112 review: required-n figures reproduce by hand from "
+    "the JSON (script not rerun), rule commit ddb6972 predates the results file mtime, DROP unchanged",
     "INCONCLUSIVE (null round; " + sys.argv[1] + ")",
     "1",
     "paused per P9; orchestrator: stop scheduling velocity until a wake condition is met; rerun only the wake checks; "
