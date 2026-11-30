@@ -1,0 +1,30 @@
+{
+ "window": [
+  1796032800,
+  1796033280
+ ],
+ "n": 2,
+ "sessions": 1,
+ "by_profile": {
+  "tek": 2
+ },
+ "by_source": {
+  "gui": 2
+ },
+ "by_tool": {
+  "terminal": 2
+ },
+ "inactive_rows": 0,
+ "classify_baseline": {
+  "None": 2
+ },
+ "none_share": 1.0,
+ "classify_variant": {
+  "held": 2
+ },
+ "unanchored_rows_by_profile": {
+  "tek": 2,
+  "pc": 1
+ },
+ "verdict": "INCONCLUSIVE"
+}
