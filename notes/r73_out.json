@@ -1,0 +1,100 @@
+{
+ "repro_r60_recall10": 0.7717041800643086,
+ "test_calls": 47951,
+ "cut": 0.33588255988842325,
+ "prior_cut": 0.02783587768372045,
+ "test_fire_rate": 0.10001876916018436,
+ "prior_test_fire_rate": 0.1693186794853079,
+ "r60_primary": {
+  "calls": 14898,
+  "sessions": 637,
+  "first_pos": 311,
+  "fire_rate": 0.07175459793260841,
+  "fire_ci": [
+   0.05926183493956338,
+   0.08658604787127011
+  ],
+  "recall_at_cut": 0.684887459807074,
+  "hits": 213,
+  "false_nudge_share_allcalls": 0.7399438727782974,
+  "slow_pos": 46,
+  "slow_recall": 0.5434782608695652,
+  "prior_fire_rate": 0.09410659148879044,
+  "prior_recall_at_own_cut": 0.4662379421221865,
+  "prior_recall_at_lr_rate": 0.40836012861736337,
+  "prior_slow_recall_own_cut": 0.41304347826086957,
+  "prior_slow_recall_lr_rate": 0.32608695652173914
+ },
+ "r73_sha": "3f03d547a7cbfac5",
+ "r73_fresh": {
+  "calls": 5412,
+  "sessions": 101,
+  "first_pos": 170,
+  "fire_rate": 0.0835181079083518,
+  "fire_ci": [
+   0.06860016852749105,
+   0.10278219581616392
+  ],
+  "recall_at_cut": 0.6352941176470588,
+  "hits": 108,
+  "false_nudge_share_allcalls": 0.6438053097345133,
+  "slow_pos": 24,
+  "slow_recall": 0.4583333333333333,
+  "prior_fire_rate": 0.06781226903178122,
+  "prior_recall_at_own_cut": 0.18823529411764706,
+  "prior_recall_at_lr_rate": 0.23529411764705882,
+  "prior_slow_recall_own_cut": 0.16666666666666666,
+  "prior_slow_recall_lr_rate": 0.2916666666666667
+ },
+ "r73_seen_only": {
+  "first_pos": 114,
+  "hits": 77,
+  "recall": 0.6754385964912281
+ },
+ "r73_per_class": {
+  "approval_timeout": {
+   "n": 14,
+   "recall": 0.5714285714285714
+  },
+  "bg_wrapper": {
+   "n": 2,
+   "recall": 1.0
+  },
+  "heredoc_block": {
+   "n": 3,
+   "recall": 1.0
+  },
+  "kevin_header": {
+   "n": 43,
+   "recall": 0.627906976744186
+  },
+  "leave_no_trace": {
+   "n": 26,
+   "recall": 0.8461538461538461
+  },
+  "live_guard": {
+   "n": 31,
+   "recall": 0.7741935483870968
+  },
+  "overwrite_refusal": {
+   "n": 1,
+   "recall": 0.0
+  },
+  "sysgraph_guard": {
+   "n": 14,
+   "recall": 0.5
+  },
+  "timer_guard": {
+   "n": 13,
+   "recall": 0.3076923076923077
+  },
+  "tool_timeout": {
+   "n": 10,
+   "recall": 0.3
+  },
+  "unresolved": {
+   "n": 13,
+   "recall": 0.6153846153846154
+  }
+ }
+}
