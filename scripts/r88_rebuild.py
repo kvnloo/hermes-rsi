@@ -16,10 +16,10 @@ OUT = WT / "scripts/r88_ledger_rebuilt.md"
 
 TAIL = "RECONSTRUCTED in r88 from scripts/r{n}_note.md and rounds/r0{n}/velocity.json; original row lost"
 RECON = {
-    60: "| 60 | 2026-11-29 (utc; note says real clock about 23:45Z) | The ask-text+length latency ranker beats length alone on poteto, not trained on it (bar gain >=0.05, CI lower>0) | f5fc098 prereg, c6bae00 run, 8902a63 note (" + TAIL.format(n=60) + ") | Spearman len 0.159 -> MiniLM+len 0.220, delta +0.061, session CI -0.022..+0.200 (408 asks, 52 sessions); poteto holdout now used | INCONCLUSIVE (CI bar failed; P12 stays tek-only) | 1 | recall@10% of slow asks on r53 folds, or latency vs an outcome |",
+    60: "| 60 | 2026-11-29T23:40Z (note commit 8902a63 time) | The ask-text+length latency ranker beats length alone on poteto, not trained on it (bar gain >=0.05, CI lower>0) | f5fc098 prereg, c6bae00 run, 8902a63 note (" + TAIL.format(n=60) + ") | Spearman len 0.159 -> MiniLM+len 0.220, delta +0.061, session CI -0.022..+0.200 (408 asks, 52 sessions); poteto holdout now used | INCONCLUSIVE (CI bar failed; P12 stays tek-only) | 1 | recall@10% of slow asks on r53 folds, or latency vs an outcome |",
     61: "| 61 | 2026-11-29T23:48Z | Per-ask latency predicts a redirect in the owner's next message (tek) | 647241a prereg, ced9ce6 run, 2cd6fda note (" + TAIL.format(n=61) + ") | within-session len-adjusted Spearman +0.011, CI -0.041..+0.058 (n1715, 185 sessions, 466 redirect events); exact repeats excluded; surrogate unvalidated on tek | INCONCLUSIVE (KEEP failed, DROP missed by 0.008; no goal-3 claim for P12) | 3 | candidate B (undefined) or outcome keeping exact repeats |",
     62: "| 62 | 2026-11-29 (utc) | none run: gate check | 11ddf0b, 27a5f01 notes (" + TAIL.format(n=62) + ") | no metric measured; data.db 167 rows fired 22 (lower bound); tek post-SNAP user msgs 68 in 45 sessions | INCONCLUSIVE (null round) | 1 | wake at post-SNAP bar or fired>22, then new prereg |",
-    63: "| 63 | 2026-11-29 (utc; window ends 2026-11-30T00:05Z) | none preregistered: goal-4 approval-timeout lost-hours remeasure (descriptive) | b3c6915, 716e185 (" + TAIL.format(n=63) + ") | tek 39 -> 269 timeouts per 7d (134.8 h); per 1k tool rows 2.15 -> 1.33, no CI; tool rows grew 11x | INCONCLUSIVE (descriptive, bar chosen after numbers) | 4 | wake at >=100 post-SNAP asks over >=10 sessions or fired>22 |",
+    63: "| 63 | 2026-11-30T00:05Z (commit b3c6915/716e185 time; window ends 00:05Z) | none preregistered: goal-4 approval-timeout lost-hours remeasure (descriptive) | b3c6915, 716e185 (" + TAIL.format(n=63) + ") | tek 39 -> 269 timeouts per 7d (134.8 h); per 1k tool rows 2.15 -> 1.33, no CI; tool rows grew 11x | INCONCLUSIVE (descriptive, bar chosen after numbers) | 4 | wake at >=100 post-SNAP asks over >=10 sessions or fired>22 |",
 }
 
 
@@ -61,7 +61,6 @@ OUT.write_text("\n".join(lines[heads[0]:heads[0] + 2] + [new[n] for n in range(1
 
 res = check(OUT)
 print("rebuilt:", res)
-genuine = lambda path: len({n for n, s in rows(path.read_text()) if n not in res["reconstructed"] or "RECONSTRUCTED" not in s})
 print("before:", check(BACKUP))
 assert all(dict(rows(OUT.read_text()))[n] == block2[n] for n in range(64, 88))
 if "--apply" in sys.argv:
