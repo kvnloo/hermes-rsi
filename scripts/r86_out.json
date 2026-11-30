@@ -1,0 +1,110 @@
+{
+ "test_rows": 47951,
+ "primary": {
+  "diff": 0.20269681568302045,
+  "ci": [
+   0.11279773141313967,
+   0.29599128530629115
+  ],
+  "boot_used": 2000,
+  "per_profile": {
+   "pc": {
+    "live_n": 48,
+    "live_k": 24,
+    "ctrl_n": 93,
+    "ctrl_k": 17,
+    "included": true,
+    "diff": 0.3172043010752688
+   },
+   "poteto": {
+    "live_n": 1,
+    "live_k": 1,
+    "ctrl_n": 0,
+    "ctrl_k": 0,
+    "included": false,
+    "diff": null
+   },
+   "tek": {
+    "live_n": 87,
+    "live_k": 32,
+    "ctrl_n": 311,
+    "ctrl_k": 71,
+    "included": true,
+    "diff": 0.13952027201833167
+   }
+  }
+ },
+ "restricted_ge20_later": {
+  "diff": 0.28071339173967463,
+  "ci": [
+   0.1587562590274223,
+   0.3893193876646884
+  ],
+  "boot_used": 2000,
+  "per_profile": {
+   "pc": {
+    "live_n": 33,
+    "live_k": 20,
+    "ctrl_n": 50,
+    "ctrl_k": 11,
+    "included": true,
+    "diff": 0.3860606060606061
+   },
+   "poteto": {
+    "live_n": 1,
+    "live_k": 1,
+    "ctrl_n": 0,
+    "ctrl_k": 0,
+    "included": false,
+    "diff": null
+   },
+   "tek": {
+    "live_n": 61,
+    "live_k": 28,
+    "ctrl_n": 170,
+    "ctrl_k": 40,
+    "included": true,
+    "diff": 0.22372227579556414
+   }
+  }
+ },
+ "by_class": {
+  "live_guard": {
+   "units": 136,
+   "repeat": 57,
+   "share": 0.41911764705882354,
+   "mean_later_rows": 49.0735294117647,
+   "median_rows_to_ok": 1.0,
+   "median_secs_to_ok": 4.5611608028411865,
+   "never_ok": 0
+  },
+  "kevin_header": {
+   "units": 197,
+   "repeat": 59,
+   "share": 0.29949238578680204,
+   "mean_later_rows": 35.5736040609137,
+   "median_rows_to_ok": 1.0,
+   "median_secs_to_ok": 6.017569065093994,
+   "never_ok": 3
+  },
+  "sysgraph_guard": {
+   "units": 115,
+   "repeat": 14,
+   "share": 0.12173913043478261,
+   "mean_later_rows": 29.034782608695654,
+   "median_rows_to_ok": 1.0,
+   "median_secs_to_ok": 5.188797473907471,
+   "never_ok": 3
+  },
+  "leave_no_trace": {
+   "units": 92,
+   "repeat": 15,
+   "share": 0.16304347826086957,
+   "mean_later_rows": 63.30434782608695,
+   "median_rows_to_ok": 1.0,
+   "median_secs_to_ok": 5.847738027572632,
+   "never_ok": 0
+  }
+ },
+ "verdict": "KEEP"
+}

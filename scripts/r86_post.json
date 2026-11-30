@@ -1,0 +1,130 @@
+{
+ "counts": {
+  "all_live_path_terminal": 569,
+  "all_live_path_blocked": 288,
+  "repeat_units": 57,
+  "read_file_or_search_between": 22,
+  "no_call_between": 21,
+  "repeat_same_args": 0,
+  "repeat_single_segment": 6
+ },
+ "repeat_rows_beyond_first": 161,
+ "tag_transitions": {
+  "[live-readonly] -> [live-readonly]": 19,
+  "[live-git] -> [live-readonly]": 18,
+  "[live-git] -> [live-git]": 13,
+  "[live-readonly] -> [live-git]": 6,
+  "[live-readonly] -> None": 1
+ },
+ "live_path_terminal_in_20_after_first_block": {
+  "blocked": 98,
+  "passed": 104,
+  "other_fail": 2
+ },
+ "single_segment_live_path_blocked_heads": [
+  [
+   "python3",
+   3
+  ],
+  [
+   "/Users/kvn/.hermes/h",
+   3
+  ],
+  [
+   "git log",
+   3
+  ],
+  [
+   "ls",
+   2
+  ],
+  [
+   "shasum",
+   2
+  ],
+  [
+   "cp",
+   2
+  ],
+  [
+   "sed",
+   1
+  ],
+  [
+   "git diff",
+   1
+  ],
+  [
+   "du",
+   1
+  ],
+  [
+   "git diff-index",
+   1
+  ],
+  [
+   "rsync",
+   1
+  ],
+  [
+   "/Users/kvn/.hermes/t",
+   1
+  ],
+  [
+   "git fetch",
+   1
+  ],
+  [
+   "~/.hermes/hermes-age",
+   1
+  ],
+  [
+   "git merge-base",
+   1
+  ]
+ ],
+ "single_segment_live_path_passed_heads": [
+  [
+   "git rev-parse",
+   18
+  ],
+  [
+   "ls",
+   5
+  ],
+  [
+   "python3.14",
+   3
+  ],
+  [
+   "/Users/kvn/.hermes/i",
+   2
+  ],
+  [
+   "env",
+   2
+  ],
+  [
+   "/Users/kvn/.hermes/h",
+   1
+  ],
+  [
+   "$HOME/.hermes/hermes",
+   1
+  ],
+  [
+   "stat",
+   1
+  ],
+  [
+   "python3",
+   1
+  ],
+  [
+   "df",
+   1
+  ]
+ ],
+ "full_args_found": 20898,
+ "terminal_rows": 20898
+}
