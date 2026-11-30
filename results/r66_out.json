@@ -1,0 +1,107 @@
+{
+ "groups": {
+  "approval_timeout": {
+   "n": 483,
+   "call_to_result_h_median": 0.16776989585823482,
+   "mean": 0.28630876182042675,
+   "p90": 0.5013400224844614,
+   "total_h": 138.28713195926613,
+   "zero_dur_frac": 0.0,
+   "result_to_next_h_median": 0.0023964620298809474,
+   "result_to_next_total_h_cap0.5": 2.6495320844650267,
+   "assumed": 0.5
+  },
+  "guards": {
+   "n": 5161,
+   "call_to_result_h_median": 4.890614085727268e-05,
+   "mean": 0.0007990661403273542,
+   "p90": 0.00014094107680850558,
+   "total_h": 4.123980350229475,
+   "zero_dur_frac": 0.0,
+   "result_to_next_h_median": 0.0012715305222405328,
+   "result_to_next_total_h_cap0.5": 9.820473380155034,
+   "assumed": 0.02
+  },
+  "tool_timeout": {
+   "n": 670,
+   "call_to_result_h_median": 0.050080004599359296,
+   "mean": 0.06683711056300064,
+   "p90": 0.16678786469830406,
+   "total_h": 44.780864077210424,
+   "zero_dur_frac": 0.0,
+   "result_to_next_h_median": 0.0012915023167928059,
+   "result_to_next_total_h_cap0.5": 1.2670646981398264,
+   "assumed": 0.1
+  }
+ },
+ "per_class": {
+  "approval_timeout": {
+   "n": 483,
+   "median_h": 0.16776989585823482
+  },
+  "bg_wrapper": {
+   "n": 230,
+   "median_h": 4.0284030967288544e-05
+  },
+  "broad_search_refusal": {
+   "n": 9,
+   "median_h": 7.434752252366808e-06
+  },
+  "disk_floor": {
+   "n": 26,
+   "median_h": 4.1014684571160213e-05
+  },
+  "execute_code_block": {
+   "n": 326,
+   "median_h": 9.52005386352539e-06
+  },
+  "guard_wedge": {
+   "n": 70,
+   "median_h": 0.03340450439188215
+  },
+  "heredoc_block": {
+   "n": 174,
+   "median_h": 8.101099067264133e-05
+  },
+  "kevin_header": {
+   "n": 680,
+   "median_h": 9.214904573228625e-05
+  },
+  "leave_no_trace": {
+   "n": 415,
+   "median_h": 4.144946734110514e-05
+  },
+  "live_guard": {
+   "n": 739,
+   "median_h": 5.666779147254096e-05
+  },
+  "overwrite_refusal": {
+   "n": 300,
+   "median_h": 6.507072183820936e-06
+  },
+  "recursive_delete_block": {
+   "n": 145,
+   "median_h": 5.504641267988417e-05
+  },
+  "script_flag_block": {
+   "n": 440,
+   "median_h": 4.222575161192152e-05
+  },
+  "sysgraph_guard": {
+   "n": 684,
+   "median_h": 3.5830570591820606e-05
+  },
+  "timer_guard": {
+   "n": 127,
+   "median_h": 5.505641301472982e-05
+  },
+  "tool_timeout": {
+   "n": 670,
+   "median_h": 0.050080004599359296
+  },
+  "unresolved": {
+   "n": 796,
+   "median_h": 4.801693889829847e-05
+  }
+ }
+}
