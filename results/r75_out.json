@@ -1,0 +1,15 @@
+{
+ "n_runs": 1588,
+ "n_jobs": 30,
+ "total_cache_write": 126464228,
+ "ttl300": {
+  "pairs": 6,
+  "redundant_ub": 155092,
+  "share": 0.0012263705116675365
+ },
+ "ttl3600": {
+  "pairs": 824,
+  "redundant_ub": 60040474,
+  "share": 0.4747625075448213
+ }
+}
