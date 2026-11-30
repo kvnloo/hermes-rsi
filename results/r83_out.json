@@ -1,0 +1,48 @@
+{
+ "anchored_calls": 834,
+ "sessions": 329,
+ "by_family": {
+  "opus": {
+   "sessions": 247,
+   "det_v1": 129,
+   "det_v2": 158,
+   "never_green_v2": 34,
+   "unlabeled_v2": 34
+  },
+  "sonnet": {
+   "sessions": 23,
+   "det_v1": 10,
+   "det_v2": 14,
+   "never_green_v2": 5,
+   "unlabeled_v2": 2
+  },
+  "gpt": {
+   "sessions": 51,
+   "det_v1": 18,
+   "det_v2": 26,
+   "never_green_v2": 4,
+   "unlabeled_v2": 15
+  },
+  "fable": {
+   "sessions": 8,
+   "det_v1": 1,
+   "det_v2": 1,
+   "never_green_v2": 2,
+   "unlabeled_v2": 3
+  }
+ },
+ "bar_r80_letter": {
+  "opus": 158,
+  "sonnet": 14,
+  "pass": false
+ },
+ "bar_changed_fallback": {
+  "pass": false,
+  "det_v2": {
+   "opus": 158,
+   "sonnet": 14,
+   "gpt": 26,
+   "fable": 1
+  }
+ }
+}
