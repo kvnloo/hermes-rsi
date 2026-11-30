@@ -9,7 +9,7 @@ old = open(L, encoding="utf-8").read()
 assert old.endswith("\n") and "\n| 110 |" not in old
 cells = [
     "110",
-    time.strftime("%FT%TZ", time.gmtime()) + " (clock read at row write; checks about 11:24Z)",
+    time.strftime("%FT%TZ", time.gmtime()) + " (clock read at row write; checks about 11:21-11:24Z)",
     "none run (null round): is any P9 wake condition met",
     sha + " (notes/r110.md, scripts/r110_append.py; r90_count.py, r92_wake.py and r102_reply.py rerun unchanged); "
     "no model change",
