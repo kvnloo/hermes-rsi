@@ -10,7 +10,9 @@ Hermes appends text after some result JSON; json.loads then fails and toolfail.c
 - tool_timeout hours (call ts -> result ts, per-session union): 46.8 -> 47.4 (+0.6 h).
 - By profile: tek 77, pc 11, poteto 8. 45% carry "[Tool loop warning"; sample also shows LSP diagnostics
   and subdirectory-context suffixes.
-- Sample of 30 recovered rows (seed 1), read from truncated fields: 29 classes look right; 1 is an
+- Sample of 30 recovered rows (seed 1), read from truncated fields: 28 clean; 1 is a "command parser limit
+  or malformed executable payload" flag put in script_flag_block by the catch-all "Command flagged as
+  dangerous" regex; 1 is an
   overwrite refusal labelled sysgraph_guard because the file path contains "sysgraph-guard". This is a
   baseline regex-order defect; post hoc (r83_post.py) it hits 1 of 731 baseline sysgraph_guard rows
   (error-prefix check only), 0 of timer_guard.
@@ -20,3 +22,7 @@ Hermes appends text after some result JSON; json.loads then fails and toolfail.c
   for this session.
 - Scope: label audit, not harness.json; no model change, no retrain. A 1.4% label gain does not justify
   a PROPOSAL.
+- The DROP closes only "text appended after a JSON object". Text prefixes, non-JSON results and timeouts
+  with an exit code other than 124 were not tested.
+- Not measured: the loop warning fires at count >= 3, so those recovered rows are likely repeats the
+  first-positive rule would drop.
