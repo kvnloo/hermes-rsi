@@ -1,0 +1,17 @@
+{
+ "caught": {
+  "n": 155,
+  "parse_fail": 0.5741935483870968,
+  "median_len": 500.0,
+  "cd_in_first40": 0.4064516129032258
+ },
+ "missed": {
+  "n": 107,
+  "parse_fail": 0.5981308411214953,
+  "median_len": 500.0,
+  "cd_in_first40": 0.5233644859813084
+ },
+ "all_rows_parse_fail": 0.2709859427782688,
+ "max_len": 500,
+ "n_at_max_len": 44852
+}

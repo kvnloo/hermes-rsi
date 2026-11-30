@@ -1,0 +1,98 @@
+{
+ "n_approval": 262,
+ "caught": 155,
+ "missed": 107,
+ "U_miss": 0.719626168224299,
+ "U_caught": 0.6709677419354839,
+ "diff": 0.048658426288815115,
+ "missed_sig_never_in_train_any_row": 0.37383177570093457,
+ "top_missed_sigs": [
+  [
+   "terminal {\"command\":\"cd /Users/kvn/workspace/sand",
+   10
+  ],
+  [
+   "terminal {\"command\":\"cd /Users/kvn/.hermes/profil",
+   4
+  ],
+  [
+   "terminal {\"command\":\"cd ~/.hermes/profiles/tek/ca",
+   4
+  ],
+  [
+   "terminal {\"command\":\"cd /Users/kvn/workspace/wt/c",
+   3
+  ],
+  [
+   "terminal {\"command\":\"cd /Users/kvn/workspace/repo",
+   3
+  ],
+  [
+   "terminal ssh groot",
+   2
+  ],
+  [
+   "terminal gh pr",
+   2
+  ],
+  [
+   "execute_code {\"code\":\"\\ncode=r'''\\n\\\"\\\"\\\"Owned one-of",
+   1
+  ],
+  [
+   "execute_code {\"code\":\"def run3(k):\\n    r=subprocess.",
+   1
+  ],
+  [
+   "terminal cd ~/.hermes/profiles/tek/cache/scratch/ossf/standards",
+   1
+  ],
+  [
+   "execute_code {\"code\":\"\\nimport re\\nR=\\\"/Users/kvn/.he",
+   1
+  ],
+  [
+   "execute_code {\"code\":\"\\nimport subprocess, json, urll",
+   1
+  ]
+ ],
+ "top_caught_sigs": [
+  [
+   "execute_code {\"code\":\"from hermes_tools import termin",
+   6
+  ],
+  [
+   "terminal {\"command\":\"cd /Users/kvn/.hermes/profil",
+   6
+  ],
+  [
+   "terminal rm -rf",
+   6
+  ],
+  [
+   "terminal {\"command\":\"cd /Users/kvn/workspace/sand",
+   5
+  ],
+  [
+   "terminal {\"command\":\"cd /Users/kvn/workspace/repo",
+   4
+  ],
+  [
+   "execute_code {\"code\":\"from hermes_tools import read_f",
+   3
+  ],
+  [
+   "terminal cd /Users/kvn/workspace/wt",
+   3
+  ],
+  [
+   "terminal cd /Users/kvn/.local/share/asks",
+   2
+  ]
+ ],
+ "n_distinct_sig_approval": 199,
+ "diff_ci": [
+  -0.06253522386736755,
+  0.16233151573284396
+ ]
+}
