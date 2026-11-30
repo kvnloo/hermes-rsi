@@ -1,0 +1,1 @@
+Post hoc (scripts/r70_posthoc.py): LR AUC 0.553 CI 0.509-0.600 vs chance; 0 test turns from train sessions (same CI); low-max-cosine half AUC 0.574 CI 0.500-0.646 (lower bound at chance); previous-turn label baseline AUC 0.515 (417/647 have one; no-prior coded -1), so not just "already a correction". Not checked: whether T3 gate AUC 0.554 is on the same rows.
