@@ -1,0 +1,96 @@
+{
+ "tool_rows": 263620,
+ "labelled_base": 7010,
+ "recovered": 96,
+ "R": 0.013694721825962911,
+ "ci": [
+  0.010861265213902438,
+  0.01646738550686754
+ ],
+ "sessions": 2898,
+ "by_class": {
+  "approval_timeout": [
+   500,
+   16
+  ],
+  "bg_wrapper": [
+   236,
+   2
+  ],
+  "broad_search_refusal": [
+   9,
+   0
+  ],
+  "disk_floor": [
+   26,
+   2
+  ],
+  "execute_code_block": [
+   326,
+   15
+  ],
+  "guard_wedge": [
+   70,
+   4
+  ],
+  "heredoc_block": [
+   189,
+   2
+  ],
+  "kevin_header": [
+   866,
+   3
+  ],
+  "leave_no_trace": [
+   467,
+   3
+  ],
+  "live_guard": [
+   976,
+   2
+  ],
+  "overwrite_refusal": [
+   302,
+   9
+  ],
+  "recursive_delete_block": [
+   145,
+   7
+  ],
+  "script_flag_block": [
+   440,
+   13
+  ],
+  "sysgraph_guard": [
+   731,
+   1
+  ],
+  "timer_guard": [
+   180,
+   0
+  ],
+  "tool_timeout": [
+   715,
+   16
+  ],
+  "unresolved": [
+   832,
+   1
+  ]
+ },
+ "tt_hours_base": [
+  46.776448125375644,
+  1
+ ],
+ "tt_hours_variant": [
+  47.38311534166336,
+  1
+ ],
+ "warn_share": 0.4479166666666667,
+ "by_profile": {
+  "tek": 77,
+  "poteto": 8,
+  "pc": 11
+ },
+ "verdict": "DROP"
+}
