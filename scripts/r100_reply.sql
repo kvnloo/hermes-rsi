@@ -1,4 +1,4 @@
--- r100: user-role rows after 2026-11-30T07:21:40Z (epoch 1796019700), run read-only per profile store.
+-- r100: user-role rows after 2026-11-30T06:21:40Z (epoch 1796019700), run read-only per profile store.
 select 'total', count(*), ifnull(datetime(max(timestamp),'unixepoch'),'-') from messages
  where role='user' and timestamp>1796019700;
 select datetime(m.timestamp,'unixepoch') t, s.source, ifnull(s.parent_session_id,'-') parent, m.session_id,
