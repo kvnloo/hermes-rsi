@@ -1,0 +1,39 @@
+distinct B calls 811 with result 811
+('FAIL', '0') 173
+('FAIL', 'null') 25
+('FAIL', 'nz') 32
+('PASS', '0') 277
+('PASS', 'nz') 5
+('UNPARSED', '0') 246
+('UNPARSED', 'null') 25
+('UNPARSED', 'nz') 28
+0 PASS | p -E '"(outcome|aa_flips_total)"'; git status --short | head | Ran 5 tests in 0.002s /  / OK /  "aa_flips_total": 0, /  "outcome": "NULL(oracle-stop)",
+1 PASS | ding 2>&1 | tail -4; head -20 tools/a11y.mjs | grep -i usage | .........                                                                [100%] / 82 passed, 143 subtests passed in 0.27s /    "1440": 0 /   } /  } / } / // usage: node a11y.mjs <repo> <out.json> [page ...]
+2 PASS | n/.hermes/profiles/tek/cache/scratch/m1-pr.md 2>&1 | tail -1 | Ran 4 tests in 0.001s /  / OK /   - Event subscriptions are in preview and may not be enabled for your account.
+3 PASS | less && python3 -m unittest discover -s tests 2>&1 | tail -4 | ---------------------------------------------------------------------- / Ran 32 tests in 0.569s /  / OK
+4 PASS | sers/kvn/workspace/sandbox/tek/scratch/limitless/suite27.txt | rc=0 / ---------------------------------------------------------------------- / Ran 2124 tests in 46.607s /  / OK
+5 FAIL | t -q tests/test_claude_commands.py -k Release 2>&1 | tail -8 | laude_commands.py:94: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_claude_commands.py::ReleaseLinkTests::test_firmware_header_names_the_same_version\nFAILED tests/test_claude_
+6 FAIL | ice-adapter/.venv/bin/python -m unittest test_spoken_actions | mes.", 'False success.'] /  / ---------------------------------------------------------------------- / Ran 3 tests in 4.653s /  / FAILED (failures=6, errors=1)
+7 PASS | er -s tests -q 2>&1 | grep -E "^(FAIL|ERROR):|Ran|OK|FAILED" | OK / Ran 393 tests in 5.107s / OK
+8 PASS | ln "evidence/cards" tools/*.py tests/*.py 2>/dev/null | head | ................................................................                                        [100%] / 106 passed, 143 subtests passed in 0.39s
+9 PASS | ; pgrep -fl "_serve"; $S/avq-c search k3s --days 7 | head -3 | OK /  / OK / ls: /Users/kvn/.local/state/avq: No such file or directory / searched: studio 20 hits 7.9ms | cache(since 2026-11-12T0
+10 FAIL | on3 -m unittest tests/test_claude_commands.py 2>&1 | tail -5 | ---------------------------------------------------------------------- / Ran 9 tests in 0.001s /  / FAILED (failures=2, errors=8)
+11 FAIL | ython3 -m unittest tests.test_fleet_idle && git diff --check | todo=0 running=0 oldest=0s / sample 1/1 in 0.0s -> /Users/kvn/.hermes/profiles/tek/cache/scratch/tmpmput2_i5; alarm: none / FAILED: NO-HOST-ROWS: 0 of 1 capable hosts reachable (studio) / .2026-11-28T22:34:27Z studio                 reach=1 cpu=5.0 gpu
+12 PASS | _call_brief 2>&1 | tail -8; git diff --stat . 2>&1 | tail -3 | ....... / ---------------------------------------------------------------------- / Ran 7 tests in 0.031s /  / OK /  voice-adapter/tiers.py                  | Unmerged /  voice-adapter/tiers.py                  |  24 +++ /  18 files change
+13 FAIL | ss; python3 -m unittest discover -s tests -q 2>&1 | tail -30 | two, some triaged.'] /  / ---------------------------------------------------------------------- / Ran 2123 tests in 47.667s /  / FAILED (failures=1)
+14 FAIL | compress 2>&1 | grep -E "^(FAIL|ERROR)|Ran|OK|Error:" | head | ady since Nov 17; the laptop disk is 96 percent full; z0live runs on the Studio under launchd.'] / Ran 11 tests in 0.003s / FAILED (failures=3)
+15 PASS | llar/check-export 2>&1 | tail -1; git rev-parse --short HEAD | 75 passed in 0.45s /  M .github/workflows/claude-flow.yml / ?? tests/test_check_export.py / ?? tools/ / remote:  / f4ff187
+16 PASS | .py views/fleet_data.py && echo compiled; git status --short | ---------------------------------------------------------------------- / Ran 17 tests in 1.737s /  / OK / compiled /  M serve.py / ?? test_fleet_data.py / ?? views/fleet_data.py
+17 FAIL | ch/ghci && python3 -m unittest test_es3_brief 2>&1 | tail -3 | Ran 5 tests in 0.000s /  / FAILED (errors=5)
+18 PASS | /bt python3 -m unittest tests.test_boardy -v 2>&1 | tail -12 | dy.SendGateTests) ... ok /  / ---------------------------------------------------------------------- / Ran 5 tests in 0.002s /  / OK
+19 FAIL |  -s tests -p 'test_delivery_ledger_import.py' 2>&1 | tail -8 | tribute 'import_legacy' /  / ---------------------------------------------------------------------- / Ran 10 tests in 0.014s /  / FAILED (errors=10)
+20 FAIL | y 60 > ../../sim.log 2>&1; echo rc=$?; tail -3 ../../sim.log | rc=1 / ---------------------------------------------------------------------- / Ran 236 tests in 67.226s /  / FAILED (failures=1, skipped=2) / rc=0 / 58 ok / 59 ok / failures by check: none (60 seeds)
+21 PASS | ts test_status_authority test_topic_sessions test_ask_bot -q | e named 'z0live_desktop' / ---------------------------------------------------------------------- / Ran 61 tests in 9.944s /  / OK
+22 PASS | unittest discover -s tests 2>&1 | tail -4; python3 --version | ---------------------------------------------------------------------- / Ran 151 tests in 0.837s /  / OK / Python 3.9.6
+23 PASS | ONPATH=. .venv/bin/python -m pytest -q tests/ 2>&1 | tail -3 | ................................ [ 78%] / ....................                                                     [100%] / 92 passed in 78.24s (0:01:18)
+24 FAIL | t_odd_brief test_half_brief test_medium_brief 2>&1 | tail -4 | ---------------------------------------------------------------------- / Ran 15 tests in 0.001s /  / FAILED (errors=6)
+25 PASS |  $TMPDIR/openpaw-venv/bin/python -m pytest -q 2>&1 | tail -2 | .......                                                                  [100%] / 80 passed, 143 subtests passed in 0.34s
+26 FAIL | 'test_*.py' 2>&1 | grep -E '^FAIL:|^ERROR:|^Ran|^FAILED|^OK' | _adds (test_mobile_live.OneFastLaneTests.test_smol_answer_is_plain_and_driver_only_if_it_adds) / Ran 363 tests in 76.049s / FAILED (failures=1, skipped=2)
+27 PASS | & python3 -m unittest test_approval_summary 2>&1; echo rc=$? | ........... / ---------------------------------------------------------------------- / Ran 11 tests in 0.001s /  / OK / rc=0
+28 PASS | $TMPDIR/dl-arduino/arduino-cli $TMPDIR/dl-armgcc 2>&1 | head | .........                                                                [100%] / 82 passed, 143 subtests passed in 0.30s / ALL PASS / golden-ok / /Users/kvn/.hermes/profiles/tek/cache/scratch/dl-arduino/arduino-cli / /
+29 FAIL | setup_contract.py 2>&1 | tail -5 | tee $TMPDIR/red-tests.txt | t test summary info ============================\nERROR tests/test_setup_contract.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.33s", "exit_code": 0, "error": null} /  / LSP diagnostics i
