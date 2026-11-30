@@ -1,6 +1,8 @@
-"""Prereg notes_tokenomics/r91_prereg.md. `--count` prints the eligible count only; no argument runs the single look."""
+"""Prereg notes_tokenomics/r91_prereg.md. `--count`: counts and fired share, no outcomes. `--selftest`: scores r90's
+already-read units. No argument: the single look."""
 import calendar
 import json
+import math
 import random
 import sqlite3
 import statistics as st
@@ -9,23 +11,29 @@ import time
 
 H = "/Users/kvn/.hermes/profiles/"
 CUT = calendar.timegm((2026, 11, 30, 1, 4, 16, 0, 0, 0))
+SELF = "--selftest" in sys.argv
 now = time.time()
-d = sqlite3.connect("file:" + H + "poteto/plugin-data/rsi/data.db?immutable=1", uri=True)
+d =sqlite3.connect("file:" + H + "poteto/plugin-data/rsi/data.db?immutable=1", uri=True)
 first = {}
 for sid, arm, fired, plat, ts in d.execute("select session_id,arm,fired,platform,ts from decisions order by ts"):
     first.setdefault(sid, (arm, fired, plat, float(ts)))
 dbs = [sqlite3.connect("file:" + H + p + "/state.db?mode=ro", uri=True) for p in ("tek", "poteto", "pc")]
 units = []
 for sid, (arm, fired, plat, ts) in first.items():
-    if plat != "kanban" or not CUT < ts <= now - 6 * 3600:
+    # --selftest scores only the pre-cutoff units r90 already read (not a peek at new outcomes)
+    if plat != "kanban" or not (ts <= CUT if SELF else CUT < ts <= now - 6 * 3600):
         continue
     c = next((c for c in dbs if c.execute("select 1 from sessions where id=?", (sid,)).fetchone()), None)
     if c is not None:
         units.append((sid, arm, fired, ts, c))
-print("eligible", len(units), "bar 107")
+treat = [u for u in units if u[1] == "treat"]
+s = sum(u[2] == 1 for u in treat) / len(treat) if treat else 0
+# share-aware bar: r90 projected half-width about 1.05 at 107 units must be below 6.75 x share
+bar = max(107, math.ceil(107 * (1.05 / (6.75 * s)) ** 2)) if s else None
+print("eligible", len(units), "treat", len(treat), "fired share", round(s, 3), "bar", bar)
 if "--count" in sys.argv:
     sys.exit(0)
-if len(units) < 107:
+if not SELF and (bar is None or len(units) < bar):
     sys.exit("below bar: outcomes not read")
 q = "select count(*) from messages where session_id=? and role='assistant' and timestamp>?"
 vals = {"treat": [], "control": []}
