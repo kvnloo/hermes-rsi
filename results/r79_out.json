@@ -1,0 +1,191 @@
+{
+ "A": {
+  "n": 4184,
+  "PASS": 1332,
+  "FAIL": 1040,
+  "UNPARSED": 1812,
+  "coverage": 0.567,
+  "fail_share_of_parsed": 0.438,
+  "exit0": 3468,
+  "exit_nonnull": 3841,
+  "pipe_hint": 331,
+  "sessions": 921
+ },
+ "B": {
+  "n": 834,
+  "PASS": 285,
+  "FAIL": 231,
+  "UNPARSED": 318,
+  "coverage": 0.619,
+  "fail_share_of_parsed": 0.448,
+  "exit0": 703,
+  "exit_nonnull": 769,
+  "pipe_hint": 66,
+  "sessions": 329
+ },
+ "handcheck": [
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q 2>&1 | tail -2; node --test app/test/",
+   "tail": "ts passed in 0.30s\nALL PASS\ngolden-ok\n/Users/kvn/.hermes/profiles/tek/cache/scratch/dl-arduino/arduino-cli\n/Users/kvn/.hermes/profiles/tek/cache/scratch/openpaw/compile_both.sh\n\n/Users/kvn/.hermes/profiles/tek/cache/scratch/dl-armgcc:\narm-gnu-toolchain-14.2.rel1-darwin-arm64-arm-none-eabi\ngcc.tar.xz"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/.hermes/kanban/workspaces/t_df0888d7/candidate/voice-adapter && python3 -m unittest test_chat_notes 2>&1 |",
+   "tail": "E402\n  File \"/Users/kvn/workspace/sandbox/kanban/t_df0888d7/candidate/voice-adapter/mobile_live.py\", line 33, in <module>\n    import aiohttp\nModuleNotFoundError: No module named 'aiohttp'\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/t_26804d96/apps/z0live-tv && ~/workspace/sandbox/tek/tools/tvserve-venv/bin/python -m unittes",
+   "tail": "eeds       190 items     1.8 ms build fits | needs you\nretro-complaints-taste-atlas  541 items  5819.8 ms build fits | complaints\nretro-complaints-omp-hud  397 items   106.2 ms build fits | complaints\nretro-complaints-z0live-voice-lanes 1039 items     257 ms build fits | complaints\npage errors: none"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q 2>&1 | tail -2; node --test app/test/",
+   "tail": "...................................................                                                     [100%]\n93 passed, 143 subtests passed in 0.38s\nALL PASS\ngolden-same"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd ~/workspace/wt/z0live-c56-r4/voice-adapter && ~/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unit",
+   "tail": "f_compress.py (the language server answered after that tool result returned):\n<diagnostics file=\"/Users/kvn/workspace/sandbox/wt/z0live-c56-r4/voice-adapter/test_brief_compress.py\">\nERROR [146:38] \"None\" is not iterable \"__iter__\" method not defined [reportGeneralTypeIssues] (Pyright)\n</diagnostics>"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/z0live-ctx-c1/voice-adapter && ~/workspace/sandbox/repos/z0live/voice-adapter/.venv/bin/python -m unit",
+   "tail": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.003s\n\nOK\nrc=0"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Volumes/Ephemeral/scratch/tek/rev5-z0live.i1Q5Rd/voice-adapter; /workspace/repos/z0live/voice-adapter/.venv/bin/pyth",
+   "tail": " Event subscriptions are in preview and may not be enabled for your account.\nOPEN\tfd8d437\tMERGEABLE\ttrue\ttrue\nls: /Users/kvn/.hermes/ESTOP: No such file or directory\n/Users/kvn/.local/state/recall/emb-off\n     126\n/dev/disk3s5   460Gi   380Gi    30Gi    93%    6.8M  311M    2%   /System/Volumes/Data"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/repos/atlas-engine-tv && npm run test 2>&1 | tail -6; cd apps/z0live-tv && timeout 300 /usr/bin/",
+   "tail": "\u2139 pass 5\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 100.047667\nok img guard\nall passed\ncompiled"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-limitless && python3 -m unittest discover -s tests -q 2>&1 | tail -4",
+   "tail": "----------------------------------------------------------------------\nRan 841 tests in 24.999s\n\nOK"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/t_26804d96-voice/voice-adapter && /Users/kvn/workspace/repos/z0live/voice-adapter/.venv/bin/p",
+   "tail": "Ran 8 tests in 0.052s\n\nOK"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/home-sandbox-p2 && ~/.local/share/home-tools/venv/bin/python -m pytest -q -p no:cacheprovider tests/sa",
+   "tail": ".............                                                            [100%]\n13 passed in 5.42s"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/qk-lens-orders && npx vitest run 2>&1 | tail -15",
+   "tail": "RUN  v5.1.2 /Users/kvn/workspace/sandbox/wt/qk-lens-orders\n\n\n Test Files  1 passed (1)\n      Tests  30 passed (30)\n   Start at  00:09:25\n   Duration  234ms (tests 68%, transform 23%, import 7%, worker 2%)"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/.hermes/kanban/workspaces/t_3d7a4f54/warp/services/ad-duck && ../../../venv/bin/python -m pytest -q tests/",
+   "tail": "_level_to_programme\nFAILED tests/test_real_clips.py::test_pod_timing_reports_latency_restore_error_and_misses\nFAILED tests/test_real_clips.py::test_run_clip_closed_loop_ducks_inside_a_loud_compressed_pod\nFAILED tests/test_real_clips.py::test_stream_commands_only_ever_write_to_pipes\n6 failed in 0.36s"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/home-recall; python3 -m unittest tests.test_recall 2>&1 | tail -12",
+   "tail": "...........\n----------------------------------------------------------------------\nRan 11 tests in 67.343s\n\nOK"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q tests/test_check_export.py",
+   "tail": ".......................                                                  [100%]\n23 passed in 0.16s"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd ~/workspace/wt/z0live-tvctx/voice-adapter && /Users/kvn/workspace/repos/z0live/voice-adapter/.venv/bin/python -m unit",
+   "tail": "FAIL: test_smol_answer_is_plain_and_driver_only_if_it_adds (test_mobile_live.OneFastLaneTests.test_smol_answer_is_plain_and_driver_only_if_it_adds)\nRan 63 tests in 9.468s\nFAILED (failures=1, skipped=1)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "/Users/kvn/workspace/sandbox/tek/tools/tvserve-venv/bin/python -m unittest test_stats test_textlayer test_needs test_fin",
+   "tail": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 0.154s\n\nOK"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/.hermes/kanban/workspaces/t_b3b97a71 && python3 -m unittest test_ask_dispatch 2>&1 | tail -60",
+   "tail": "---\nRan 41 tests in 0.040s\n\nFAILED (errors=1)\n\nREAL LEDGER COUNTS {\"rows\": 422, \"ids\": 410, \"cards\": 10, \"unresolved\": 255, \"skipped\": 145}\nREASONS {\"over_cap\": 128, \"owned_by_live_lane\": 93, \"recent_activity\": 4, \"status_done\": 130, \"status_rule\": 5, \"status_superseded\": 10, \"waiting_on_kevin\": 30}"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "/Users/kvn/.local/share/z0live/releases/3844edc/voice-adapter/.venv/bin/python -m unittest test_guest_voice test_mobile_",
+   "tail": "eCall\" Attribute \"guest_context\" is unknown [reportAttributeAccessIssue] (Pyright)\nERROR [207:52] Argument of type \"FakeCall\" cannot be assigned to parameter \"self\" of type \"Call\" in function \"refresh_guest_context\" \"FakeCall\" is not assignable to \"Call\" [reportArgumentType] (Pyright)\n</diagnostics>"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/openpaw && $TMPDIR/openpaw-venv/bin/python -m pytest -q tests/test_check_export.py -k restart",
+   "tail": "missing': 98, 'uptime_s': 280}, {'after_seq': 57, 'missing': 98, 'uptime_s': 285}, {'after_seq': 58, 'missing': 98, 'uptime_s': 290}, {'after_seq': 59, 'missing': 98, 'uptime_s': 295}, {'after_seq': 60, 'missing': 98, 'uptime_s': 300}], 'odd_steps': 0, 'reboots': 60}\n1 failed, 20 deselected in 0.02s"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "~/.local/share/z0live/releases/3844edc/voice-adapter/.venv/bin/python -m unittest test_mobile_live.OneFastLaneTests.test",
+   "tail": "ra.']\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n'The capital of Australia is Canberra.'\n\n- ['Canberra.', 'The capital of Australia is Canberra.']\n+ ['Canberra.']\n\n----------------------------------------------------------------------\nRan 1 test in 0.356s\n\nFAILED (failures=1)"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/wt/ghcache-fix/oss-factory && python3 -m unittest tools/tests/test_ghcache.py tools/tests/test_f",
+   "tail": "vn/workspace/sandbox/wt/ghcache-fix/oss-factory/tools/factory/test_ghclient_transport.py\", line 11, in <module>\n    import pytest\nModuleNotFoundError: No module named 'pytest'\n\n\n----------------------------------------------------------------------\nRan 38 tests in 16.415s\n\nFAILED (errors=1)\ncompiled"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/wt/physics-agent-bench; PYTHONPATH=. .venv/bin/python -m pytest -q tests/ 2>&1 | tail -5",
+   "tail": ".........ssss..............................................sss.......sss [ 78%]\nsssssssss..........s                                                     [100%]\n72 passed, 20 skipped in 1.75s"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "python3 -m unittest discover",
+   "tail": "------------------\nRan 65 tests in 0.600s\n\nOK\n\nREAL LEDGER COUNTS {\"rows\": 422, \"ids\": 410, \"cards\": 10, \"unresolved\": 254, \"skipped\": 146}\nREASONS {\"over_cap\": 127, \"owned_by_live_lane\": 93, \"recent_activity\": 4, \"status_done\": 131, \"status_rule\": 5, \"status_superseded\": 10, \"waiting_on_kevin\": 30}"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/home-avq-speed && /opt/homebrew/bin/python3 -m unittest tests.test_avq tests.test_avcache 2>&1 | grep ",
+   "tail": " groot skipped (window inside cache)\nsearched: studio 20 hits 4.1ms | cache(since 2026-11-12T09:54, pulled 1.1h ago) 20 hits 3.5ms | groot skipped (window inside cache)\nsearched: studio 20 hits 4.3ms | cache(since 2026-11-12T09:54, pulled 1.1h ago) 20 hits 3.5ms | groot skipped (window inside cache)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd ~/workspace/wt/z0live-n224 && ~/.local/share/z0live/releases/b30d0d4/voice-adapter/.venv/bin/python -m unittest disco",
+   "tail": "OK\nconnected\nOK"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "PYTHONPATH=/Users/kvn/.hermes/kanban/workspaces/t_3c005189/deps python3 -m unittest discover -s meetings -p '*test.py'",
+   "tail": "[244:21] Arguments for ParamSpec \"_P@to_thread\" are missing [reportCallIssue] (Pyright)\nERROR [260:62] \"approve\" is not a known attribute of \"None\" [reportOptionalMemberAccess] (Pyright)\nERROR [262:62] \"propose\" is not a known attribute of \"None\" [reportOptionalMemberAccess] (Pyright)\n</diagnostics>"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-limitless; python3 -m unittest tests.test_message_shape -q 2>&1 | grep -E \"^(FAIL|E",
+   "tail": "Reply here with your question, or ignore to skip.', 'Why now: you woke up']\nFAIL: test_a_word_that_only_contains_reply_does_not_count (tests.test_message_shape.Fold)\nAssertionError: 'and three more lines in the plugin' != 'and four more lines in the plugin'\nRan 27 tests in 0.002s\nFAILED (failures=3)"
+  },
+  {
+   "lab": "FAIL",
+   "cmd": "cd ~/workspace/wt/z0live-bargein/voice-adapter && python3 -m unittest test_bargein_replay.RecordedBotRenderTest 2>&1 | t",
+   "tail": "----------------------------------------------------------------------\nRan 0 tests in 0.576s\n\nFAILED (errors=1)"
+  },
+  {
+   "lab": "PASS",
+   "cmd": "cd /Users/kvn/workspace/repos/hermes-aodl && python3 -m unittest -q tests/test_replay_1128.py | tail -5; echo ---; sed -",
+   "tail": "             \"Z0LIVE_TV_BASE\": \"http://127.0.0.1:9\", \"AODL_ROUTING_LIVE\": str(TMP / \"live.json\")})\nos.environ.pop(\"Z0LIVE_LANE_WORKER\", None)\nROOT = Path(__file__).resolve().parents[1]\nREADME.md:83:AODL_ROOT=~/aodl python3 tests/test_core.py\nREADME.md:84:AODL_ROOT=~/aodl python3 tests/test_plugin.py"
+  }
+ ],
+ "posthoc_until_first_pass": {
+  "sessions": 329,
+  "never_pass": 146,
+  "median": 1,
+  "dist": {
+   "1": 102,
+   "2": 44,
+   "3": 20,
+   "4": 7,
+   "5": 7,
+   "6": 3
+  }
+ }
+}
