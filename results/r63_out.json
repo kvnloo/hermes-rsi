@@ -1,0 +1,108 @@
+{
+ "test_split": {
+  "rows": 47442,
+  "k": 4744,
+  "e": 948,
+  "fires": {
+   "base": 5692,
+   "variant": 5692
+  },
+  "tool_timeout": {
+   "n": 96,
+   "base": 0.59375,
+   "variant": 0.6145833333333334,
+   "base_hits": 57,
+   "variant_hits": 59,
+   "delta": 0.02083333333333337,
+   "delta_ci": [
+    -0.03906130997715162,
+    0.08843075204765447
+   ]
+  },
+  "approval_timeout": {
+   "n": 78,
+   "base": 0.7051282051282052,
+   "variant": 0.6538461538461539,
+   "base_hits": 55,
+   "variant_hits": 51,
+   "delta": -0.05128205128205132,
+   "delta_ci": [
+    -0.1111111111111111,
+    -0.012117984131648574
+   ]
+  },
+  "pooled": {
+   "n": 1109,
+   "base": 0.7502254283137962,
+   "variant": 0.7222723174030659,
+   "base_hits": 832,
+   "variant_hits": 801,
+   "delta": -0.027953110910730383,
+   "delta_ci": [
+    -0.03883585746749856,
+    -0.015428599775117437
+   ]
+  },
+  "false_share": {
+   "base": 0.853829936753338,
+   "variant": 0.8592761770906535
+  },
+  "extra_slot_hits_tt": {
+   "ovr_extra": 9,
+   "pooled_k_to_k_plus_e": 7
+  }
+ },
+ "r23_r60_pooled": {
+  "rows": 26854,
+  "k": 2685,
+  "e": 537,
+  "fires": {
+   "base": 3222,
+   "variant": 3222
+  },
+  "tool_timeout": {
+   "n": 50,
+   "base": 0.56,
+   "variant": 0.68,
+   "base_hits": 28,
+   "variant_hits": 34,
+   "delta": 0.12,
+   "delta_ci": [
+    0.03807189542483662,
+    0.21976829268292683
+   ]
+  },
+  "approval_timeout": {
+   "n": 24,
+   "base": 0.875,
+   "variant": 0.875,
+   "base_hits": 21,
+   "variant_hits": 21,
+   "delta": 0.0,
+   "delta_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "pooled": {
+   "n": 535,
+   "base": 0.8037383177570093,
+   "variant": 0.805607476635514,
+   "base_hits": 430,
+   "variant_hits": 431,
+   "delta": 0.0018691588785046953,
+   "delta_ci": [
+    -0.014031370826010503,
+    0.016943783588588855
+   ]
+  },
+  "false_share": {
+   "base": 0.8665425201738051,
+   "variant": 0.8662321539416511
+  },
+  "extra_slot_hits_tt": {
+   "ovr_extra": 8,
+   "pooled_k_to_k_plus_e": 2
+  }
+ }
+}
